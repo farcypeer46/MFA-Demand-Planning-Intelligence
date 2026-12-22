@@ -1,6 +1,6 @@
-# Monthly Forecast Assistant (MFA)
+# Monthly Forecast Assistant
 
-### AI-Enabled Demand Planning & Decision Intelligence Powered by Machine Learning and Generative AI
+### AI-Enabled Demand Planning & Decision Intelligence
 
 A demand planning assistant built on five years of real Walmart point-of-sale data. Each planning cycle, MFA forecasts weekly demand for
 4,836 item × region series and screens every series with fixed exception rules. It ranks the flagged series by dollar
