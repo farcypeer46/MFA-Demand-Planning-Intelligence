@@ -1,0 +1,242 @@
+[
+ {
+  "review_row": 39,
+  "severity": "High",
+  "category": "A",
+  "case_id": "FRN-S544-P670-W08",
+  "claim": "availability worse",
+  "outputs_with_claim_before": 3,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ },
+ {
+  "review_row": 42,
+  "severity": "High",
+  "category": "A",
+  "case_id": "FRN-S333-P835-W07",
+  "claim": "availability worse",
+  "outputs_with_claim_before": 2,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ },
+ {
+  "review_row": 45,
+  "severity": "High",
+  "category": "A",
+  "case_id": "FRN-S333-P835-W07",
+  "claim": "availability worse",
+  "outputs_with_claim_before": 2,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ },
+ {
+  "review_row": 46,
+  "severity": "High",
+  "category": "A",
+  "case_id": "FRN-S305-P797-W07",
+  "claim": "availability worse",
+  "outputs_with_claim_before": 2,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ },
+ {
+  "review_row": 49,
+  "severity": "High",
+  "category": "A",
+  "case_id": "FRN-S305-P797-W07",
+  "claim": "availability worse",
+  "outputs_with_claim_before": 2,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ },
+ {
+  "review_row": 47,
+  "severity": "High",
+  "category": "C",
+  "case_id": "FRN-S305-P797-W07",
+  "claim": "forecast already responding",
+  "outputs_with_claim_before": 2,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ },
+ {
+  "review_row": 38,
+  "severity": "Medium",
+  "category": "A",
+  "case_id": "FRN-S544-P670-W08",
+  "claim": "availability worse",
+  "outputs_with_claim_before": 3,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ },
+ {
+  "review_row": 95,
+  "severity": "Medium",
+  "category": "A",
+  "case_id": "FRN-S68-P76-W07",
+  "claim": "availability worse",
+  "outputs_with_claim_before": 2,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ },
+ {
+  "review_row": 37,
+  "severity": "Medium",
+  "category": "B",
+  "case_id": "FRN-S554-P129-W08",
+  "claim": "stockouts early in the week",
+  "outputs_with_claim_before": 1,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ },
+ {
+  "review_row": 99,
+  "severity": "Medium",
+  "category": "B",
+  "case_id": "FRN-S263-P201-W07",
+  "claim": "stockouts late in the week",
+  "outputs_with_claim_before": 1,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ },
+ {
+  "review_row": 106,
+  "severity": "Medium",
+  "category": "B",
+  "case_id": "FRN-S132-P489-W07",
+  "claim": "stockouts late in the week",
+  "outputs_with_claim_before": 2,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ },
+ {
+  "review_row": 108,
+  "severity": "Medium",
+  "category": "B",
+  "case_id": "FRN-S132-P489-W07",
+  "claim": "stockouts late in the week",
+  "outputs_with_claim_before": 2,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ },
+ {
+  "review_row": 43,
+  "severity": "Medium",
+  "category": "C",
+  "case_id": "FRN-S333-P835-W07",
+  "claim": "forecast was not revised",
+  "outputs_with_claim_before": 1,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ },
+ {
+  "review_row": 54,
+  "severity": "Medium",
+  "category": "C",
+  "case_id": "FRN-S145-P556-W08",
+  "claim": "forecast was not revised",
+  "outputs_with_claim_before": 1,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ },
+ {
+  "review_row": 6,
+  "severity": "Medium",
+  "category": "D",
+  "case_id": "FRN-S672-P129-W07",
+  "claim": "localized",
+  "outputs_with_claim_before": 1,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ },
+ {
+  "review_row": 11,
+  "severity": "Medium",
+  "category": "D",
+  "case_id": "FRN-S96-P200-W08",
+  "claim": "localized",
+  "outputs_with_claim_before": 2,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ },
+ {
+  "review_row": 6,
+  "severity": "Medium",
+  "category": "E",
+  "case_id": "FRN-S672-P129-W07",
+  "claim": "censored rather than lower demand",
+  "outputs_with_claim_before": 1,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ },
+ {
+  "review_row": 90,
+  "severity": "Medium",
+  "category": "E",
+  "case_id": "FRN-S365-P122-W08",
+  "claim": "availability ruled out",
+  "outputs_with_claim_before": 1,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ },
+ {
+  "review_row": 54,
+  "severity": "Low",
+  "category": "B",
+  "case_id": "FRN-S145-P556-W08",
+  "claim": "stockouts late in the week",
+  "outputs_with_claim_before": 2,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ },
+ {
+  "review_row": 56,
+  "severity": "Low",
+  "category": "B",
+  "case_id": "FRN-S145-P556-W08",
+  "claim": "stockouts late in the week",
+  "outputs_with_claim_before": 2,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ },
+ {
+  "review_row": 52,
+  "severity": "Low",
+  "category": "D",
+  "case_id": "FRN-S42-P309-W08",
+  "claim": "localized",
+  "outputs_with_claim_before": 1,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ },
+ {
+  "review_row": 21,
+  "severity": "Low",
+  "category": "E",
+  "case_id": "FRN-S22-P541-W07",
+  "claim": "availability ruled out",
+  "outputs_with_claim_before": 1,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ },
+ {
+  "review_row": 56,
+  "severity": "Low",
+  "category": "E",
+  "case_id": "FRN-S145-P556-W08",
+  "claim": "promotion-driven spike",
+  "outputs_with_claim_before": 1,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ },
+ {
+  "review_row": 22,
+  "severity": "Low",
+  "category": "F",
+  "case_id": "FRN-S624-P244-W08",
+  "claim": "zero stockout hours",
+  "outputs_with_claim_before": 1,
+  "outputs_with_claim_after": 0,
+  "closed": true
+ }
+]

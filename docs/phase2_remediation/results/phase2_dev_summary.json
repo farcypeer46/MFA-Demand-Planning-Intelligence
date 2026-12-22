@@ -1,0 +1,422 @@
+{
+  "run_id": "phase2-dev-20261221T094157629101Z-91c571",
+  "method_version": "v2.4",
+  "dev_window_meta": {
+    "cutoff_week_idx": "264",
+    "cutoff_wm_yr_wk": "11603",
+    "last_day_column_read": "d_1848",
+    "last_date_read": "2016-02-19",
+    "day_columns_read": "1848",
+    "registered_weeks": "277",
+    "raw_dev_content_sha256": "91399fbd42a6cc45f2ec838aa9f42e15d56b04ea0371781bc38eb1557f5af46e"
+  },
+  "registered_positions": 277,
+  "dev_end_position": 263,
+  "origins": {
+    "warmup": [
+      215,
+      230
+    ],
+    "dev": [
+      231,
+      262
+    ]
+  },
+  "block_starts": [
+    215,
+    223,
+    231,
+    239,
+    247,
+    255
+  ],
+  "scoring_vintage": 263,
+  "scored_cells": 1102508,
+  "series": 4836,
+  "models": [
+    "champion",
+    "champion_calendar",
+    "champion_signal",
+    "champion_signal_ml",
+    "croston",
+    "ets",
+    "lgbm",
+    "lgbm_avail",
+    "lgbm_est",
+    "lgbm_median",
+    "lgbm_promo_baseline",
+    "lgbm_signal",
+    "ma8",
+    "naive",
+    "npi_analogue",
+    "planner_proxy",
+    "planner_proxy_i0",
+    "snaive",
+    "snaive_event",
+    "snaive_fiscal",
+    "tsb"
+  ],
+  "model_info": {
+    "croston": {
+      "track": "A",
+      "information_set": "I0",
+      "history_input": "pos",
+      "training_target": "n/a (no training)",
+      "objective": "n/a"
+    },
+    "ets": {
+      "track": "A",
+      "information_set": "I0",
+      "history_input": "pos",
+      "training_target": "n/a (no training)",
+      "objective": "n/a"
+    },
+    "lgbm": {
+      "track": "A",
+      "information_set": "I0",
+      "history_input": "pos",
+      "training_target": "observed POS",
+      "objective": "tweedie",
+      "feature_set": "A"
+    },
+    "lgbm_avail": {
+      "track": "A",
+      "information_set": "I0",
+      "history_input": "pos",
+      "training_target": "observed POS",
+      "objective": "tweedie",
+      "feature_set": "C"
+    },
+    "lgbm_est": {
+      "track": "A",
+      "information_set": "I0",
+      "history_input": "pos",
+      "training_target": "estimated demand as known at the training cutoff",
+      "objective": "tweedie",
+      "feature_set": "A"
+    },
+    "lgbm_median": {
+      "track": "A",
+      "information_set": "I0",
+      "history_input": "pos",
+      "training_target": "observed POS",
+      "objective": "l1",
+      "feature_set": "A"
+    },
+    "lgbm_promo_baseline": {
+      "track": "B",
+      "information_set": "I1_synthetic_calendar+I2_synthetic_email",
+      "history_input": "pos",
+      "training_target": "observed POS",
+      "objective": "tweedie",
+      "feature_set": "scenario"
+    },
+    "lgbm_signal": {
+      "track": "B",
+      "information_set": "I1_synthetic_calendar+I2_synthetic_email",
+      "history_input": "pos",
+      "training_target": "observed POS",
+      "objective": "tweedie",
+      "feature_set": "scenario"
+    },
+    "ma8": {
+      "track": "A",
+      "information_set": "I0",
+      "history_input": "pos",
+      "training_target": "n/a (no training)",
+      "objective": "n/a"
+    },
+    "naive": {
+      "track": "A",
+      "information_set": "I0",
+      "history_input": "pos",
+      "training_target": "n/a (no training)",
+      "objective": "n/a"
+    },
+    "npi_analogue": {
+      "track": "A",
+      "information_set": "I0",
+      "history_input": "pos",
+      "training_target": "n/a (no training)",
+      "objective": "n/a"
+    },
+    "planner_proxy": {
+      "track": "B",
+      "information_set": "I1_synthetic_calendar+I2_synthetic_email",
+      "history_input": "pos",
+      "training_target": "n/a (no training)",
+      "objective": "n/a"
+    },
+    "planner_proxy_i0": {
+      "track": "A",
+      "information_set": "I0",
+      "history_input": "pos",
+      "training_target": "n/a (no training)",
+      "objective": "n/a"
+    },
+    "snaive": {
+      "track": "A",
+      "information_set": "I0",
+      "history_input": "pos",
+      "training_target": "n/a (no training)",
+      "objective": "n/a"
+    },
+    "snaive_event": {
+      "track": "A",
+      "information_set": "I0",
+      "history_input": "pos",
+      "training_target": "n/a (no training)",
+      "objective": "n/a"
+    },
+    "snaive_fiscal": {
+      "track": "A",
+      "information_set": "I0",
+      "history_input": "pos",
+      "training_target": "n/a (no training)",
+      "objective": "n/a"
+    },
+    "tsb": {
+      "track": "A",
+      "information_set": "I0",
+      "history_input": "pos",
+      "training_target": "n/a (no training)",
+      "objective": "n/a"
+    }
+  },
+  "fit_counts": {
+    "lgbm": 18,
+    "lgbm_est": 4,
+    "lgbm_avail": 4,
+    "lgbm_median": 4,
+    "lgbm_promo_scenario": 6
+  },
+  "fallbacks": {
+    "ets_fallback_ma8_cells": 30336,
+    "croston_fallback_ma8_cells": 30336,
+    "tsb_fallback_ma8_cells": 30336,
+    "statsforecast_fitted_series": 4757,
+    "statsforecast_ineligible_series": 79,
+    "npi_analogue_series_origins": 1505,
+    "npi_analogue_fallback_ma8": 0,
+    "npi_analogue_group_dept_id+state_id": 1505,
+    "npi_analogue_group_dept_id": 0,
+    "npi_analogue_group_cat_id": 0,
+    "npi_analogue_group_all": 0
+  },
+  "abc_basis": "observed_store_revenue",
+  "category_codes": {
+    "cat_id": {
+      "HOBBIES": 0,
+      "HOUSEHOLD": 1
+    },
+    "dept_id": {
+      "HOBBIES_1": 0,
+      "HOBBIES_2": 1,
+      "HOUSEHOLD_1": 2,
+      "HOUSEHOLD_2": 3
+    },
+    "state_id": {
+      "CA": 0,
+      "TX": 1,
+      "WI": 2
+    }
+  },
+  "segment_codes_version": "v2.4-2026-12-21",
+  "feature_schema": {
+    "lgbm": "b1eaaf295f60f3794505e168f2d3c637eacae285643d8870a6a449d00c52d7e3",
+    "lgbm_est": "b1eaaf295f60f3794505e168f2d3c637eacae285643d8870a6a449d00c52d7e3",
+    "lgbm_avail": "8ca584a87158790c038011cff1bd6104135993f4e7c880196d044341a4c0b163",
+    "lgbm_median": "b1eaaf295f60f3794505e168f2d3c637eacae285643d8870a6a449d00c52d7e3",
+    "lgbm_promo_scenario": "4ec45a0863187f7d15a9653f0a99c10ccd986d0cad46ebc0c2f8358b62e02ec9"
+  },
+  "model_failures": {},
+  "boosters_saved": [
+    "lgbm",
+    "lgbm_avail",
+    "lgbm_est",
+    "lgbm_median",
+    "lgbm_promo_scenario"
+  ],
+  "track_b_records_used": 2047,
+  "inventory": {
+    "cohort_series": 4832,
+    "decision_steps": 32,
+    "opening_value_usd_SIMULATED": 715487.0425,
+    "no_price_cohort_series_weeks": 0,
+    "ledger_series_index": 0,
+    "champion_matched_95_z": 0.9851000799514529
+  },
+  "timings_s": {
+    "load_s": 2.8,
+    "backtest_outcomes_s": 0.0,
+    "backtest_segments_s": 2.1,
+    "backtest_baselines_s": 58.5,
+    "backtest_lgbm_s": 205.0,
+    "backtest_lgbm_est_s": 247.9,
+    "backtest_lgbm_avail_s": 292.8,
+    "backtest_lgbm_median_s": 348.6,
+    "backtest_track_b_s": 422.0,
+    "backtest_total_s": 422.1,
+    "champion_s": 426.1,
+    "tables_s": 437.2,
+    "bootstrap_s": 438.1,
+    "e12_mr21_s": 93.6,
+    "e12_mr28_s": 1.1,
+    "e12_mr42_s": 96.2,
+    "e12_done_s": 630.0,
+    "inventory_done_s": 633.0
+  },
+  "release_run": true,
+  "runtime_s": 634.0,
+  "peak_memory_gb": 2.94,
+  "output_files": [
+    "cohort_reconciliation.csv",
+    "E6_E7_views_pos_primary.csv",
+    "E10_views_est_secondary_dev_end_vintage.csv",
+    "E11_views_pos_excluding_stockout_weeks.csv",
+    "E11_removed_cells.json",
+    "scaled_errors_rmsse_mase.csv",
+    "E8_pass_criteria.json",
+    "E8_champion_choices.json",
+    "E8_selection_log.csv",
+    "E8_fva_track_a.csv",
+    "E2_E3_E5_challenger_rule.json",
+    "E9_intervals.csv",
+    "E9_calibration_by_block.csv",
+    "E9_final_offsets_c263.json",
+    "E13_npi_analogue.json",
+    "E14_bootstrap_family.csv",
+    "TB_track_b_SYNTHETIC_ADVANCE_INFORMATION.csv",
+    "where_it_fails_series.csv",
+    "where_it_fails_slices.csv",
+    "weighting_concentration_exploratory.json",
+    "feature_importance_lgbm_gain.csv",
+    "E12_stockout_run_sensitivity.csv",
+    "E15_inventory_grid_SIMULATED.csv",
+    "E15_inventory_matched_SIMULATED.csv",
+    "E15_inventory_sensitivity_SIMULATED.csv",
+    "E15_inventory_ledger_champion_aggregate_SIMULATED.csv",
+    "E15_inventory_ledger_one_series_SIMULATED.csv"
+  ],
+  "effective_parameters": {
+    "lgbm": {
+      "num_leaves": 63,
+      "learning_rate": 0.05,
+      "n_estimators": 400,
+      "min_data_in_leaf": 100,
+      "feature_fraction": 0.8,
+      "bagging_fraction": 0.8,
+      "bagging_freq": 1,
+      "tweedie_variance_power": 1.2
+    },
+    "quantiles": [
+      0.1,
+      0.9
+    ],
+    "selection": {
+      "candidates": [
+        "naive",
+        "snaive",
+        "ma8",
+        "ets",
+        "croston",
+        "tsb",
+        "lgbm"
+      ],
+      "min_cells": 500,
+      "min_units": 1000.0
+    },
+    "calibration": {
+      "min_rows_per_horizon": 200
+    },
+    "evaluation": {
+      "small_sample_rows": 50,
+      "small_sample_units": 100.0,
+      "high_revenue_share": 0.1,
+      "bootstrap_draws": 1000,
+      "bootstrap_seed": 42,
+      "block_length": 8,
+      "family_size": 5,
+      "segment_tolerance_pts": 2.0,
+      "min_blocks_won": 3,
+      "applicable_segment_rows": 50,
+      "applicable_segment_units": 100.0,
+      "bias_target": 0.05,
+      "coverage_target": 0.8,
+      "coverage_tolerance": 0.05,
+      "stockout_sensitivity_days": [
+        21,
+        28,
+        42
+      ]
+    },
+    "inventory": {
+      "lead_time_weeks": 2,
+      "review_period_weeks": 1,
+      "service_levels": [
+        0.9,
+        0.95,
+        0.98
+      ],
+      "sigma_window_weeks": 26,
+      "excess_cover_weeks": 8,
+      "warmup_weeks": 4,
+      "sigma_min_errors": 4,
+      "history_weeks": 13,
+      "opening_cover_multiplier": 1.0,
+      "min_weeks_since_launch": 8,
+      "nominal_grid": [
+        0.5,
+        0.6,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.88,
+        0.9,
+        0.92,
+        0.94,
+        0.95,
+        0.96,
+        0.97,
+        0.98,
+        0.985,
+        0.99,
+        0.995,
+        0.998,
+        0.999
+      ],
+      "fill_targets": [
+        0.92,
+        0.95,
+        0.98
+      ],
+      "match_tolerance_pp": 0.5,
+      "sensitivity_lead_times": [
+        1,
+        4
+      ],
+      "sensitivity_warmup_weeks": [
+        8
+      ],
+      "sensitivity_opening_multipliers": [
+        0.5,
+        1.5
+      ]
+    },
+    "finance": {
+      "assumed_gross_margin_pct": 0.35,
+      "annual_carrying_rate": 0.25
+    },
+    "false_zero_max_run_days": 28,
+    "history_input": "pos"
+  },
+  "prohibited_actions_confirmed_absent": [
+    "frozen-test evaluation",
+    "frozen sales or prices read",
+    "frozen inboxes or answer keys",
+    "live AI calls",
+    "new synthetic data",
+    "production cycle"
+  ]
+}

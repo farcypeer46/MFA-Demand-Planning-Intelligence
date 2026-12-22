@@ -1,0 +1,925 @@
+[
+ {
+  "label": "MEASURED live trace (registered run); FRN benchmark; not a human-evaluation case",
+  "why_selected": "Dynamic tool selection: category check chosen, store check skipped; truncated at submission",
+  "case_id": "FRN-S101-P70-W08",
+  "stratum": "promotion",
+  "arm": "D",
+  "model_requested": "claude-haiku-5-5",
+  "served_models": [
+   "claude-haiku-5-5",
+   "claude-haiku-5-5",
+   "claude-haiku-5-5",
+   "claude-haiku-5-5",
+   "claude-haiku-5-5"
+  ],
+  "prompt_version": "v1",
+  "prompt_hash": "2af79afb857a01a5",
+  "started_utc": "2026-12-21T21:25:09.510Z",
+  "status": "truncated",
+  "stop": "stop_reason=max_tokens",
+  "rounds": 5,
+  "tool_calls": 9,
+  "steps": [
+   {
+    "ts_utc": "2026-12-21T21:25:11.191Z",
+    "round": 1,
+    "tool": "get_sales_history",
+    "kind": "establish_facts",
+    "status": "ok",
+    "params": {
+     "product": "product_70",
+     "location": "store_101",
+     "investigation_date": "2024-06-04",
+     "weeks_back": 8
+    },
+    "evidence_ids": [
+     "ev_75f9380b31e3e4",
+     "ev_464815b675c42a",
+     "ev_2be1ac857d2bed",
+     "ev_fce0234e2fab9f",
+     "ev_aa87eeb9335945",
+     "ev_68973034109a26",
+     "ev_a207ba2189386e",
+     "ev_b9e1778e4a422e",
+     "ev_6bdd6c56330fed",
+     "ev_9cbde86f588eec",
+     "ev_b9117a3a75cc1d",
+     "ev_8c8c749c5ad139",
+     "ev_8450c92f85bc1d"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:25:11.207Z",
+    "round": 1,
+    "tool": "get_forecast_history",
+    "kind": "establish_facts",
+    "status": "ok",
+    "params": {
+     "product": "product_70",
+     "location": "store_101",
+     "investigation_date": "2024-06-04",
+     "weeks_back": 8
+    },
+    "evidence_ids": [
+     "ev_518aac6a50a90f",
+     "ev_2956fb85f37ecb",
+     "ev_7e257d1a835705",
+     "ev_6cfa33cbe33781",
+     "ev_1288481d461290",
+     "ev_52cde89dd4f3ba",
+     "ev_50f0689f82c032",
+     "ev_d21800e9746aa5",
+     "ev_a29e9f91c6e3ae",
+     "ev_c9c287117fe3fe",
+     "ev_0cfd71394cd13c",
+     "ev_4c9f264bb8f942",
+     "ev_c537d61daf696f",
+     "ev_674ba05722a995",
+     "ev_486dc4e7b5c8dd",
+     "ev_a78191842bdcd6",
+     "ev_cb8737690221db"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:25:14.018Z",
+    "round": 2,
+    "tool": "check_promotion_history",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_70",
+     "location": "store_101",
+     "investigation_date": "2024-06-04",
+     "weeks_back": 4
+    },
+    "evidence_ids": [
+     "ev_23747ea0000467",
+     "ev_3ba589a903f9fe",
+     "ev_517c87bc4fa517",
+     "ev_d1879cdbb72205",
+     "ev_16edeb37498925",
+     "ev_1d6dd54aad322a",
+     "ev_3beb17e31c6e2f",
+     "ev_921bafb6f04c8b",
+     "ev_37a13863ac6b5e",
+     "ev_24c167bab70ef0",
+     "ev_18ccc4bcc1dfc9",
+     "ev_79e9b28c682a94"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:25:14.023Z",
+    "round": 2,
+    "tool": "check_availability",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_70",
+     "location": "store_101",
+     "investigation_date": "2024-06-04",
+     "weeks_back": 4
+    },
+    "evidence_ids": [
+     "ev_65093f0a625334",
+     "ev_da382fc84db171",
+     "ev_3aa99a225fcd1a",
+     "ev_2faf48d5bdee47",
+     "ev_e9b3b6b7b7d459",
+     "ev_45fd10d2d954eb",
+     "ev_54691493481eea",
+     "ev_d5a66e60b5e0f7",
+     "ev_6ed067a0074fd9",
+     "ev_a93034bc30a731",
+     "ev_e7f1104f2c5bd3",
+     "ev_7eb034caadc69b",
+     "ev_2a648f9b3b9b6f",
+     "ev_a69cbb17d8940c",
+     "ev_200ce10d3d5789",
+     "ev_c3ce1c21d5a980"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:25:14.026Z",
+    "round": 2,
+    "tool": "compare_peer_stores",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_70",
+     "location": "store_101",
+     "investigation_date": "2024-06-04"
+    },
+    "evidence_ids": [
+     "ev_3e665822737094",
+     "ev_e8e2d057c682ca",
+     "ev_0a4821ffa85b14",
+     "ev_4ff67ee704c448",
+     "ev_9f6b228d8a6a48"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:25:14.034Z",
+    "round": 2,
+    "tool": "check_calendar_effects",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_70",
+     "location": "store_101",
+     "investigation_date": "2024-06-04"
+    },
+    "evidence_ids": [
+     "ev_0e3311ae482e58",
+     "ev_37d54cfdafe367"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:25:16.945Z",
+    "round": 3,
+    "tool": "compare_forecast_versions",
+    "kind": "challenge",
+    "status": "ok",
+    "params": {
+     "product": "product_70",
+     "location": "store_101",
+     "investigation_date": "2024-06-04",
+     "target": "exception_week"
+    },
+    "evidence_ids": [
+     "ev_bc429bbd1d486f",
+     "ev_846939d15c750d",
+     "ev_d79f5b50502fbd"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:25:16.948Z",
+    "round": 3,
+    "tool": "check_category_performance",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_70",
+     "location": "store_101",
+     "investigation_date": "2024-06-04"
+    },
+    "evidence_ids": [
+     "ev_c184ca7d4074a3",
+     "ev_83f75f7de57f5e",
+     "ev_a40c3d68179475"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:25:18.235Z",
+    "round": 4,
+    "tool": "compare_alternative_actions",
+    "kind": "evaluate_alternatives",
+    "status": "ok",
+    "params": {
+     "product": "product_70",
+     "location": "store_101",
+     "investigation_date": "2024-06-04"
+    },
+    "evidence_ids": [
+     "ev_b6691feeb263d7",
+     "ev_b9fe7aa0c803ca",
+     "ev_08232f1f4a580a",
+     "ev_e9c4893764ccca",
+     "ev_68bc1f77cdb11c"
+    ]
+   }
+  ],
+  "submissions": [],
+  "verification": null,
+  "decision_source": "arm_B_fallback",
+  "card_status": "ai_rejected_fallback_to_arm_b",
+  "final_action_shown_to_planner": "review_promotional_assumptions",
+  "fallback_card_markdown": "### INV-D-FRN-S101-P70-W08\n> Independent real retail investigation benchmark. Sales quantities are normalized. Financial values and actual lost demand are unavailable.\n\n**product_70 at store_101**, week 2024-05-29..2024-06-04 (investigated 2024-06-04). Exception codes: E2, E3, E9. Priority 10.72 (normalized volume exposure x (1 + 0.25 x persistence weeks); FRN ranking only).\n\n**Recommended next step:** Review promotional assumptions. Owner: Commercial / promotions. Approval required: no. Review: Next demand review. Would change if: Promotion fields are found to be wrong, or the movement persists without a promotion change.\n**Status:** ai_rejected_fallback_to_arm_b (arm B, deterministic, no AI).\n\n**Facts and measures**\n- **Observed sales** (OBSERVED FACT): weekly sales = 31.60 normalized units, 2024-05-29..2024-06-04\n- **Eligible forecast** (DERIVED MEASURE): forecast lag1 = 23.02 normalized units, 2024-05-29..2024-06-04\n- **Forecast deviation** (DERIVED MEASURE): forecast pct error = +37%, 2024-05-29..2024-06-04\n- **Versus the 4-week baseline** (DERIVED MEASURE): sales ratio to baseline = 1.37x, 2024-05-29..2024-06-04\n- **Availability change** (DERIVED MEASURE): oos share change = +6 pts, 2024-05-01..2024-06-04\n- **Peer stores** (DERIVED MEASURE): peer median ratio = 1.25x, 2024-05-29..2024-06-04 [peers:city_10]\n- **Promotion depth change** (DERIVED MEASURE): discount depth change = +23 pts, 2024-05-01..2024-06-04\n\n**Possible explanations** (none is an established cause)\n- PLAUSIBLE EXPLANATION: promotion associated movement: discount depth change = +23 pts, 2024-05-01..2024-06-04; activity share change = +96 pts, 2024-05-01..2024-06-04\n\n**Evidence against**\n- none found by the checks that ran\n\n**What we do not know**\n- Promotion mechanics and future promotion plans\n- Selling prices (not in FreshRetailNet)\n- More than 90 days of history to judge seasonality\n\n**Alternatives for next week (SIMULATED DECISION, no outcome information)**\n- scenario forecast = 24.48 normalized units, 2024-06-05..2024-06-11 (A retain latest forecast; SIMULATED DECISION, no outcome information)\n- scenario forecast = 23.02 normalized units, 2024-06-05..2024-06-11 (B previous version, same target; SIMULATED DECISION, no outcome information)\n- scenario forecast = 31.60 normalized units, 2024-06-05..2024-06-11 (C last-week baseline; SIMULATED DECISION, no outcome information)\n\n**Rationale (verified free text):** Findings considered: promotion associated movement. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+  "cost_usd": 0.0052173,
+  "latency_s": 17.65701127052307,
+  "input_tokens": 54538,
+  "output_tokens": 3649
+ },
+ {
+  "label": "MEASURED live trace (registered run); FRN benchmark; not a human-evaluation case",
+  "why_selected": "Most divergent tool set of the run; truncated at submission",
+  "case_id": "FRN-S763-P398-W07",
+  "stratum": "other_deviation",
+  "arm": "D",
+  "model_requested": "claude-haiku-5-5",
+  "served_models": [
+   "claude-haiku-5-5",
+   "claude-haiku-5-5",
+   "claude-haiku-5-5",
+   "claude-haiku-5-5"
+  ],
+  "prompt_version": "v1",
+  "prompt_hash": "2af79afb857a01a5",
+  "started_utc": "2026-12-21T21:35:26.453Z",
+  "status": "truncated",
+  "stop": "stop_reason=max_tokens",
+  "rounds": 4,
+  "tool_calls": 8,
+  "steps": [
+   {
+    "ts_utc": "2026-12-21T21:35:28.061Z",
+    "round": 1,
+    "tool": "get_sales_history",
+    "kind": "establish_facts",
+    "status": "ok",
+    "params": {
+     "product": "product_398",
+     "location": "store_763",
+     "investigation_date": "2024-05-28",
+     "weeks_back": 8
+    },
+    "evidence_ids": [
+     "ev_b004801407f526",
+     "ev_bca585bb14e344",
+     "ev_d0d8f38aacd138",
+     "ev_4ffbbacea657eb",
+     "ev_f5e1d3afb0324e",
+     "ev_49e31dca843770",
+     "ev_8707dfa4b8e0f2",
+     "ev_b67b456449cf11",
+     "ev_2be81a3cc047d8",
+     "ev_d2abd139e65725",
+     "ev_815622d1db7ab1",
+     "ev_27bced15170765",
+     "ev_d9691c2d1d6cb9"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:35:28.074Z",
+    "round": 1,
+    "tool": "get_forecast_history",
+    "kind": "establish_facts",
+    "status": "ok",
+    "params": {
+     "product": "product_398",
+     "location": "store_763",
+     "investigation_date": "2024-05-28",
+     "weeks_back": 8
+    },
+    "evidence_ids": [
+     "ev_e80c8c7f4c9316",
+     "ev_21596a1c828ed9",
+     "ev_4295e4da0e9550",
+     "ev_dda3e0134cd354",
+     "ev_832aff64d57c08",
+     "ev_e5059d1bec196f",
+     "ev_e1604daad9cc06",
+     "ev_933d424ea6b54d",
+     "ev_3497d251a3e73b",
+     "ev_8276303a7a385b",
+     "ev_5fee9f5741adfd",
+     "ev_a6db6e36a859a0",
+     "ev_b04b00a5f23cba",
+     "ev_2222bfd8b18f8e"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:35:30.211Z",
+    "round": 2,
+    "tool": "check_availability",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_398",
+     "location": "store_763",
+     "investigation_date": "2024-05-28",
+     "weeks_back": 4
+    },
+    "evidence_ids": [
+     "ev_d8082058480091",
+     "ev_98ca630e2187af",
+     "ev_042e695a119344",
+     "ev_ee14228612821d",
+     "ev_9df3cef27f745e",
+     "ev_a5b75c60b7ebe0",
+     "ev_e8905f115ffc74",
+     "ev_70c4e4fc58f8dd",
+     "ev_9b2de9ab961a29",
+     "ev_ebfd10bf7980d5",
+     "ev_b8c6918806dc05",
+     "ev_1af27c00dc4d51",
+     "ev_650576e696b273",
+     "ev_71f30add564966",
+     "ev_4ebad3e4f4fd71",
+     "ev_e409d802251078"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:35:30.216Z",
+    "round": 2,
+    "tool": "compare_peer_stores",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_398",
+     "location": "store_763",
+     "investigation_date": "2024-05-28"
+    },
+    "evidence_ids": [
+     "ev_1d926d18b68b9f",
+     "ev_3648038c85736c",
+     "ev_5946e94617a16e",
+     "ev_d39c95661efea4",
+     "ev_a99a50a08df11e"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:35:30.227Z",
+    "round": 2,
+    "tool": "check_promotion_history",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_398",
+     "location": "store_763",
+     "investigation_date": "2024-05-28",
+     "weeks_back": 4
+    },
+    "evidence_ids": [
+     "ev_0d768e4123808c",
+     "ev_38422bbe146b0a",
+     "ev_41576c3560d201",
+     "ev_75e4417a698876",
+     "ev_1d8ac674339910",
+     "ev_f85ba3372a54b2",
+     "ev_11ac7db9725e39",
+     "ev_c485f6bc8a014c",
+     "ev_3acb41f034c765",
+     "ev_e58123b5b144ff",
+     "ev_67d595aff5d80d",
+     "ev_e7c94c03440f5d"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:35:32.648Z",
+    "round": 3,
+    "tool": "compare_forecast_versions",
+    "kind": "challenge",
+    "status": "ok",
+    "params": {
+     "product": "product_398",
+     "location": "store_763",
+     "investigation_date": "2024-05-28",
+     "target": "exception_week"
+    },
+    "evidence_ids": [
+     "ev_535611266e1085",
+     "ev_e2c206f3372cd2",
+     "ev_90b9df633331d9"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:35:32.652Z",
+    "round": 3,
+    "tool": "check_calendar_effects",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_398",
+     "location": "store_763",
+     "investigation_date": "2024-05-28"
+    },
+    "evidence_ids": [
+     "ev_4ea78c5ac3ba99",
+     "ev_8fd434774c16e8"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:35:32.656Z",
+    "round": 3,
+    "tool": "check_category_performance",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_398",
+     "location": "store_763",
+     "investigation_date": "2024-05-28"
+    },
+    "evidence_ids": [
+     "ev_03217cba339a2b"
+    ]
+   }
+  ],
+  "submissions": [],
+  "verification": null,
+  "decision_source": "arm_B_fallback",
+  "card_status": "ai_rejected_fallback_to_arm_b",
+  "final_action_shown_to_planner": "retain_pending_evidence",
+  "fallback_card_markdown": "### INV-D-FRN-S763-P398-W07\n> Independent real retail investigation benchmark. Sales quantities are normalized. Financial values and actual lost demand are unavailable.\n\n**product_398 at store_763**, week 2024-05-22..2024-05-28 (investigated 2024-05-28). Exception codes: E2. Priority 1.59 (normalized volume exposure x (1 + 0.25 x persistence weeks); FRN ranking only).\n\n**Recommended next step:** Retain the current forecast pending further evidence. Owner: Demand planning. Approval required: no. Review: Next weekly review. Would change if: The next week deviates again in the same direction, or availability or promotion evidence changes.\n**Status:** ai_rejected_fallback_to_arm_b (arm B, deterministic, no AI).\n\n**Facts and measures**\n- **Observed sales** (OBSERVED FACT): weekly sales = 3.40 normalized units, 2024-05-22..2024-05-28\n- **Eligible forecast** (DERIVED MEASURE): forecast lag1 = 2.49 normalized units, 2024-05-22..2024-05-28\n- **Forecast deviation** (DERIVED MEASURE): forecast pct error = +37%, 2024-05-22..2024-05-28\n- **Versus the 4-week baseline** (DERIVED MEASURE): sales ratio to baseline = 1.37x, 2024-05-22..2024-05-28\n- **Availability change** (DERIVED MEASURE): oos share change = -3 pts, 2024-04-24..2024-05-28\n- **Peer stores** (DERIVED MEASURE): peer median ratio = 1.31x, 2024-05-22..2024-05-28 [peers:city_3]\n- **Promotion depth change** (DERIVED MEASURE): discount depth change = +3 pts, 2024-04-24..2024-05-28\n\n**Possible explanations** (none is an established cause)\n- PLAUSIBLE EXPLANATION: possible sales censoring: sellout shape days = 3, 2024-05-22..2024-05-28; late stockout days = 3, 2024-05-22..2024-05-28\n- PLAUSIBLE EXPLANATION: forecast revision already responding: forecast revision pct = +20%, 2024-05-29..2024-06-04; forecast pct error = +37%, 2024-05-22..2024-05-28\n\n**Evidence against**\n- none found by the checks that ran\n\n**What we do not know**\n- On-hand inventory and replenishment records\n- Supplier or delivery status\n- Demand that was not met during stockouts\n- Selling prices (not in FreshRetailNet)\n- More than 90 days of history to judge seasonality\n\n**Alternatives for next week (SIMULATED DECISION, no outcome information)**\n- scenario forecast = 2.99 normalized units, 2024-05-29..2024-06-04 (A retain latest forecast; SIMULATED DECISION, no outcome information)\n- scenario forecast = 2.49 normalized units, 2024-05-29..2024-06-04 (B previous version, same target; SIMULATED DECISION, no outcome information)\n- scenario forecast = 3.40 normalized units, 2024-05-29..2024-06-04 (C last-week baseline; SIMULATED DECISION, no outcome information)\n\n**Rationale (verified free text):** Findings considered: possible sales censoring, forecast revision already responding. The movement does not yet justify a change; keep the current forecast and look again next week.",
+  "cost_usd": 0.0037567,
+  "latency_s": 14.397197008132935,
+  "input_tokens": 37575,
+  "output_tokens": 3296
+ },
+ {
+  "label": "MEASURED live trace (registered run); FRN benchmark; not a human-evaluation case",
+  "why_selected": "Submitted twice; both rejected by schema validation; deterministic Arm B fallback",
+  "case_id": "FRN-S551-P21-W07",
+  "stratum": "promotion",
+  "arm": "D",
+  "model_requested": "claude-haiku-5-5",
+  "served_models": [
+   "claude-haiku-5-5",
+   "claude-haiku-5-5",
+   "claude-haiku-5-5",
+   "claude-haiku-5-5",
+   "claude-haiku-5-5",
+   "claude-haiku-5-5"
+  ],
+  "prompt_version": "v1",
+  "prompt_hash": "2af79afb857a01a5",
+  "started_utc": "2026-12-21T21:37:02.505Z",
+  "status": "incomplete",
+  "stop": "invalid submission after one retry",
+  "rounds": 6,
+  "tool_calls": 11,
+  "steps": [
+   {
+    "ts_utc": "2026-12-21T21:37:04.154Z",
+    "round": 1,
+    "tool": "get_sales_history",
+    "kind": "establish_facts",
+    "status": "ok",
+    "params": {
+     "product": "product_21",
+     "location": "store_551",
+     "investigation_date": "2024-05-28",
+     "weeks_back": 8
+    },
+    "evidence_ids": [
+     "ev_5cad93c4de290b",
+     "ev_fdecc3e55e2fc9",
+     "ev_bb371d21eff443",
+     "ev_a1ceb7dbc8da43",
+     "ev_d05104b3a8c370",
+     "ev_9dc8b0f43b865b",
+     "ev_7b95ca7554ebd0",
+     "ev_4464956db803fc",
+     "ev_b833ade257e3f9",
+     "ev_c2a88b39c8cbd2",
+     "ev_560cac9aa540e0",
+     "ev_4dd1249777a83e",
+     "ev_d92c85e67274aa"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:37:04.173Z",
+    "round": 1,
+    "tool": "get_forecast_history",
+    "kind": "establish_facts",
+    "status": "ok",
+    "params": {
+     "product": "product_21",
+     "location": "store_551",
+     "investigation_date": "2024-05-28",
+     "weeks_back": 8
+    },
+    "evidence_ids": [
+     "ev_933ca4bb7bd59b",
+     "ev_a69e3fb95d6855",
+     "ev_f75d00d6d17024",
+     "ev_f13915d1972f46",
+     "ev_73abf3082b0cd4",
+     "ev_a09004d1c0050f",
+     "ev_b0a33c40d0a68e",
+     "ev_01c71c8b8d3c67",
+     "ev_fed0fe601cc239",
+     "ev_469d39dced869b",
+     "ev_15f252b8098603",
+     "ev_b57915da04e57f",
+     "ev_6e42ef41da67e5",
+     "ev_e65b74542994c1"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:37:05.974Z",
+    "round": 2,
+    "tool": "check_availability",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_21",
+     "location": "store_551",
+     "investigation_date": "2024-05-28",
+     "weeks_back": 4
+    },
+    "evidence_ids": [
+     "ev_895996579f3997",
+     "ev_ebb67e6c35cf3f",
+     "ev_4ecca512cb972f",
+     "ev_85346d0d7dbcd3",
+     "ev_b64573d987972b",
+     "ev_afafb7e6c2603b",
+     "ev_99977270d2b572",
+     "ev_cb3cc916a6eb79",
+     "ev_01063b7f39d126",
+     "ev_c6fe38e2ebd0a2",
+     "ev_7c924674e468ce",
+     "ev_65c0d549d72f0f",
+     "ev_1385c1f44b4aaa",
+     "ev_4d724d52be3e96",
+     "ev_4f7a0fb2cc9b85",
+     "ev_030e2c5faf0745"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:37:05.978Z",
+    "round": 2,
+    "tool": "compare_peer_stores",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_21",
+     "location": "store_551",
+     "investigation_date": "2024-05-28"
+    },
+    "evidence_ids": [
+     "ev_7248ba5152dd3b",
+     "ev_00ef0932dc16fc",
+     "ev_816ef0933527c5",
+     "ev_2d219a2a80a60a",
+     "ev_b8e848dec596aa"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:37:05.988Z",
+    "round": 2,
+    "tool": "check_promotion_history",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_21",
+     "location": "store_551",
+     "investigation_date": "2024-05-28",
+     "weeks_back": 4
+    },
+    "evidence_ids": [
+     "ev_fc0a49e73813b8",
+     "ev_ffb1970240232e",
+     "ev_10a0e0fd84cb18",
+     "ev_d604fb8ef472b1",
+     "ev_73b1c1b9a45e67",
+     "ev_267c2868690fbe",
+     "ev_1ea4e15970fbea",
+     "ev_712b91ad575aed",
+     "ev_354798a327ca5b",
+     "ev_98b065cbc467c8",
+     "ev_053960d006a922",
+     "ev_c83341ecaf55f9"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:37:08.053Z",
+    "round": 3,
+    "tool": "check_calendar_effects",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_21",
+     "location": "store_551",
+     "investigation_date": "2024-05-28"
+    },
+    "evidence_ids": [
+     "ev_f0615a61190a6b",
+     "ev_46811d6b1d5156"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:37:08.057Z",
+    "round": 3,
+    "tool": "check_category_performance",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_21",
+     "location": "store_551",
+     "investigation_date": "2024-05-28"
+    },
+    "evidence_ids": [
+     "ev_88c9a1b263d53a",
+     "ev_b28ddf54e2cd3e",
+     "ev_d99e0de052b2c7"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:37:08.063Z",
+    "round": 3,
+    "tool": "compare_alternative_actions",
+    "kind": "evaluate_alternatives",
+    "status": "ok",
+    "params": {
+     "product": "product_21",
+     "location": "store_551",
+     "investigation_date": "2024-05-28"
+    },
+    "evidence_ids": [
+     "ev_00fc26cdba72c3",
+     "ev_8f1de994911a65",
+     "ev_125e4f66a9e532",
+     "ev_eb9887e43fc58a",
+     "ev_c9b708910739b4"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:37:10.840Z",
+    "round": 4,
+    "tool": "compare_forecast_versions",
+    "kind": "challenge",
+    "status": "ok",
+    "params": {
+     "product": "product_21",
+     "location": "store_551",
+     "investigation_date": "2024-05-28",
+     "target": "next_week"
+    },
+    "evidence_ids": [
+     "ev_d5dd922dc17ab0",
+     "ev_9d7ae18b509477",
+     "ev_4eba65020a3d03"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T21:37:18.457Z",
+    "round": 5,
+    "tool": "submit_investigation",
+    "kind": "recommend",
+    "status": "invalid_submission"
+   },
+   {
+    "ts_utc": "2026-12-21T21:37:22.593Z",
+    "round": 6,
+    "tool": "submit_investigation",
+    "kind": "recommend",
+    "status": "invalid_submission"
+   }
+  ],
+  "submissions": [
+   {
+    "submission": {
+     "case_id": "FRN-S551-P21-W07",
+     "findings": [
+      {
+       "finding": "promotion_associated_movement",
+       "assessment": "plausible_explanation",
+       "supporting_evidence": [
+        "ev_712b91ad575aed",
+        "ev_98b065cbc467c8",
+        "ev_267c2868690fbe"
+       ],
+       "contradicting_evidence": [
+        "ev_c83341ecaf55f9"
+       ]
+      },
+      {
+       "finding": "widespread_movement",
+       "assessment": "observed_pattern",
+       "supporting_evidence": [
+        "ev_00ef0932dc16fc",
+        "ev_2d219a2a80a60a"
+       ],
+       "contradicting_evidence": [
+        "ev_4464956db803fc",
+        "ev_560cac9aa540e0"
+       ]
+      },
+      {
+       "finding": "forecast_revision_already_responding",
+       "assessment": "observed_pattern",
+       "supporting_evidence": [
+        "ev_9d7ae18b509477",
+        "ev_4eba65020a3d03"
+       ],
+       "contradicting_evidence": [
+        "ev_4464956db803fc"
+       ]
+      },
+      {
+       "finding": "persistent_forecast_bias",
+       "assessment": "observed_pattern",
+       "supporting_evidence": [
+        "ev_b57915da04e57f",
+        "ev_15f252b8098603",
+        "ev_6e42ef41da67e5"
+       ],
+       "contradicting_evidence": []
+      },
+      {
+       "finding": "possible_sales_censoring",
+       "assessment": "unconfirmed_hypothesis",
+       "supporting_evidence": [
+        "ev_cb3cc916a6eb79"
+       ],
+       "contradicting_evidence": [
+        "ev_99977270d2b572",
+        "ev_c6fe38e2ebd0a2",
+        "ev_030e2c5faf0745"
+       ]
+      },
+      {
+       "finding": "conflicting_evidence",
+       "assessment": "observed_pattern",
+       "supporting_evidence": [
+        "ev_00ef0932dc16fc",
+        "ev_b28ddf54e2cd3e"
+       ],
+       "contradicting_evidence": [
+        "ev_4464956db803fc",
+        "ev_f0615a61190a6b"
+       ]
+      }
+     ],
+     "evidence_sufficient": false,
+     "recommended_action": "monitor_next_period",
+     "action_supporting_evidence": [
+      "ev_4464956db803fc",
+      "ev_560cac9aa540e0",
+      "ev_9d7ae18b509477",
+      "ev_00ef0932dc16fc"
+     ],
+     "action_contradicting_evidence": [
+      "ev_bb371d21eff443",
+      "ev_712b91ad575aed",
+      "ev_b57915da04e57f",
+      "ev_99977270d2b572"
+     ],
+     "missing_information": [
+      "promotion_mechanics_and_plans",
+      "on_hand_inventory",
+      "store_events_or_closures",
+      "competitor_activity",
+      "longer_history_for_seasonality",
+      "true_unconstrained_demand"
+     ],
+     "rationale": "The upward movement in the focal store is large and recent, and it coincides with a sharp rise in recorded promotion activity days. Availability improved over the window, so stockout censoring does not explain the rise. Peer stores in the city moved up only modestly and most did not move the same way, and the category showed little change. The forecast was already revised upward for next week, yet it still sits well below the latest observed week and has under-forecast recently. Persistence beyond the promotion period is not yet visible, so the evidence is mixed and insufficient for a directional adjustment. Monitoring the next period, and checking promotion plans, is the proportionate step."
+    },
+    "validation_errors": [
+     {
+      "type": "string_too_long",
+      "field": "rationale",
+      "msg": "String should have at most 500 characters"
+     }
+    ]
+   },
+   {
+    "submission": {
+     "case_id": "FRN-S551-P21-W07",
+     "findings": [
+      {
+       "finding": "promotion_associated_movement",
+       "assessment": "plausible_explanation",
+       "supporting_evidence": [
+        "ev_712b91ad575aed",
+        "ev_98b065cbc467c8",
+        "ev_267c2868690fbe"
+       ],
+       "contradicting_evidence": [
+        "ev_c83341ecaf55f9"
+       ]
+      },
+      {
+       "finding": "widespread_movement",
+       "assessment": "observed_pattern",
+       "supporting_evidence": [
+        "ev_00ef0932dc16fc",
+        "ev_2d219a2a80a60a"
+       ],
+       "contradicting_evidence": [
+        "ev_4464956db803fc",
+        "ev_560cac9aa540e0"
+       ]
+      },
+      {
+       "finding": "forecast_revision_already_responding",
+       "assessment": "observed_pattern",
+       "supporting_evidence": [
+        "ev_9d7ae18b509477",
+        "ev_4eba65020a3d03"
+       ],
+       "contradicting_evidence": [
+        "ev_4464956db803fc"
+       ]
+      },
+      {
+       "finding": "persistent_forecast_bias",
+       "assessment": "observed_pattern",
+       "supporting_evidence": [
+        "ev_b57915da04e57f",
+        "ev_15f252b8098603",
+        "ev_6e42ef41da67e5"
+       ],
+       "contradicting_evidence": []
+      },
+      {
+       "finding": "possible_sales_censoring",
+       "assessment": "unconfirmed_hypothesis",
+       "supporting_evidence": [
+        "ev_cb3cc916a6eb79"
+       ],
+       "contradicting_evidence": [
+        "ev_99977270d2b572",
+        "ev_c6fe38e2ebd0a2",
+        "ev_030e2c5faf0745"
+       ]
+      },
+      {
+       "finding": "conflicting_evidence",
+       "assessment": "observed_pattern",
+       "supporting_evidence": [
+        "ev_00ef0932dc16fc",
+        "ev_b28ddf54e2cd3e"
+       ],
+       "contradicting_evidence": [
+        "ev_4464956db803fc",
+        "ev_f0615a61190a6b"
+       ]
+      }
+     ],
+     "evidence_sufficient": false,
+     "recommended_action": "monitor_next_period",
+     "action_supporting_evidence": [
+      "ev_4464956db803fc",
+      "ev_560cac9aa540e0",
+      "ev_9d7ae18b509477",
+      "ev_00ef0932dc16fc"
+     ],
+     "action_contradicting_evidence": [
+      "ev_bb371d21eff443",
+      "ev_712b91ad575aed",
+      "ev_b57915da04e57f",
+      "ev_99977270d2b572"
+     ],
+     "missing_information": [
+      "promotion_mechanics_and_plans",
+      "on_hand_inventory",
+      "store_events_or_closures",
+      "competitor_activity",
+      "longer_history_for_seasonality",
+      "true_unconstrained_demand"
+     ],
+     "rationale": "The upward movement in this store is large and recent and coincides with a sharp rise in recorded promotion activity days. Availability improved over the window, so stockout censoring does not explain the rise. Peer stores in the city rose only modestly and most did not move the same way, and the category was little changed. The forecast was already revised upward for next week but still sits well below the latest observed week. Persistence beyond the promotion period is not yet visible, so the evidence is mixed. Monitoring the next period and checking promotion plans is the proportionate step."
+    },
+    "validation_errors": [
+     {
+      "type": "string_too_long",
+      "field": "rationale",
+      "msg": "String should have at most 500 characters"
+     }
+    ]
+   }
+  ],
+  "verification": null,
+  "decision_source": "arm_B_fallback",
+  "card_status": "ai_rejected_fallback_to_arm_b",
+  "final_action_shown_to_planner": "review_promotional_assumptions",
+  "fallback_card_markdown": "### INV-D-FRN-S551-P21-W07\n> Independent real retail investigation benchmark. Sales quantities are normalized. Financial values and actual lost demand are unavailable.\n\n**product_21 at store_551**, week 2024-05-22..2024-05-28 (investigated 2024-05-28). Exception codes: E2, E4, E9. Priority 4.39 (normalized volume exposure x (1 + 0.25 x persistence weeks); FRN ranking only).\n\n**Recommended next step:** Review promotional assumptions. Owner: Commercial / promotions. Approval required: no. Review: Next demand review. Would change if: Promotion fields are found to be wrong, or the movement persists without a promotion change.\n**Status:** ai_rejected_fallback_to_arm_b (arm B, deterministic, no AI).\n\n**Facts and measures**\n- **Observed sales** (OBSERVED FACT): weekly sales = 6.00 normalized units, 2024-05-22..2024-05-28\n- **Eligible forecast** (DERIVED MEASURE): forecast lag1 = 3.08 normalized units, 2024-05-22..2024-05-28\n- **Forecast deviation** (DERIVED MEASURE): forecast pct error = +95%, 2024-05-22..2024-05-28\n- **Versus the 4-week baseline** (DERIVED MEASURE): sales ratio to baseline = 1.95x, 2024-05-22..2024-05-28\n- **Availability change** (DERIVED MEASURE): oos share change = -27 pts, 2024-04-24..2024-05-28\n- **Peer stores** (DERIVED MEASURE): peer median ratio = 1.24x, 2024-05-22..2024-05-28 [peers:city_0]\n- **Promotion depth change** (DERIVED MEASURE): discount depth change = +4 pts, 2024-04-24..2024-05-28\n\n**Possible explanations** (none is an established cause)\n- PLAUSIBLE EXPLANATION: promotion associated movement: discount depth change = +4 pts, 2024-04-24..2024-05-28; activity share change = +54 pts, 2024-04-24..2024-05-28\n- PLAUSIBLE EXPLANATION: persistent forecast bias: forecast bias 4wk = -33%, 2024-05-01..2024-05-28\n\n**Evidence against**\n- none found by the checks that ran\n\n**What we do not know**\n- Promotion mechanics and future promotion plans\n- Competitor activity\n- Selling prices (not in FreshRetailNet)\n- More than 90 days of history to judge seasonality\n\n**Alternatives for next week (SIMULATED DECISION, no outcome information)**\n- scenario forecast = 4.00 normalized units, 2024-05-29..2024-06-04 (A retain latest forecast; SIMULATED DECISION, no outcome information)\n- scenario forecast = 3.08 normalized units, 2024-05-29..2024-06-04 (B previous version, same target; SIMULATED DECISION, no outcome information)\n- scenario forecast = 6.00 normalized units, 2024-05-29..2024-06-04 (C last-week baseline; SIMULATED DECISION, no outcome information)\n\n**Rationale (verified free text):** Findings considered: promotion associated movement, persistent forecast bias. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+  "cost_usd": 0.0067817,
+  "latency_s": 20.087430000305176,
+  "input_tokens": 68984,
+  "output_tokens": 4713
+ }
+]

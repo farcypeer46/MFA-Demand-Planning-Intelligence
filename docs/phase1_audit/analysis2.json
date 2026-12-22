@@ -1,0 +1,292 @@
+{
+ "store_vs_state_cut": {
+  "store_cut_weeks": 21109,
+  "state_weeks_any_store_cut": 14615,
+  "state_cut_weeks": 7036,
+  "any_store_cut_but_no_state_cut": 7839,
+  "state_cut_without_store_cut": 260,
+  "state_cut_all_priced_stores_cut": 1257
+ },
+ "inactive_effect_state": {
+  "raw_priced_state_weeks": 1094450,
+  "on_sale_state_weeks": 1038290,
+  "removed_by_inactive": 56160,
+  "onsale_not_raw": 0
+ },
+ "precision_reproduction": {
+  "temporary_episode_weeks": "3132",
+  "all_cut_weeks": 7036,
+  "share": 0.4451392836839113,
+  "unresolved_end_weeks": "34",
+  "temp_weeks_le264": null
+ },
+ "feed": {
+  "rows": 1975,
+  "cols": [
+   "promo_id",
+   "retailer_item_nbr",
+   "region",
+   "start_date",
+   "end_date",
+   "promo_retail",
+   "base_retail",
+   "event_type",
+   "status",
+   "published_date"
+  ],
+  "dtypes": {
+   "promo_id": "object",
+   "retailer_item_nbr": "object",
+   "region": "object",
+   "start_date": "object",
+   "end_date": "object",
+   "promo_retail": "float64",
+   "base_retail": "float64",
+   "event_type": "object",
+   "status": "object",
+   "published_date": "object"
+  },
+  "nulls": {
+   "promo_id": 0,
+   "retailer_item_nbr": 0,
+   "region": 0,
+   "start_date": 0,
+   "end_date": 0,
+   "promo_retail": 0,
+   "base_retail": 0,
+   "event_type": 0,
+   "status": 0,
+   "published_date": 0
+  },
+  "dup_promo_id": 5,
+  "dup_full": 5,
+  "status": {
+   "APPROVED": 1975
+  },
+  "regions": {
+   "TX": 1429,
+   "WI": 341,
+   "CA": 205
+  },
+  "start_min": "2011-02-05",
+  "start_max": "2016-05-07",
+  "pub_min": "2011-01-29",
+  "pub_max": "2016-03-12",
+  "event_type": {
+   "TPR": 1975
+  },
+  "xw_rows": 1612,
+  "xw_cols": [
+   "retailer_item_nbr",
+   "item_id"
+  ],
+  "xw_dup_item": 0,
+  "xw_dup_ri": 0,
+  "unknown_ri": 5,
+  "rows_start_ge_265": 61,
+  "rows_start_263_264": 11,
+  "rows_start_unmapped": 0
+ },
+ "promo_events_detail": {
+  "by_split_known_le264": {
+   "calendar": 1940,
+   "cycle": 65,
+   "dev": 185
+  },
+  "calendar_start_ge265_known_le264": 46,
+  "action": {
+   "new": 2148,
+   "cancel": 45,
+   "revise": 12
+  },
+  "dup_key": 38
+ },
+ "promo_feed_issues": [
+  [
+   "duplicate feed row id",
+   5
+  ],
+  [
+   "retailer item not in the crosswalk",
+   5
+  ],
+  [
+   "end date before start date",
+   5
+  ],
+  [
+   "promo price not below regular price",
+   5
+  ]
+ ],
+ "recon_status": [
+  [
+   "calendar",
+   "calendar_only",
+   1860
+  ],
+  [
+   "cycle",
+   "cancelled_by_email",
+   9
+  ],
+  [
+   "cycle",
+   "confirmed",
+   23
+  ],
+  [
+   "cycle",
+   "email_changes_calendar",
+   15
+  ],
+  [
+   "cycle",
+   "email_only",
+   8
+  ],
+  [
+   "dev",
+   "cancelled_by_email",
+   9
+  ],
+  [
+   "dev",
+   "confirmed",
+   57
+  ],
+  [
+   "dev",
+   "email_changes_calendar",
+   25
+  ],
+  [
+   "dev",
+   "email_only",
+   77
+  ]
+ ],
+ "masking": {
+  "sample_series": 400,
+  "fast_series": 42,
+  "rate_of_fast_quantiles": {
+   "0": 2.0030075187969927,
+   "0.5": 2.654203197524497,
+   "1": 9.332741792369122
+  },
+  "sample_rate_quantiles": {
+   "0": 0.024612092027822365,
+   "0.25": 0.17284744423291065,
+   "0.5": 0.37939958592132506,
+   "0.75": 0.8732129678439642,
+   "0.9": 2.101319535878868,
+   "1": 9.332741792369122
+  },
+  "share_sample_series_fast": 0.105,
+  "attempts": {
+   "total": 200,
+   "short_series": 0,
+   "overlap_or_zero": 17
+  },
+  "masks": 183,
+  "series_masked": 42,
+  "masked_days": 2593,
+  "L_counts": {
+   "7": 10,
+   "8": 10,
+   "9": 14,
+   "10": 7,
+   "11": 15,
+   "12": 8,
+   "13": 18,
+   "14": 11,
+   "15": 14,
+   "16": 13,
+   "17": 14,
+   "18": 17,
+   "19": 14,
+   "20": 8,
+   "21": 10
+  },
+  "cats_masked": {
+   "HOUSEHOLD": 114,
+   "HOBBIES": 69
+  },
+  "states_masked": {
+   "TX": 82,
+   "CA": 79,
+   "WI": 22
+  },
+  "TP_days": 2495,
+  "FP_days": 117,
+  "FN_days": 98,
+  "TN_days": 615775,
+  "day_precision": 0.9552067381316999,
+  "day_recall": 0.9622059390667181,
+  "day_f1": 0.9586935638808838,
+  "run_detected": 177,
+  "run_recall": 0.9672131147540983,
+  "masked_days_inactive": 82,
+  "masked_days_already_flagged_in_clean": 46,
+  "truth_units": 9870.0,
+  "imput_method_wape": 0.6790707772470691,
+  "imput_method_mae": 2.5848162635667458,
+  "no_correction_wape": 1.0,
+  "no_correction_mae": 3.8064018511376783,
+  "oracle_trailing28_wape": 0.6734838616297583,
+  "oracle_trailing7_wape": 0.682023447676943,
+  "same_day_last_year_wape": 0.9936170212765958,
+  "oracle_trailing28_mae": 2.5635502176188636,
+  "method_bias": -0.04312490953828339
+ },
+ "masking_by_rate_band_SUPPLEMENTARY": [
+  {
+   "band": "0-0.25",
+   "series": 144,
+   "masks": 182,
+   "run_recall": 0.23626373626373626,
+   "day_precision": 0.7431629013079667,
+   "clean_flagged_days_share_of_onsale": 0.05410975856715343
+  },
+  {
+   "band": "0.25-0.5",
+   "series": 95,
+   "masks": 251,
+   "run_recall": 0.6215139442231076,
+   "day_precision": 0.8685960109503325,
+   "clean_flagged_days_share_of_onsale": 0.08539311113295972
+  },
+  {
+   "band": "0.5-1.0",
+   "series": 78,
+   "masks": 257,
+   "run_recall": 0.8443579766536965,
+   "day_precision": 0.9364796675571386,
+   "clean_flagged_days_share_of_onsale": 0.059646283666628136
+  },
+  {
+   "band": "1.0-2.0",
+   "series": 41,
+   "masks": 261,
+   "run_recall": 0.89272030651341,
+   "day_precision": 0.959154113557358,
+   "clean_flagged_days_share_of_onsale": 0.04760209530590449
+  },
+  {
+   "band": "2.0-1000000000.0",
+   "series": 42,
+   "masks": 272,
+   "run_recall": 0.9485294117647058,
+   "day_precision": 0.9855835874688107,
+   "clean_flagged_days_share_of_onsale": 0.03523474104587906
+  }
+ ],
+ "portfolio_rate_distribution": {
+  "0.25": 0.18417386146813117,
+  "0.5": 0.38525012893243943,
+  "0.75": 0.8545033082505473,
+  "0.9": 1.807598492209825,
+  "0.99": 7.346750566844947
+ },
+ "portfolio_share_rate_ge2": 0.08697270471464019
+}

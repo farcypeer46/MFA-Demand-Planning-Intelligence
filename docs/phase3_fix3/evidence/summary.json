@@ -1,0 +1,318 @@
+{
+ "label": "MEASURED offline. Verifier re-checks of recorded answers are diagnostics, not new AI evaluations.",
+ "replay": {
+  "answers_with_a_valid_submission": 137,
+  "reproduced": 137
+ },
+ "verifiers": {
+  "v1": {
+   "recorded": {},
+   "verifier_2_0": {},
+   "verifier_2_1": {}
+  },
+  "fix1-pilot1": {
+   "recorded": {
+    "accepted": 9,
+    "rejected": 1
+   },
+   "verifier_2_0": {
+    "rejected": 7,
+    "accepted": 3
+   },
+   "verifier_2_1": {
+    "rejected": 7,
+    "accepted": 3
+   }
+  },
+  "fix1": {
+   "recorded": {
+    "accepted": 104,
+    "rejected": 15,
+    "repaired": 1
+   },
+   "verifier_2_0": {
+    "accepted": 28,
+    "rejected": 91,
+    "repaired": 1
+   },
+   "verifier_2_1": {
+    "accepted": 28,
+    "rejected": 91,
+    "repaired": 1
+   }
+  },
+  "fix2-pilot1": {
+   "recorded": {
+    "accepted": 6,
+    "rejected": 1
+   },
+   "verifier_2_0": {
+    "accepted": 6,
+    "rejected": 1
+   },
+   "verifier_2_1": {
+    "rejected": 2,
+    "accepted": 5
+   }
+  }
+ },
+ "changed_by_2_1": [
+  {
+   "experiment": "fix2-pilot1",
+   "case_id": "FRN-S781-P151-W05",
+   "arm": "D",
+   "recorded": "accepted",
+   "verifier_2_0": "accepted",
+   "verifier_2_1": "rejected",
+   "failures_2_1": [
+    "stockout_duration_contradiction: 'several full-day sellouts' needs 2 full day(s); full days 0.0, partial days 5.0"
+   ],
+   "doubted_hypotheses": [],
+   "proposal": "rejected",
+   "proposal_failures": [
+    "stockout_duration_contradiction"
+   ]
+  }
+ ],
+ "doubted_hypothesis_proposal": {
+  "previously_accepted_fix1_answers": 105,
+  "rejected_by_2_1": 76,
+  "rejected_by_2_1_but_not_by_the_proposal": 14,
+  "answers": [
+   [
+    "fix1-pilot1",
+    "FRN-S704-P23-W07",
+    "C",
+    [
+     "availability_deterioration"
+    ],
+    "accepted"
+   ],
+   [
+    "fix1",
+    "FRN-S544-P670-W08",
+    "D",
+    [
+     "availability_deterioration"
+    ],
+    "accepted"
+   ],
+   [
+    "fix1",
+    "FRN-S508-P473-W08",
+    "D",
+    [
+     "availability_deterioration"
+    ],
+    "accepted"
+   ],
+   [
+    "fix1",
+    "FRN-S68-P76-W07",
+    "D",
+    [
+     "availability_deterioration",
+     "localized_movement"
+    ],
+    "accepted"
+   ],
+   [
+    "fix1",
+    "FRN-S344-P694-W08",
+    "C",
+    [
+     "availability_deterioration"
+    ],
+    "accepted"
+   ],
+   [
+    "fix1",
+    "FRN-S344-P694-W08",
+    "D",
+    [
+     "availability_deterioration"
+    ],
+    "accepted"
+   ],
+   [
+    "fix1",
+    "FRN-S62-P635-W08",
+    "D",
+    [
+     "availability_deterioration"
+    ],
+    "accepted"
+   ],
+   [
+    "fix1",
+    "FRN-S515-P343-W08",
+    "D",
+    [
+     "availability_deterioration"
+    ],
+    "accepted"
+   ],
+   [
+    "fix1",
+    "FRN-S475-P11-W08",
+    "D",
+    [
+     "availability_deterioration"
+    ],
+    "accepted"
+   ],
+   [
+    "fix1",
+    "FRN-S501-P768-W07",
+    "D",
+    [
+     "availability_deterioration"
+    ],
+    "accepted"
+   ],
+   [
+    "fix1",
+    "FRN-S722-P858-W08",
+    "D",
+    [
+     "availability_deterioration"
+    ],
+    "accepted"
+   ],
+   [
+    "fix1",
+    "FRN-S364-P200-W08",
+    "C",
+    [
+     "availability_deterioration"
+    ],
+    "accepted"
+   ],
+   [
+    "fix1",
+    "FRN-S340-P631-W08",
+    "C",
+    [
+     "availability_deterioration"
+    ],
+    "accepted"
+   ],
+   [
+    "fix1",
+    "FRN-S340-P631-W08",
+    "D",
+    [
+     "availability_deterioration"
+    ],
+    "accepted"
+   ],
+   [
+    "fix1",
+    "FRN-S181-P99-W07",
+    "C",
+    [
+     "availability_deterioration"
+    ],
+    "accepted"
+   ]
+  ]
+ },
+ "frn_deterministic": {
+  "outputs": 120,
+  "identical_to_fix2_apart_from_the_duration_statement": 120,
+  "accepted_by_verifier_2_1": 120,
+  "stockout_duration_in_the_60_cases": {
+   "partial_days_only": 42,
+   "full_days": 11,
+   "none": 7
+  }
+ },
+ "m5": {
+  "detected": 55897,
+  "compared": 200,
+  "eligible_regions": {
+   "2.0": 181,
+   "0.0": 11,
+   "1.0": 8
+  },
+  "states": {
+   "before": {
+    "accepted": 200
+   },
+   "after": {
+    "accepted": 200
+   }
+  },
+  "insufficient_evidence_finding": {
+   "before": 200,
+   "after": 27
+  },
+  "evidence_sufficient": {
+   "before": {
+    "False": 200
+   },
+   "after": {
+    "False": 191,
+    "True": 9
+   }
+  },
+  "actions": {
+   "before": {
+    "monitor_next_period": 200
+   },
+   "after": {
+    "retain_pending_evidence": 157,
+    "monitor_next_period": 29,
+    "investigate_availability": 9,
+    "review_downward_adjustment": 3,
+    "review_upward_adjustment": 2
+   }
+  },
+  "peer_status_after": {
+   "regions_disagree": 94,
+   "regions_shared": 55,
+   "regions_not_shared": 32,
+   "insufficient": 19
+  },
+  "action_changes": {
+   "monitor_next_period -> retain_pending_evidence": 157,
+   "monitor_next_period -> investigate_availability": 9,
+   "monitor_next_period -> review_downward_adjustment": 3,
+   "monitor_next_period -> review_upward_adjustment": 2
+  },
+  "findings_after": {
+   "possible_temporary_fluctuation (plausible_explanation)": 127,
+   "forecast_revision_already_responding (plausible_explanation)": 84,
+   "persistent_forecast_bias (plausible_explanation)": 58,
+   "regional_movement_shared (observed_pattern)": 55,
+   "availability_deterioration (unconfirmed_hypothesis)": 36,
+   "regional_movement_not_shared (observed_pattern)": 32,
+   "insufficient_evidence (observed_pattern)": 27,
+   "availability_improvement (observed_pattern)": 11,
+   "promotion_associated_movement (unconfirmed_hypothesis)": 9,
+   "availability_deterioration (plausible_explanation)": 4
+  },
+  "sufficient_without_any_non_peer_finding": 0
+ },
+ "cost_usd": {
+  "label": "ESTIMATED; expected = fix2 pilot cost, plus output up to the new limit where cut off",
+  "C": {
+   "expected_mean": 0.004471823,
+   "conservative_mean_fix2": 0.0080650625,
+   "conservative_mean": 0.013323920833333332
+  },
+  "D": {
+   "expected_mean": 0.005847611000000001,
+   "conservative_mean_fix2": 0.05082993541666667,
+   "conservative_mean": 0.09083148958333334
+  },
+  "pilot_5_cases": {
+   "expected": 0.051597170000000005,
+   "conservative": 0.5207770520833334
+  },
+  "registered_60_cases": {
+   "expected": 0.6191660400000001,
+   "conservative": 6.249324625000001
+  }
+ }
+}

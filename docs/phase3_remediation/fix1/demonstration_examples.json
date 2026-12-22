@@ -1,0 +1,2034 @@
+[
+ {
+  "label": "MEASURED live pilot trace; development case previously inspected; not an evaluation result",
+  "case_id": "FRN-S140-P345-W09",
+  "arm": "D",
+  "model_requested": "claude-haiku-5-5",
+  "served_models": [
+   "claude-haiku-5-5"
+  ],
+  "prompt_version": "v2",
+  "prompt_hash": "8c0df5b0672efa89",
+  "effort": "medium",
+  "started_utc": "2026-12-21T22:06:29.636Z",
+  "status": "submitted",
+  "verification": "accepted",
+  "verification_failures": [],
+  "decision_source": "ai",
+  "card_status": "accepted",
+  "tool_calls": 9,
+  "steps": [
+   {
+    "ts_utc": "2026-12-21T22:06:31.006Z",
+    "round": 1,
+    "tool": "get_sales_history",
+    "kind": "establish_facts",
+    "status": "ok",
+    "params": {
+     "product": "product_345",
+     "location": "store_140",
+     "investigation_date": "2024-06-11",
+     "weeks_back": 8
+    },
+    "evidence_ids": [
+     "ev_7500bd1474f2f5",
+     "ev_759bbe02200d83",
+     "ev_027ca606ea3e8b",
+     "ev_5e3fcb3c939abd",
+     "ev_ffca9f28628ad9",
+     "ev_a7d8b95b94a1eb",
+     "ev_dffb5a4651fa43",
+     "ev_0195631cf7975c",
+     "ev_263f5c0cafc5bc",
+     "ev_1f643be18530b6",
+     "ev_1ff12383e85c90",
+     "ev_7145a15037f064",
+     "ev_f872e7b70f8cdb"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:06:31.020Z",
+    "round": 1,
+    "tool": "get_forecast_history",
+    "kind": "establish_facts",
+    "status": "ok",
+    "params": {
+     "product": "product_345",
+     "location": "store_140",
+     "investigation_date": "2024-06-11",
+     "weeks_back": 8
+    },
+    "evidence_ids": [
+     "ev_83554c11616321",
+     "ev_59ad60975f93d7",
+     "ev_8fd1e55203af3a",
+     "ev_26fb4e0f94f0f6",
+     "ev_f6c46f60b1fde4",
+     "ev_77ee9b45055dc9",
+     "ev_3a08979bd1be02",
+     "ev_6acf71440b6221",
+     "ev_0f5667ee366234",
+     "ev_a8da402d574ad2",
+     "ev_d281d7bd12a674",
+     "ev_e6a7ccbf4b58f6",
+     "ev_181934329dbcea",
+     "ev_e850f889866116",
+     "ev_3905ac9aa348c3",
+     "ev_101f68b1082ec9",
+     "ev_6da0f131845b2a",
+     "ev_32826b1daae8b9",
+     "ev_3893750ef439a9",
+     "ev_99ab9bc8b91788"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:06:33.374Z",
+    "round": 2,
+    "tool": "check_availability",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_345",
+     "location": "store_140",
+     "investigation_date": "2024-06-11",
+     "weeks_back": 4
+    },
+    "evidence_ids": [
+     "ev_7f25763016bb07",
+     "ev_89981b14f7da77",
+     "ev_e8c6b0b73426cc",
+     "ev_21cc8159bc9f4f",
+     "ev_b7ab70d572e87f",
+     "ev_54ae35580767c3",
+     "ev_54d6da5b1d0bbe",
+     "ev_fe1820030cd0f0",
+     "ev_e925791532f152",
+     "ev_7269f239a3dce4",
+     "ev_ab492d6ed17596",
+     "ev_4cf7d2cc1d1a21",
+     "ev_327ef3ff22279b",
+     "ev_9eba6699366dc3",
+     "ev_ac899f3a639977",
+     "ev_29255325f161b1"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:06:33.378Z",
+    "round": 2,
+    "tool": "compare_peer_stores",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_345",
+     "location": "store_140",
+     "investigation_date": "2024-06-11"
+    },
+    "evidence_ids": [
+     "ev_cdc636afdadb60",
+     "ev_e4e166d47c52bb",
+     "ev_69275246814426",
+     "ev_9d764d5199ba36",
+     "ev_2f6aae66204ed5"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:06:33.387Z",
+    "round": 2,
+    "tool": "check_promotion_history",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_345",
+     "location": "store_140",
+     "investigation_date": "2024-06-11",
+     "weeks_back": 4
+    },
+    "evidence_ids": [
+     "ev_adc17722f223e2",
+     "ev_8a2b55135fabcb",
+     "ev_b6cbbd61ff4796",
+     "ev_5ea2801ec7ce56",
+     "ev_7ccb9c0f3dcb80",
+     "ev_97b0f9c71860b5",
+     "ev_048d425eea4837",
+     "ev_defc0b7fcb0fb0",
+     "ev_4808371e0c2bc7",
+     "ev_0cea2275d1f383",
+     "ev_e9e6c353786fd5",
+     "ev_211a57a553a84c"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:06:33.389Z",
+    "round": 2,
+    "tool": "check_store_performance",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_345",
+     "location": "store_140",
+     "investigation_date": "2024-06-11"
+    },
+    "evidence_ids": [
+     "ev_34fc4a33fe5cc5",
+     "ev_e3964fc7fc3c95",
+     "ev_e3ae5f8289f883",
+     "ev_9be214b22ea41d"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:06:35.516Z",
+    "round": 3,
+    "tool": "compare_forecast_versions",
+    "kind": "challenge",
+    "status": "ok",
+    "params": {
+     "product": "product_345",
+     "location": "store_140",
+     "investigation_date": "2024-06-11",
+     "target": "exception_week"
+    },
+    "evidence_ids": [
+     "ev_903076ed270a86",
+     "ev_3dcc4a2a1e63ee",
+     "ev_f2149fd3117204"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:06:35.519Z",
+    "round": 3,
+    "tool": "compare_alternative_actions",
+    "kind": "evaluate_alternatives",
+    "status": "ok",
+    "params": {
+     "product": "product_345",
+     "location": "store_140",
+     "investigation_date": "2024-06-11"
+    },
+    "evidence_ids": [
+     "ev_7bdfc421a7e942",
+     "ev_dd7ddf0b264f06",
+     "ev_a2f6753ddb6b7f",
+     "ev_3f2cdc59cd8eba",
+     "ev_d644a0b1898596"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:06:43.232Z",
+    "round": 4,
+    "tool": "submit_investigation",
+    "kind": "recommend",
+    "status": "submitted"
+   }
+  ],
+  "submission": {
+   "case_id": "FRN-S140-P345-W09",
+   "findings": [
+    {
+     "finding": "localized_movement",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_e4e166d47c52bb",
+      "ev_9d764d5199ba36",
+      "ev_e3ae5f8289f883"
+     ],
+     "contradicting_evidence": [
+      "ev_ffca9f28628ad9"
+     ]
+    },
+    {
+     "finding": "availability_deterioration",
+     "assessment": "plausible_explanation",
+     "supporting_evidence": [
+      "ev_54d6da5b1d0bbe",
+      "ev_e925791532f152",
+      "ev_ac899f3a639977"
+     ],
+     "contradicting_evidence": [
+      "ev_29255325f161b1"
+     ]
+    },
+    {
+     "finding": "possible_sales_censoring",
+     "assessment": "plausible_explanation",
+     "supporting_evidence": [
+      "ev_fe1820030cd0f0",
+      "ev_ab492d6ed17596",
+      "ev_4cf7d2cc1d1a21",
+      "ev_9eba6699366dc3"
+     ],
+     "contradicting_evidence": [
+      "ev_9be214b22ea41d"
+     ]
+    },
+    {
+     "finding": "promotion_associated_movement",
+     "assessment": "unconfirmed_hypothesis",
+     "supporting_evidence": [
+      "ev_defc0b7fcb0fb0",
+      "ev_0cea2275d1f383"
+     ],
+     "contradicting_evidence": [
+      "ev_8a2b55135fabcb"
+     ]
+    },
+    {
+     "finding": "persistent_forecast_bias",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_6da0f131845b2a",
+      "ev_99ab9bc8b91788"
+     ],
+     "contradicting_evidence": [
+      "ev_f2149fd3117204"
+     ]
+    }
+   ],
+   "evidence_sufficient": true,
+   "recommended_action": "investigate_availability",
+   "action_supporting_evidence": [
+    "ev_54d6da5b1d0bbe",
+    "ev_fe1820030cd0f0",
+    "ev_e4e166d47c52bb",
+    "ev_6da0f131845b2a"
+   ],
+   "action_contradicting_evidence": [
+    "ev_29255325f161b1",
+    "ev_f2149fd3117204",
+    "ev_9be214b22ea41d"
+   ],
+   "missing_information": [
+    "on_hand_inventory",
+    "supplier_or_delivery_status",
+    "true_unconstrained_demand"
+   ],
+   "rationale": "The sales decline is localized to this store, with peers holding much closer to baseline and out-of-stock time rising in the exception week. Observed sales may be censored by stockouts, so a downward forecast cut is not yet supported. Confirm stock position before any forecast change."
+  },
+  "card_markdown_shown_to_planner": "### INV-D-FRN-S140-P345-W09\n> Independent real retail investigation benchmark. Sales quantities are normalized. Financial values and actual lost demand are unavailable.\n\n**product_345 at store_140**, week 2024-06-05..2024-06-11 (investigated 2024-06-11). Exception codes: E1, E3, E9. Priority 3.00 (normalized volume exposure x (1 + 0.25 x persistence weeks); FRN ranking only).\n\n**Recommended next step:** Investigate product availability. Owner: Supply / replenishment. Approval required: no. Review: Within 2 business days. Would change if: Availability recovers and sales stay low (then demand, not supply, is the question).\n**Status:** accepted (arm D, model claude-haiku-5-5, prompt v2).\n\n**Facts and measures**\n- **Observed sales** (OBSERVED FACT): weekly sales = 3.30 normalized units, 2024-06-05..2024-06-11\n- **Eligible forecast** (DERIVED MEASURE): forecast lag1 = 5.30 normalized units, 2024-06-05..2024-06-11\n- **Forecast deviation** (DERIVED MEASURE): forecast pct error = -38%, 2024-06-05..2024-06-11\n- **Versus the 4-week baseline** (DERIVED MEASURE): sales ratio to baseline = 0.62x, 2024-06-05..2024-06-11\n- **Availability change** (DERIVED MEASURE): oos share change = +14 pts, 2024-05-08..2024-06-11\n- **Peer stores** (DERIVED MEASURE): peer median ratio = 0.78x, 2024-06-05..2024-06-11 [peers:city_0]\n- **Promotion depth change** (DERIVED MEASURE): discount depth change = -11 pts, 2024-05-08..2024-06-11\n\n**Possible explanations** (none is an established cause)\n- OBSERVED PATTERN: localized movement: peer median ratio = 0.78x, 2024-06-05..2024-06-11 [peers:city_0]; peer share same direction = 26%, 2024-06-05..2024-06-11 [peers:city_0]; store median ratio = 0.96x, 2024-06-05..2024-06-11 [store_140:other_products]\n- PLAUSIBLE EXPLANATION: availability deterioration: oos share = 36%, 2024-06-05..2024-06-11; oos share baseline = 21%, 2024-05-08..2024-06-04; weeks with material stockout = 3, 2024-05-15..2024-06-11\n- PLAUSIBLE EXPLANATION: possible sales censoring: material stockout days = 2, 2024-06-05..2024-06-11; late stockout days = 3, 2024-06-05..2024-06-11; early stockout days = 2, 2024-06-05..2024-06-11; max consecutive oos hours = 12, 2024-06-05..2024-06-11\n- UNCONFIRMED HYPOTHESIS: promotion associated movement: activity share = 0%, 2024-06-05..2024-06-11; activity share change = -79 pts, 2024-05-08..2024-06-11\n- OBSERVED PATTERN: persistent forecast bias: forecast error = -2.00 normalized units, 2024-06-05..2024-06-11; noise band abs pct error = +35%, 2024-05-01..2024-06-04\n\n**Evidence against**\n- against localized movement: weekly sales = 7.10 normalized units, 2024-05-15..2024-05-21\n- against availability deterioration: first availability drop week: not available (availability did not drop by >= 15 points in the window)\n- against possible sales censoring: store oos share = 20%, 2024-06-05..2024-06-11 [store_140:other_products]\n- against promotion associated movement: activity share = 100%, 2024-05-15..2024-05-21\n- against persistent forecast bias: forecast revision pct = -2%, 2024-06-05..2024-06-11\n- against the action: first availability drop week: not available (availability did not drop by >= 15 points in the window); forecast revision pct = -2%, 2024-06-05..2024-06-11; store oos share = 20%, 2024-06-05..2024-06-11 [store_140:other_products]\n\n**What we do not know**\n- On-hand inventory and replenishment records\n- Supplier or delivery status\n- Demand that was not met during stockouts\n\n**Alternatives for next week (SIMULATED DECISION, no outcome information)**\n- scenario forecast = 4.83 normalized units, 2024-06-12..2024-06-18 (A retain latest forecast; SIMULATED DECISION, no outcome information)\n- scenario forecast = 5.30 normalized units, 2024-06-12..2024-06-18 (B previous version, same target; SIMULATED DECISION, no outcome information)\n- scenario forecast = 3.30 normalized units, 2024-06-12..2024-06-18 (C last-week baseline; SIMULATED DECISION, no outcome information)\n\n**Rationale (verified free text):** The sales decline is localized to this store, with peers holding much closer to baseline and out-of-stock time rising in the exception week. Observed sales may be censored by stockouts, so a downward forecast cut is not yet supported. Confirm stock position before any forecast change.",
+  "cost_usd": 0.003986440000000001,
+  "latency_s": 13.59564995765686
+ },
+ {
+  "label": "MEASURED live pilot trace; development case previously inspected; not an evaluation result",
+  "case_id": "FRN-S406-P677-W05",
+  "arm": "D",
+  "model_requested": "claude-haiku-5-5",
+  "served_models": [
+   "claude-haiku-5-5"
+  ],
+  "prompt_version": "v2",
+  "prompt_hash": "8c0df5b0672efa89",
+  "effort": "medium",
+  "started_utc": "2026-12-21T22:06:03.495Z",
+  "status": "submitted",
+  "verification": "accepted",
+  "verification_failures": [],
+  "decision_source": "ai",
+  "card_status": "accepted",
+  "tool_calls": 9,
+  "steps": [
+   {
+    "ts_utc": "2026-12-21T22:06:05.286Z",
+    "round": 1,
+    "tool": "get_sales_history",
+    "kind": "establish_facts",
+    "status": "ok",
+    "params": {
+     "product": "product_677",
+     "location": "store_406",
+     "investigation_date": "2024-05-14",
+     "weeks_back": 8
+    },
+    "evidence_ids": [
+     "ev_cb56bdbfe3b644",
+     "ev_a802183974d877",
+     "ev_7fc815b9a2e964",
+     "ev_0456fd27f474e2",
+     "ev_2a7173ed2e4775",
+     "ev_61d8bae8a247d3",
+     "ev_2b87729e1b1939",
+     "ev_faed189898545d",
+     "ev_9c9bd5f261638c",
+     "ev_43c20217275301",
+     "ev_2ca780f3a9b583"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:06:05.299Z",
+    "round": 1,
+    "tool": "get_forecast_history",
+    "kind": "establish_facts",
+    "status": "ok",
+    "params": {
+     "product": "product_677",
+     "location": "store_406",
+     "investigation_date": "2024-05-14",
+     "weeks_back": 8
+    },
+    "evidence_ids": [
+     "ev_29eefed2e61e97",
+     "ev_0c515c2350a5ac",
+     "ev_7e5c790aec5921",
+     "ev_2da80ade4cb34c",
+     "ev_5734812f878f46",
+     "ev_ffa1be0e552ce4",
+     "ev_aedeab5f0e0793"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:06:05.304Z",
+    "round": 1,
+    "tool": "check_availability",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_677",
+     "location": "store_406",
+     "investigation_date": "2024-05-14",
+     "weeks_back": 8
+    },
+    "evidence_ids": [
+     "ev_c852866e72fc9b",
+     "ev_39f13738c83c2d",
+     "ev_37411f66c88c6d",
+     "ev_2998513bd47b78",
+     "ev_2e7f73c32df23e",
+     "ev_35cc8c259cde6c",
+     "ev_fcbbe1f75d77a5",
+     "ev_90d69148a8514a",
+     "ev_2d83615142116a",
+     "ev_20d5d4b7b23845",
+     "ev_c73d4b479f30c6",
+     "ev_542fafbf78e1aa",
+     "ev_c5821a1f244b4c",
+     "ev_2d9c6e541926cc",
+     "ev_7057cd79767879",
+     "ev_85aa9c29a11d42",
+     "ev_4ff8b86f46653e",
+     "ev_4a6cbe6a48f420",
+     "ev_8083563472da1e",
+     "ev_82faca6ccda85f"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:06:07.247Z",
+    "round": 2,
+    "tool": "compare_peer_stores",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_677",
+     "location": "store_406",
+     "investigation_date": "2024-05-14"
+    },
+    "evidence_ids": [
+     "ev_978aeed9043d9f",
+     "ev_eb7bb939b6fb1b",
+     "ev_4d877059294ae7",
+     "ev_eb484c535aea19",
+     "ev_5d896daab80c0e"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:06:07.255Z",
+    "round": 2,
+    "tool": "check_promotion_history",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_677",
+     "location": "store_406",
+     "investigation_date": "2024-05-14",
+     "weeks_back": 6
+    },
+    "evidence_ids": [
+     "ev_7917c92e630d2d",
+     "ev_7be80b8ea7c7cb",
+     "ev_6173dbd14e7c27",
+     "ev_cc29a27e1d86f6",
+     "ev_5ecbcf3cdb2829",
+     "ev_4adb1bbe83b050",
+     "ev_bda5628c544031",
+     "ev_227c529cb368e3",
+     "ev_18a3a6a0e27e3e",
+     "ev_36698c4366eec8",
+     "ev_ad8fcbed2fbaf5",
+     "ev_4e60725bcee7d1",
+     "ev_a44da1af33a27c",
+     "ev_6000244d38534d",
+     "ev_7dd17993da7df3",
+     "ev_93eebfd7fce252"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:06:07.259Z",
+    "round": 2,
+    "tool": "check_store_performance",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_677",
+     "location": "store_406",
+     "investigation_date": "2024-05-14"
+    },
+    "evidence_ids": [
+     "ev_5538aafcce59d4",
+     "ev_2dff036d064966",
+     "ev_45c1ac94564b5e",
+     "ev_19a805a69a9fe1"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:06:09.257Z",
+    "round": 3,
+    "tool": "compare_forecast_versions",
+    "kind": "challenge",
+    "status": "ok",
+    "params": {
+     "product": "product_677",
+     "location": "store_406",
+     "investigation_date": "2024-05-14",
+     "target": "exception_week"
+    },
+    "evidence_ids": [
+     "ev_e15a1cc5167f62",
+     "ev_34b4e1d591e68c",
+     "ev_581e38f7147976"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:06:09.261Z",
+    "round": 3,
+    "tool": "compare_alternative_actions",
+    "kind": "evaluate_alternatives",
+    "status": "ok",
+    "params": {
+     "product": "product_677",
+     "location": "store_406",
+     "investigation_date": "2024-05-14"
+    },
+    "evidence_ids": [
+     "ev_5caf937d267680",
+     "ev_88f1921e6c4bae",
+     "ev_1f362901931809",
+     "ev_696fa82ef3c2cb",
+     "ev_20a196be915072"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:06:15.978Z",
+    "round": 4,
+    "tool": "submit_investigation",
+    "kind": "recommend",
+    "status": "submitted"
+   }
+  ],
+  "submission": {
+   "case_id": "FRN-S406-P677-W05",
+   "findings": [
+    {
+     "finding": "availability_deterioration",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_c73d4b479f30c6",
+      "ev_c5821a1f244b4c",
+      "ev_4a6cbe6a48f420",
+      "ev_4ff8b86f46653e"
+     ],
+     "contradicting_evidence": [
+      "ev_82faca6ccda85f"
+     ]
+    },
+    {
+     "finding": "possible_sales_censoring",
+     "assessment": "plausible_explanation",
+     "supporting_evidence": [
+      "ev_9c9bd5f261638c",
+      "ev_c73d4b479f30c6",
+      "ev_4ff8b86f46653e"
+     ],
+     "contradicting_evidence": [
+      "ev_82faca6ccda85f"
+     ]
+    },
+    {
+     "finding": "localized_movement",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_eb7bb939b6fb1b",
+      "ev_eb484c535aea19",
+      "ev_45c1ac94564b5e"
+     ],
+     "contradicting_evidence": [
+      "ev_5d896daab80c0e"
+     ]
+    },
+    {
+     "finding": "forecast_revision_already_responding",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_581e38f7147976",
+      "ev_5734812f878f46"
+     ],
+     "contradicting_evidence": []
+    }
+   ],
+   "evidence_sufficient": true,
+   "recommended_action": "investigate_availability",
+   "action_supporting_evidence": [
+    "ev_c73d4b479f30c6",
+    "ev_4a6cbe6a48f420",
+    "ev_4ff8b86f46653e",
+    "ev_eb7bb939b6fb1b",
+    "ev_ad8fcbed2fbaf5"
+   ],
+   "action_contradicting_evidence": [
+    "ev_82faca6ccda85f",
+    "ev_45c1ac94564b5e"
+   ],
+   "missing_information": [
+    "on_hand_inventory",
+    "supplier_or_delivery_status",
+    "store_events_or_closures",
+    "true_unconstrained_demand"
+   ],
+   "rationale": "Sales fell well below baseline at this store while same-city peers moved only modestly and other store products were stable. Trading-hour stockouts rose sharply in the exception week with long consecutive outage hours, and no promotion was active. Observed sales are likely censored, so a demand-based downward adjustment is not yet supported."
+  },
+  "card_markdown_shown_to_planner": "### INV-D-FRN-S406-P677-W05\n> Independent real retail investigation benchmark. Sales quantities are normalized. Financial values and actual lost demand are unavailable.\n\n**product_677 at store_406**, week 2024-05-08..2024-05-14 (investigated 2024-05-14). Exception codes: E1, E7. Priority 1.68 (normalized volume exposure x (1 + 0.25 x persistence weeks); FRN ranking only).\n\n**Recommended next step:** Investigate product availability. Owner: Supply / replenishment. Approval required: no. Review: Within 2 business days. Would change if: Availability recovers and sales stay low (then demand, not supply, is the question).\n**Status:** accepted (arm D, model claude-haiku-5-5, prompt v2).\n\n**Facts and measures**\n- **Observed sales** (OBSERVED FACT): weekly sales = 2.22 normalized units, 2024-05-08..2024-05-14\n- **Eligible forecast** (DERIVED MEASURE): forecast lag1 = 3.34 normalized units, 2024-05-08..2024-05-14\n- **Forecast deviation** (DERIVED MEASURE): forecast pct error = -34%, 2024-05-08..2024-05-14\n- **Versus the 4-week baseline** (DERIVED MEASURE): sales ratio to baseline = 0.66x, 2024-05-08..2024-05-14\n- **Availability change** (DERIVED MEASURE): oos share change = +14 pts, 2024-04-10..2024-05-14\n- **Peer stores** (DERIVED MEASURE): peer median ratio = 0.90x, 2024-05-08..2024-05-14 [peers:city_0]\n- **Promotion depth change** (DERIVED MEASURE): discount depth change = +0 pts, 2024-04-10..2024-05-14\n\n**Possible explanations** (none is an established cause)\n- OBSERVED PATTERN: availability deterioration: oos share = 23%, 2024-05-08..2024-05-14; oos share baseline = 9%, 2024-04-10..2024-05-07; max consecutive oos hours = 16, 2024-05-08..2024-05-14; sellout shape days = 2, 2024-05-08..2024-05-14\n- PLAUSIBLE EXPLANATION: possible sales censoring: sales ratio to baseline = 0.66x, 2024-05-08..2024-05-14; oos share = 23%, 2024-05-08..2024-05-14; sellout shape days = 2, 2024-05-08..2024-05-14\n- OBSERVED PATTERN: localized movement: peer median ratio = 0.90x, 2024-05-08..2024-05-14 [peers:city_0]; peer share same direction = 17%, 2024-05-08..2024-05-14 [peers:city_0]; store median ratio = 0.98x, 2024-05-08..2024-05-14 [store_406:other_products]\n- OBSERVED PATTERN: forecast revision already responding: forecast revision pct = -12%, 2024-05-08..2024-05-14; forecast error = -1.12 normalized units, 2024-05-08..2024-05-14\n\n**Evidence against**\n- against availability deterioration: first availability drop week: not available (availability did not drop by >= 15 points in the window)\n- against possible sales censoring: first availability drop week: not available (availability did not drop by >= 15 points in the window)\n- against localized movement: peer share oos rise = 3%, 2024-05-08..2024-05-14 [peers:city_0]\n- against the action: first availability drop week: not available (availability did not drop by >= 15 points in the window); store median ratio = 0.98x, 2024-05-08..2024-05-14 [store_406:other_products]\n\n**What we do not know**\n- On-hand inventory and replenishment records\n- Supplier or delivery status\n- Store events, closures or local disruptions\n- Demand that was not met during stockouts\n\n**Alternatives for next week (SIMULATED DECISION, no outcome information)**\n- scenario forecast = 2.82 normalized units, 2024-05-15..2024-05-21 (A retain latest forecast; SIMULATED DECISION, no outcome information)\n- scenario forecast = 3.34 normalized units, 2024-05-15..2024-05-21 (B previous version, same target; SIMULATED DECISION, no outcome information)\n- scenario forecast = 2.22 normalized units, 2024-05-15..2024-05-21 (C last-week baseline; SIMULATED DECISION, no outcome information)\n\n**Rationale (verified free text):** Sales fell well below baseline at this store while same-city peers moved only modestly and other store products were stable. Trading-hour stockouts rose sharply in the exception week with long consecutive outage hours, and no promotion was active. Observed sales are likely censored, so a demand-based downward adjustment is not yet supported.",
+  "cost_usd": 0.00365754,
+  "latency_s": 12.482451915740967
+ },
+ {
+  "label": "MEASURED live pilot trace; development case previously inspected; not an evaluation result",
+  "case_id": "FRN-S704-P23-W07",
+  "arm": "D",
+  "model_requested": "claude-haiku-5-5",
+  "served_models": [
+   "claude-haiku-5-5"
+  ],
+  "prompt_version": "v2",
+  "prompt_hash": "8c0df5b0672efa89",
+  "effort": "medium",
+  "started_utc": "2026-12-21T22:05:12.369Z",
+  "status": "submitted",
+  "verification": "accepted",
+  "verification_failures": [],
+  "decision_source": "ai",
+  "card_status": "accepted",
+  "tool_calls": 10,
+  "steps": [
+   {
+    "ts_utc": "2026-12-21T22:05:13.989Z",
+    "round": 1,
+    "tool": "get_sales_history",
+    "kind": "establish_facts",
+    "status": "ok",
+    "params": {
+     "product": "product_23",
+     "location": "store_704",
+     "investigation_date": "2024-05-28",
+     "weeks_back": 8
+    },
+    "evidence_ids": [
+     "ev_2eef6f8563783c",
+     "ev_2e24f8b15f9af4",
+     "ev_54b4892dee91c7",
+     "ev_35fd7160645ac1",
+     "ev_1b11ff4189bda8",
+     "ev_e87d8fde3acb3f",
+     "ev_d47a4a8356c1ee",
+     "ev_4bd6b2ae00867e",
+     "ev_b0ce6636ad9d15",
+     "ev_aeba3396435814",
+     "ev_4a29c2a5c497c5",
+     "ev_cedcc1d3e980de",
+     "ev_928a90de117d73"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:05:14.004Z",
+    "round": 1,
+    "tool": "get_forecast_history",
+    "kind": "establish_facts",
+    "status": "ok",
+    "params": {
+     "product": "product_23",
+     "location": "store_704",
+     "investigation_date": "2024-05-28",
+     "weeks_back": 8
+    },
+    "evidence_ids": [
+     "ev_1d9a205345311d",
+     "ev_ded686b083e51e",
+     "ev_e405806fad7bc4",
+     "ev_b666ffefd1a58f",
+     "ev_99fc565fecc574",
+     "ev_32ae5eeabc1f30",
+     "ev_0feaa576dd8de6",
+     "ev_2fd4633087ab41",
+     "ev_d17bdd65eee11f",
+     "ev_43732ffbea3d47",
+     "ev_dd9a8026fa400e",
+     "ev_b5b84f20554374",
+     "ev_24b89727f8df23",
+     "ev_caad8dc9a4bbf8"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:05:14.011Z",
+    "round": 1,
+    "tool": "check_availability",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_23",
+     "location": "store_704",
+     "investigation_date": "2024-05-28",
+     "weeks_back": 8
+    },
+    "evidence_ids": [
+     "ev_ebf0b6d97363e2",
+     "ev_b1c78e3b2d015d",
+     "ev_618713dae8c67f",
+     "ev_fe7b5db1c85bbb",
+     "ev_45e9ff75c39249",
+     "ev_610c86d204f098",
+     "ev_a2bae943f3b39a",
+     "ev_52134ad1e2e6e0",
+     "ev_e48023e256105e",
+     "ev_ba6c29e9737984",
+     "ev_85354abd821939",
+     "ev_70a48a23c798dd",
+     "ev_59bd04ee02149e",
+     "ev_c447b0660462b3",
+     "ev_dd4e3f6db68dc4",
+     "ev_1880b818313bd9",
+     "ev_ecd949aadaaf2e",
+     "ev_8f9602db128405",
+     "ev_cfa7feb6020355",
+     "ev_8ebb093e464b4b",
+     "ev_5858b71c324bbb",
+     "ev_672e3686e15536",
+     "ev_0ff49f1e72ec85",
+     "ev_21fc78f1111048"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:05:16.881Z",
+    "round": 2,
+    "tool": "compare_peer_stores",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_23",
+     "location": "store_704",
+     "investigation_date": "2024-05-28"
+    },
+    "evidence_ids": [
+     "ev_179bafb0e1e386",
+     "ev_b1d5e4953f5688",
+     "ev_b4146904ec387b",
+     "ev_30d3ae5135c23d",
+     "ev_10d6d567648d43"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:05:16.892Z",
+    "round": 2,
+    "tool": "check_promotion_history",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_23",
+     "location": "store_704",
+     "investigation_date": "2024-05-28",
+     "weeks_back": 4
+    },
+    "evidence_ids": [
+     "ev_118a67967d6244",
+     "ev_ed2f6d1a3189f7",
+     "ev_8749349b0352b2",
+     "ev_3a8f48bd1ee457",
+     "ev_ba8798bd798c64",
+     "ev_c38c337e47b6d4",
+     "ev_2530e94335ecb5",
+     "ev_b2414698ba675a",
+     "ev_30c3a024102b94",
+     "ev_5f35427b2bfe6a",
+     "ev_47fed60769e4de",
+     "ev_61bed9b22e7fcc"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:05:16.896Z",
+    "round": 2,
+    "tool": "check_calendar_effects",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_23",
+     "location": "store_704",
+     "investigation_date": "2024-05-28"
+    },
+    "evidence_ids": [
+     "ev_51b47f78e21e4f",
+     "ev_05e637d78c2e9e"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:05:16.898Z",
+    "round": 2,
+    "tool": "check_store_performance",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_23",
+     "location": "store_704",
+     "investigation_date": "2024-05-28"
+    },
+    "evidence_ids": [
+     "ev_259598444770e1",
+     "ev_c5fbd367483e2e",
+     "ev_b806897506990f",
+     "ev_0cc9cab2360496"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:05:19.338Z",
+    "round": 3,
+    "tool": "compare_forecast_versions",
+    "kind": "challenge",
+    "status": "ok",
+    "params": {
+     "product": "product_23",
+     "location": "store_704",
+     "investigation_date": "2024-05-28",
+     "target": "next_week"
+    },
+    "evidence_ids": [
+     "ev_3c010443237a83",
+     "ev_7c455834d4681a",
+     "ev_0c5ae676f104d2"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:05:19.343Z",
+    "round": 3,
+    "tool": "compare_alternative_actions",
+    "kind": "evaluate_alternatives",
+    "status": "ok",
+    "params": {
+     "product": "product_23",
+     "location": "store_704",
+     "investigation_date": "2024-05-28"
+    },
+    "evidence_ids": [
+     "ev_26d515155c4110",
+     "ev_3738d382676a02",
+     "ev_24e4f3bd5ee78a",
+     "ev_967c17b48559c7",
+     "ev_fd6f8f3649849d"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:05:28.066Z",
+    "round": 4,
+    "tool": "submit_investigation",
+    "kind": "recommend",
+    "status": "submitted"
+   }
+  ],
+  "submission": {
+   "case_id": "FRN-S704-P23-W07",
+   "findings": [
+    {
+     "finding": "widespread_movement",
+     "assessment": "plausible_explanation",
+     "supporting_evidence": [
+      "ev_b1d5e4953f5688",
+      "ev_4a29c2a5c497c5",
+      "ev_4bd6b2ae00867e"
+     ],
+     "contradicting_evidence": [
+      "ev_30d3ae5135c23d",
+      "ev_b806897506990f"
+     ]
+    },
+    {
+     "finding": "persistent_forecast_bias",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_dd9a8026fa400e",
+      "ev_2fd4633087ab41",
+      "ev_d17bdd65eee11f"
+     ],
+     "contradicting_evidence": [
+      "ev_24b89727f8df23"
+     ]
+    },
+    {
+     "finding": "forecast_revision_already_responding",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_0c5ae676f104d2"
+     ],
+     "contradicting_evidence": [
+      "ev_7c455834d4681a"
+     ]
+    },
+    {
+     "finding": "emerging_demand_change",
+     "assessment": "unconfirmed_hypothesis",
+     "supporting_evidence": [
+      "ev_d47a4a8356c1ee",
+      "ev_4bd6b2ae00867e",
+      "ev_aeba3396435814"
+     ],
+     "contradicting_evidence": [
+      "ev_dd4e3f6db68dc4",
+      "ev_2530e94335ecb5",
+      "ev_51b47f78e21e4f"
+     ]
+    }
+   ],
+   "evidence_sufficient": true,
+   "recommended_action": "review_downward_adjustment",
+   "action_supporting_evidence": [
+    "ev_4a29c2a5c497c5",
+    "ev_b1d5e4953f5688",
+    "ev_dd4e3f6db68dc4",
+    "ev_2530e94335ecb5",
+    "ev_2fd4633087ab41"
+   ],
+   "action_contradicting_evidence": [
+    "ev_30d3ae5135c23d",
+    "ev_24b89727f8df23"
+   ],
+   "missing_information": [
+    "true_unconstrained_demand",
+    "on_hand_inventory",
+    "competitor_activity",
+    "longer_history_for_seasonality"
+   ],
+   "rationale": "Sales fell well below baseline with no stockout, promotion or calendar explanation, and same-product stores in the city also softened. Forecasts have over-predicted for three recent weeks, and next week was already revised down. The noise band is unavailable, so review the downward assumption rather than apply it automatically."
+  },
+  "card_markdown_shown_to_planner": "### INV-D-FRN-S704-P23-W07\n> Independent real retail investigation benchmark. Sales quantities are normalized. Financial values and actual lost demand are unavailable.\n\n**product_23 at store_704**, week 2024-05-22..2024-05-28 (investigated 2024-05-28). Exception codes: E1, E8, E10. Priority 3.49 (normalized volume exposure x (1 + 0.25 x persistence weeks); FRN ranking only).\n\n**Recommended next step:** Review a potential downward adjustment. Owner: Demand planning. Approval required: yes. Review: Next demand review. Would change if: Availability explains the shortfall, peers recover, or the latest forecast already moved.\n**Status:** accepted (arm D, model claude-haiku-5-5, prompt v2).\n\n**Facts and measures**\n- **Observed sales** (OBSERVED FACT): weekly sales = 4.20 normalized units, 2024-05-22..2024-05-28\n- **Eligible forecast** (DERIVED MEASURE): forecast lag1 = 6.53 normalized units, 2024-05-22..2024-05-28\n- **Forecast deviation** (DERIVED MEASURE): forecast pct error = -36%, 2024-05-22..2024-05-28\n- **Versus the 4-week baseline** (DERIVED MEASURE): sales ratio to baseline = 0.64x, 2024-05-22..2024-05-28\n- **Availability change** (DERIVED MEASURE): oos share change = -15 pts, 2024-04-24..2024-05-28\n- **Peer stores** (DERIVED MEASURE): peer median ratio = 0.67x, 2024-05-22..2024-05-28 [peers:city_0]\n- **Promotion depth change** (DERIVED MEASURE): discount depth change = +0 pts, 2024-04-24..2024-05-28\n\n**Possible explanations** (none is an established cause)\n- PLAUSIBLE EXPLANATION: widespread movement: peer median ratio = 0.67x, 2024-05-22..2024-05-28 [peers:city_0]; sales ratio to baseline = 0.64x, 2024-05-22..2024-05-28; weekly sales = 4.20 normalized units, 2024-05-22..2024-05-28\n- OBSERVED PATTERN: persistent forecast bias: forecast error = -2.33 normalized units, 2024-05-22..2024-05-28; forecast error = -1.43 normalized units, 2024-05-15..2024-05-21; forecast pct error = -21%, 2024-05-15..2024-05-21\n- OBSERVED PATTERN: forecast revision already responding: forecast revision pct = -12%, 2024-05-29..2024-06-04\n- UNCONFIRMED HYPOTHESIS: emerging demand change: weekly sales = 5.30 normalized units, 2024-05-15..2024-05-21; weekly sales = 4.20 normalized units, 2024-05-22..2024-05-28; baseline weekly sales = 6.53 normalized units, 2024-04-24..2024-05-21\n\n**Evidence against**\n- against widespread movement: peer share same direction = 61%, 2024-05-22..2024-05-28 [peers:city_0]; store median ratio = 1.00x, 2024-05-22..2024-05-28 [store_704:other_products]\n- against persistent forecast bias: forecast bias 4wk = +8%, 2024-05-01..2024-05-28\n- against forecast revision already responding: forecast lag1 = 5.72 normalized units, 2024-05-29..2024-06-04\n- against emerging demand change: oos share = 4%, 2024-05-22..2024-05-28; discount depth mean = 0%, 2024-05-22..2024-05-28; holiday days = 2, 2024-05-22..2024-05-28\n- against the action: peer share same direction = 61%, 2024-05-22..2024-05-28 [peers:city_0]; forecast bias 4wk = +8%, 2024-05-01..2024-05-28\n\n**What we do not know**\n- Demand that was not met during stockouts\n- On-hand inventory and replenishment records\n- Competitor activity\n- More than 90 days of history to judge seasonality\n\n**Alternatives for next week (SIMULATED DECISION, no outcome information)**\n- scenario forecast = 5.72 normalized units, 2024-05-29..2024-06-04 (A retain latest forecast; SIMULATED DECISION, no outcome information)\n- scenario forecast = 6.53 normalized units, 2024-05-29..2024-06-04 (B previous version, same target; SIMULATED DECISION, no outcome information)\n- scenario forecast = 4.20 normalized units, 2024-05-29..2024-06-04 (C last-week baseline; SIMULATED DECISION, no outcome information)\n\n**Rationale (verified free text):** Sales fell well below baseline with no stockout, promotion or calendar explanation, and same-product stores in the city also softened. Forecasts have over-predicted for three recent weeks, and next week was already revised down. The noise band is unavailable, so review the downward assumption rather than apply it automatically.\n\nRegional group FRN-G-C0-P23-W07-down: 162 member cases (ids in the JSON card).",
+  "cost_usd": 0.004533240000000001,
+  "latency_s": 15.696298837661743
+ },
+ {
+  "label": "MEASURED live pilot trace; development case previously inspected; not an evaluation result",
+  "case_id": "FRN-S781-P151-W05",
+  "arm": "D",
+  "model_requested": "claude-haiku-5-5",
+  "served_models": [
+   "claude-haiku-5-5"
+  ],
+  "prompt_version": "v2",
+  "prompt_hash": "8c0df5b0672efa89",
+  "effort": "medium",
+  "started_utc": "2026-12-21T22:04:40.147Z",
+  "status": "submitted",
+  "verification": "accepted",
+  "verification_failures": [],
+  "decision_source": "ai",
+  "card_status": "accepted",
+  "tool_calls": 9,
+  "steps": [
+   {
+    "ts_utc": "2026-12-21T22:04:42.668Z",
+    "round": 1,
+    "tool": "get_sales_history",
+    "kind": "establish_facts",
+    "status": "ok",
+    "params": {
+     "product": "product_151",
+     "location": "store_781",
+     "investigation_date": "2024-05-14",
+     "weeks_back": 8
+    },
+    "evidence_ids": [
+     "ev_c3a76b0d4b602a",
+     "ev_acf8763db23ca6",
+     "ev_62ba9884f9e551",
+     "ev_88f883d5cf41f5",
+     "ev_3f8135f5641ae6",
+     "ev_fc1c356604cf85",
+     "ev_db6e6ad55a2edd",
+     "ev_67120be62da822",
+     "ev_18ab4e96f4ab2d",
+     "ev_9e18892829d871",
+     "ev_9140fcf7d2e429"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:04:42.682Z",
+    "round": 1,
+    "tool": "get_forecast_history",
+    "kind": "establish_facts",
+    "status": "ok",
+    "params": {
+     "product": "product_151",
+     "location": "store_781",
+     "investigation_date": "2024-05-14",
+     "weeks_back": 8
+    },
+    "evidence_ids": [
+     "ev_4d4a51434c8ead",
+     "ev_1d57642f415747",
+     "ev_d629a85ecd861e",
+     "ev_c8753dcf4074d0",
+     "ev_04bb065f62e164",
+     "ev_0c307b244ddf14",
+     "ev_329f62792d453e"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:04:42.687Z",
+    "round": 1,
+    "tool": "check_availability",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_151",
+     "location": "store_781",
+     "investigation_date": "2024-05-14",
+     "weeks_back": 8
+    },
+    "evidence_ids": [
+     "ev_bc9dd66ad07e19",
+     "ev_56ab1d7a154147",
+     "ev_359e5ac1ba9ed6",
+     "ev_ada2f6d62cae89",
+     "ev_d5c4b6d83f4290",
+     "ev_29c63de197416e",
+     "ev_f5b8c96d1c67db",
+     "ev_5906ed61b5698e",
+     "ev_c8914f7c05d51b",
+     "ev_ddfebf499195af",
+     "ev_05cdae425c90cc",
+     "ev_81a69b4ac4748e",
+     "ev_aadf48e890aff9",
+     "ev_0c364a15c28d44",
+     "ev_00f8cc4281395b",
+     "ev_f28ea91d93c1d8",
+     "ev_743afd744454f7",
+     "ev_8e60163885da13",
+     "ev_e6a176af3f2545",
+     "ev_5d1f85512e4484"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:04:45.240Z",
+    "round": 2,
+    "tool": "compare_peer_stores",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_151",
+     "location": "store_781",
+     "investigation_date": "2024-05-14"
+    },
+    "evidence_ids": [
+     "ev_7a890be05fd164",
+     "ev_e666cc646a5300",
+     "ev_e8334e502ab57f",
+     "ev_c471b991c81fbe",
+     "ev_9056f3c31df7ce"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:04:45.251Z",
+    "round": 2,
+    "tool": "check_store_performance",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_151",
+     "location": "store_781",
+     "investigation_date": "2024-05-14"
+    },
+    "evidence_ids": [
+     "ev_fbd604f8f0e0d7",
+     "ev_c75f7210c8c1f8",
+     "ev_8d5342fd4bc382",
+     "ev_ac003e927fbb23"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:04:45.256Z",
+    "round": 2,
+    "tool": "check_promotion_history",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_151",
+     "location": "store_781",
+     "investigation_date": "2024-05-14",
+     "weeks_back": 4
+    },
+    "evidence_ids": [
+     "ev_aee888ea82ac0f",
+     "ev_2a9bdd73151cc2",
+     "ev_c97cea76f3fc18",
+     "ev_ea127e543b527b",
+     "ev_8393cccf4c6a37",
+     "ev_b39e4ef1784dc5",
+     "ev_998268fc004ed5",
+     "ev_b94b30ca8e3784",
+     "ev_cc6989a377946c",
+     "ev_0c7cdaf56b9cab",
+     "ev_0623d959209e5c",
+     "ev_30b836a44c3368"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:04:48.698Z",
+    "round": 3,
+    "tool": "compare_forecast_versions",
+    "kind": "challenge",
+    "status": "ok",
+    "params": {
+     "product": "product_151",
+     "location": "store_781",
+     "investigation_date": "2024-05-14",
+     "target": "exception_week"
+    },
+    "evidence_ids": [
+     "ev_55b8d51e2bc449",
+     "ev_29e5e65daaa136",
+     "ev_62f82be32c463e"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:04:48.701Z",
+    "round": 3,
+    "tool": "check_calendar_effects",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_151",
+     "location": "store_781",
+     "investigation_date": "2024-05-14"
+    },
+    "evidence_ids": [
+     "ev_3a782d14166741",
+     "ev_c8a2b3f36a5560"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:04:57.621Z",
+    "round": 4,
+    "tool": "submit_investigation",
+    "kind": "recommend",
+    "status": "submitted"
+   }
+  ],
+  "submission": {
+   "case_id": "FRN-S781-P151-W05",
+   "findings": [
+    {
+     "finding": "availability_deterioration",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_05cdae425c90cc",
+      "ev_81a69b4ac4748e",
+      "ev_0c364a15c28d44",
+      "ev_f28ea91d93c1d8"
+     ],
+     "contradicting_evidence": [
+      "ev_c8914f7c05d51b"
+     ]
+    },
+    {
+     "finding": "possible_sales_censoring",
+     "assessment": "plausible_explanation",
+     "supporting_evidence": [
+      "ev_18ab4e96f4ab2d",
+      "ev_00f8cc4281395b",
+      "ev_8e60163885da13"
+     ],
+     "contradicting_evidence": [
+      "ev_c471b991c81fbe"
+     ]
+    },
+    {
+     "finding": "localized_movement",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_e666cc646a5300",
+      "ev_c75f7210c8c1f8",
+      "ev_8d5342fd4bc382"
+     ],
+     "contradicting_evidence": [
+      "ev_9056f3c31df7ce"
+     ]
+    },
+    {
+     "finding": "data_quality_concern",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_30b836a44c3368"
+     ],
+     "contradicting_evidence": []
+    }
+   ],
+   "evidence_sufficient": true,
+   "recommended_action": "investigate_availability",
+   "action_supporting_evidence": [
+    "ev_05cdae425c90cc",
+    "ev_0c364a15c28d44",
+    "ev_f28ea91d93c1d8",
+    "ev_18ab4e96f4ab2d"
+   ],
+   "action_contradicting_evidence": [
+    "ev_9056f3c31df7ce",
+    "ev_e666cc646a5300",
+    "ev_29e5e65daaa136"
+   ],
+   "missing_information": [
+    "on_hand_inventory",
+    "supplier_or_delivery_status",
+    "true_unconstrained_demand",
+    "promotion_mechanics_and_plans"
+   ],
+   "rationale": "Out-of-stock time rose sharply in the exception week, with early-week stockouts, while the store's other products were stable. Peers dipped less and the forecast was only trimmed slightly, so lost sales may be masking demand. A downward adjustment looks premature; check stock and resolve promotion field mismatches first."
+  },
+  "card_markdown_shown_to_planner": "### INV-D-FRN-S781-P151-W05\n> Independent real retail investigation benchmark. Sales quantities are normalized. Financial values and actual lost demand are unavailable.\n\n**product_151 at store_781**, week 2024-05-08..2024-05-14 (investigated 2024-05-14). Exception codes: E1, E5. Priority 1.50 (normalized volume exposure x (1 + 0.25 x persistence weeks); FRN ranking only).\n\n**Recommended next step:** Investigate product availability. Owner: Supply / replenishment. Approval required: no. Review: Within 2 business days. Would change if: Availability recovers and sales stay low (then demand, not supply, is the question).\n**Status:** accepted (arm D, model claude-haiku-5-5, prompt v2).\n\n**Facts and measures**\n- **Observed sales** (OBSERVED FACT): weekly sales = 1.90 normalized units, 2024-05-08..2024-05-14\n- **Eligible forecast** (DERIVED MEASURE): forecast lag1 = 2.90 normalized units, 2024-05-08..2024-05-14\n- **Forecast deviation** (DERIVED MEASURE): forecast pct error = -34%, 2024-05-08..2024-05-14\n- **Versus the 4-week baseline** (DERIVED MEASURE): sales ratio to baseline = 0.66x, 2024-05-08..2024-05-14\n- **Availability change** (DERIVED MEASURE): oos share change = +27 pts, 2024-04-10..2024-05-14\n- **Peer stores** (DERIVED MEASURE): peer median ratio = 0.86x, 2024-05-08..2024-05-14 [peers:city_0]\n- **Promotion depth change** (DERIVED MEASURE): discount depth change = +4 pts, 2024-04-10..2024-05-14\n\n**Possible explanations** (none is an established cause)\n- OBSERVED PATTERN: availability deterioration: oos share = 42%, 2024-05-08..2024-05-14; material stockout days = 4, 2024-05-08..2024-05-14; oos share change = +27 pts, 2024-04-10..2024-05-14; early stockout days = 3, 2024-05-08..2024-05-14\n- PLAUSIBLE EXPLANATION: possible sales censoring: sales ratio to baseline = 0.66x, 2024-05-08..2024-05-14; late stockout days = 2, 2024-05-08..2024-05-14; max consecutive oos hours = 13, 2024-05-08..2024-05-14\n- OBSERVED PATTERN: localized movement: peer median ratio = 0.86x, 2024-05-08..2024-05-14 [peers:city_0]; store share same direction = 11%, 2024-05-08..2024-05-14 [store_781:other_products]; store median ratio = 1.02x, 2024-05-08..2024-05-14 [store_781:other_products]\n- OBSERVED PATTERN: data quality concern: promo field disagreement days = 6, 2024-05-08..2024-05-14\n\n**Evidence against**\n- against availability deterioration: oos share = 11%, 2024-05-01..2024-05-07\n- against possible sales censoring: peer share same direction = 0%, 2024-05-08..2024-05-14 [peers:city_0]\n- against localized movement: peer share oos rise = 46%, 2024-05-08..2024-05-14 [peers:city_0]\n- against the action: peer share oos rise = 46%, 2024-05-08..2024-05-14 [peers:city_0]; peer median ratio = 0.86x, 2024-05-08..2024-05-14 [peers:city_0]; forecast lag1 = 2.90 normalized units, 2024-05-08..2024-05-14\n\n**What we do not know**\n- On-hand inventory and replenishment records\n- Supplier or delivery status\n- Demand that was not met during stockouts\n- Promotion mechanics and future promotion plans\n\n**Alternatives for next week (SIMULATED DECISION, no outcome information)**\n- not available\n\n**Rationale (verified free text):** Out-of-stock time rose sharply in the exception week, with early-week stockouts, while the store's other products were stable. Peers dipped less and the forecast was only trimmed slightly, so lost sales may be masking demand. A downward adjustment looks premature; check stock and resolve promotion field mismatches first.",
+  "cost_usd": 0.004589655,
+  "latency_s": 17.47447395324707
+ },
+ {
+  "label": "MEASURED live pilot trace; development case previously inspected; not an evaluation result",
+  "case_id": "FRN-S771-P860-W09",
+  "arm": "D",
+  "model_requested": "claude-haiku-5-5",
+  "served_models": [
+   "claude-haiku-5-5"
+  ],
+  "prompt_version": "v2",
+  "prompt_hash": "8c0df5b0672efa89",
+  "effort": "medium",
+  "started_utc": "2026-12-21T22:05:39.705Z",
+  "status": "submitted",
+  "verification": "rejected",
+  "verification_failures": [
+   "fabricated_evidence_id"
+  ],
+  "decision_source": "arm_B_fallback",
+  "card_status": "ai_rejected_fallback_to_arm_b",
+  "tool_calls": 9,
+  "steps": [
+   {
+    "ts_utc": "2026-12-21T22:05:41.506Z",
+    "round": 1,
+    "tool": "get_sales_history",
+    "kind": "establish_facts",
+    "status": "ok",
+    "params": {
+     "product": "product_860",
+     "location": "store_771",
+     "investigation_date": "2024-06-11",
+     "weeks_back": 8
+    },
+    "evidence_ids": [
+     "ev_1eec92ee0f3e7d",
+     "ev_612a6c2bb78cd4",
+     "ev_546ea0acb84865",
+     "ev_dde29906562bb9",
+     "ev_b624ba66481fd2",
+     "ev_495708f9ade631",
+     "ev_92f192a8532464",
+     "ev_322ae7f43e24f0",
+     "ev_904e04f458be8f",
+     "ev_24d7e7c4002cba",
+     "ev_90383cf1ad9933",
+     "ev_02fd1b698ac6b3",
+     "ev_8daeed781fbd4c"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:05:41.523Z",
+    "round": 1,
+    "tool": "get_forecast_history",
+    "kind": "establish_facts",
+    "status": "ok",
+    "params": {
+     "product": "product_860",
+     "location": "store_771",
+     "investigation_date": "2024-06-11",
+     "weeks_back": 8
+    },
+    "evidence_ids": [
+     "ev_67aa982d9cc67f",
+     "ev_98bddd968c5e96",
+     "ev_5c8d377946a118",
+     "ev_b72f4e425dbe96",
+     "ev_b26f9c6ffee8cb",
+     "ev_42e7baaf9d3d59",
+     "ev_984d8c48d03941",
+     "ev_9eaef5fd61781c",
+     "ev_e982e514279d25",
+     "ev_3e086ca441ab0e",
+     "ev_4ddd92d3cd13d7",
+     "ev_0874f0927a055e",
+     "ev_b968067b2f6378",
+     "ev_929887ca102be1",
+     "ev_4146a980bfd77d",
+     "ev_eff50f1d87a4ef",
+     "ev_deb4f660776be7",
+     "ev_a9e039df8e07f8",
+     "ev_812fd01ecce4b7",
+     "ev_37b597127bbf61"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:05:41.529Z",
+    "round": 1,
+    "tool": "check_availability",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_860",
+     "location": "store_771",
+     "investigation_date": "2024-06-11",
+     "weeks_back": 8
+    },
+    "evidence_ids": [
+     "ev_7dc7c3e100167e",
+     "ev_e8798181dd38d2",
+     "ev_561a6dc754ec45",
+     "ev_d66d5df80b339f",
+     "ev_7fc42640bb037f",
+     "ev_e7e320500cb7f0",
+     "ev_f410b75f1565fd",
+     "ev_afc145ebd79d2f",
+     "ev_936cd0ca5c14dc",
+     "ev_dc759f1ac90479",
+     "ev_2b401e68bf62c2",
+     "ev_b093f06f059199",
+     "ev_0110c5079908ef",
+     "ev_e5422704698cf5",
+     "ev_90eff7cfab245e",
+     "ev_4e9d190dacb164",
+     "ev_1223984606f401",
+     "ev_1a48dffd5aee2f",
+     "ev_032a2e991fafb2",
+     "ev_e6d20b271d67d6",
+     "ev_2bf1d3f768ee35",
+     "ev_f03f09b92a34a1",
+     "ev_cfd268cf5a99eb",
+     "ev_6e2693a31af4f0"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:05:43.607Z",
+    "round": 2,
+    "tool": "compare_peer_stores",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_860",
+     "location": "store_771",
+     "investigation_date": "2024-06-11"
+    },
+    "evidence_ids": [
+     "ev_057b0ae63b36c4",
+     "ev_5676567f832c6e",
+     "ev_9b6f4a765d35ea",
+     "ev_d8deb4f32be51d",
+     "ev_97180e84b36831"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:05:43.617Z",
+    "round": 2,
+    "tool": "check_store_performance",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_860",
+     "location": "store_771",
+     "investigation_date": "2024-06-11"
+    },
+    "evidence_ids": [
+     "ev_5774bbe113d757",
+     "ev_7f5a8138fe34ab",
+     "ev_b987b8f3bf45e3",
+     "ev_e6e4150cf59977"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:05:43.622Z",
+    "round": 2,
+    "tool": "check_promotion_history",
+    "kind": "test_hypothesis",
+    "status": "ok",
+    "params": {
+     "product": "product_860",
+     "location": "store_771",
+     "investigation_date": "2024-06-11",
+     "weeks_back": 4
+    },
+    "evidence_ids": [
+     "ev_904f766568c2f5",
+     "ev_314a7fadf33095",
+     "ev_e74e3238654a2d",
+     "ev_a6704d29a512d1",
+     "ev_bd36b84445062d",
+     "ev_cd4201d135f6ad",
+     "ev_faddaf90026748",
+     "ev_257ab7fd1fbca1",
+     "ev_01c7d3d556149b",
+     "ev_51ae3b4f570d69",
+     "ev_7862e9f5879dc7",
+     "ev_a0f366ebacacc4"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:05:45.747Z",
+    "round": 3,
+    "tool": "compare_forecast_versions",
+    "kind": "challenge",
+    "status": "ok",
+    "params": {
+     "product": "product_860",
+     "location": "store_771",
+     "investigation_date": "2024-06-11",
+     "target": "next_week"
+    },
+    "evidence_ids": [
+     "ev_2b642370fc32d0",
+     "ev_be14c86ca225c3",
+     "ev_0faf2b9d16dfbf"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:05:45.753Z",
+    "round": 3,
+    "tool": "compare_alternative_actions",
+    "kind": "evaluate_alternatives",
+    "status": "ok",
+    "params": {
+     "product": "product_860",
+     "location": "store_771",
+     "investigation_date": "2024-06-11"
+    },
+    "evidence_ids": [
+     "ev_17e2ecfbd7172e",
+     "ev_75a39c86019bb0",
+     "ev_d50c20adcdd2e2",
+     "ev_4b594d1cd8e31b",
+     "ev_c69dae6ef6af9b"
+    ]
+   },
+   {
+    "ts_utc": "2026-12-21T22:05:51.288Z",
+    "round": 4,
+    "tool": "submit_investigation",
+    "kind": "recommend",
+    "status": "submitted"
+   }
+  ],
+  "submission": {
+   "case_id": "FRN-S771-P860-W09",
+   "findings": [
+    {
+     "finding": "availability_deterioration",
+     "assessment": "plausible_explanation",
+     "supporting_evidence": [
+      "ev_2bf1d3f768ee35",
+      "ev_4e9d190dacb164",
+      "ev_6e2693a31af4f0",
+      "ev_1a48dffd5aee2f"
+     ],
+     "contradicting_evidence": [
+      "ev_b987b8f3bf45e3"
+     ]
+    },
+    {
+     "finding": "possible_sales_censoring",
+     "assessment": "plausible_explanation",
+     "supporting_evidence": [
+      "ev_90383cf1ad9933",
+      "ev_24d7e7c4002cba",
+      "ev_90eff7cfab245e",
+      "ev_f03f09b92a34a1"
+     ],
+     "contradicting_evidence": [
+      "ev_8daeed781fbd4c"
+     ]
+    },
+    {
+     "finding": "widespread_movement",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_5676567f832c6e",
+      "ev_d8deb4f32be51d",
+      "ev_97180e84b36831"
+     ],
+     "contradicting_evidence": [
+      "ev_e6e4150cf59977"
+     ]
+    },
+    {
+     "finding": "forecast_revision_already_responding",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_0faf2b9d16dfbf",
+      "ev_be14c86ca225c3"
+     ],
+     "contradicting_evidence": []
+    }
+   ],
+   "evidence_sufficient": true,
+   "recommended_action": "investigate_availability",
+   "action_supporting_evidence": [
+    "ev_2bf1d3f768ee35",
+    "ev_6e2693a31af4f0",
+    "ev_5676567f832c6e",
+    "ev_97180e84b36831"
+   ],
+   "action_contradicting_evidence": [
+    "ev_e6e4150cf59977",
+    "ev_b987b8f3bf45e3",
+    "ev_promo_none"
+   ],
+   "missing_information": [
+    "on_hand_inventory",
+    "supplier_or_delivery_status",
+    "store_events_or_closures"
+   ],
+   "rationale": "Recent weekly sales fell well below baseline while trading-hour stockouts rose sharply, and most same-city peers show a similar drop with stockout increases. Other products in the store are normal. The downward forecast revision already reflects the drop, so a sales-based downward adjustment risks treating lost sales as lower demand."
+  },
+  "card_markdown_shown_to_planner": "### INV-D-FRN-S771-P860-W09\n> Independent real retail investigation benchmark. Sales quantities are normalized. Financial values and actual lost demand are unavailable.\n\n**product_860 at store_771**, week 2024-06-05..2024-06-11 (investigated 2024-06-11). Exception codes: E1, E4, E5, E6, E8, E11. Priority 4.65 (normalized volume exposure x (1 + 0.25 x persistence weeks); FRN ranking only).\n\n**Recommended next step:** Retain the current forecast pending further evidence. Owner: Demand planning. Approval required: no. Review: Next weekly review. Would change if: The next week deviates again in the same direction, or availability or promotion evidence changes.\n**Status:** ai_rejected_fallback_to_arm_b (arm B, deterministic, no AI).\n\n**Facts and measures**\n- **Observed sales** (OBSERVED FACT): weekly sales = 0.20 normalized units, 2024-06-05..2024-06-11\n- **Eligible forecast** (DERIVED MEASURE): forecast lag1 = 2.52 normalized units, 2024-06-05..2024-06-11\n- **Forecast deviation** (DERIVED MEASURE): forecast pct error = -92%, 2024-06-05..2024-06-11\n- **Versus the 4-week baseline** (DERIVED MEASURE): sales ratio to baseline = 0.08x, 2024-06-05..2024-06-11\n- **Availability change** (DERIVED MEASURE): oos share change = +28 pts, 2024-05-08..2024-06-11\n- **Peer stores** (DERIVED MEASURE): peer median ratio = 0.11x, 2024-06-05..2024-06-11 [peers:city_3]\n- **Promotion depth change** (DERIVED MEASURE): discount depth change = -8 pts, 2024-05-08..2024-06-11\n\n**Possible explanations** (none is an established cause)\n- PLAUSIBLE EXPLANATION: possible temporary fluctuation: forecast pct error = -92%, 2024-06-05..2024-06-11; noise band abs pct error = +162%, 2024-05-01..2024-06-04\n- UNCONFIRMED HYPOTHESIS: availability deterioration: oos share change = +28 pts, 2024-05-08..2024-06-11; oos share = 50%, 2024-06-05..2024-06-11; material stockout days = 4, 2024-06-05..2024-06-11\n- PLAUSIBLE EXPLANATION: forecast revision already responding: forecast revision pct = -83%, 2024-06-12..2024-06-18; forecast pct error = -92%, 2024-06-05..2024-06-11\n- PLAUSIBLE EXPLANATION: widespread movement: peer share same direction = 100%, 2024-06-05..2024-06-11 [peers:city_3]; peer median ratio = 0.11x, 2024-06-05..2024-06-11 [peers:city_3]; peer count = 66, 2024-06-05..2024-06-11 [peers:city_3]\n- PLAUSIBLE EXPLANATION: persistent forecast bias: forecast bias 4wk = +1124%, 2024-05-15..2024-06-11\n\n**Evidence against**\n- against availability deterioration: first decline week = 6, 2024-05-15..2024-06-11; first availability drop week = 7, 2024-05-15..2024-06-11; peer median ratio = 0.11x, 2024-06-05..2024-06-11 [peers:city_3]\n- against the action: first decline week = 6, 2024-05-15..2024-06-11; first availability drop week = 7, 2024-05-15..2024-06-11; peer median ratio = 0.11x, 2024-06-05..2024-06-11 [peers:city_3]\n\n**What we do not know**\n- On-hand inventory and replenishment records\n- Supplier or delivery status\n- Demand that was not met during stockouts\n- Competitor activity\n- Selling prices (not in FreshRetailNet)\n- More than 90 days of history to judge seasonality\n\n**Alternatives for next week (SIMULATED DECISION, no outcome information)**\n- scenario forecast = 0.42 normalized units, 2024-06-12..2024-06-18 (A retain latest forecast; SIMULATED DECISION, no outcome information)\n- scenario forecast = 2.52 normalized units, 2024-06-12..2024-06-18 (B previous version, same target; SIMULATED DECISION, no outcome information)\n- scenario forecast = 0.20 normalized units, 2024-06-12..2024-06-18 (C last-week baseline; SIMULATED DECISION, no outcome information)\n\n**Rationale (verified free text):** Findings considered: possible temporary fluctuation, availability deterioration, forecast revision already responding, widespread movement, persistent forecast bias. The movement does not yet justify a change; keep the current forecast and look again next week.\n\nRegional group FRN-G-C3-P860-W09-down: 67 member cases (ids in the JSON card).",
+  "cost_usd": 0.00404484,
+  "latency_s": 11.582589864730835
+ },
+ {
+  "label": "MEASURED live pilot trace; development case previously inspected; not an evaluation result",
+  "case_id": "FRN-S140-P345-W09",
+  "arm": "C",
+  "model_requested": "claude-haiku-5-5",
+  "served_models": [
+   "claude-haiku-5-5"
+  ],
+  "prompt_version": "v2",
+  "prompt_hash": "e9dc80c03ce75a86",
+  "effort": "medium",
+  "started_utc": "2026-12-21T22:06:16.054Z",
+  "status": "submitted",
+  "verification": "accepted",
+  "verification_failures": [],
+  "decision_source": "ai",
+  "card_status": "accepted",
+  "tool_calls": 1,
+  "steps": [
+   {
+    "ts_utc": "2026-12-21T22:06:29.624Z",
+    "round": 1,
+    "tool": "submit_investigation",
+    "kind": "recommend",
+    "status": "submitted"
+   }
+  ],
+  "submission": {
+   "case_id": "FRN-S140-P345-W09",
+   "findings": [
+    {
+     "finding": "localized_movement",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_0195631cf7975c",
+      "ev_1ff12383e85c90",
+      "ev_e4e166d47c52bb",
+      "ev_9d764d5199ba36"
+     ],
+     "contradicting_evidence": [
+      "ev_e3ae5f8289f883"
+     ]
+    },
+    {
+     "finding": "availability_deterioration",
+     "assessment": "plausible_explanation",
+     "supporting_evidence": [
+      "ev_54d6da5b1d0bbe",
+      "ev_e925791532f152",
+      "ev_fe1820030cd0f0",
+      "ev_7269f239a3dce4"
+     ],
+     "contradicting_evidence": [
+      "ev_29255325f161b1",
+      "ev_2f6aae66204ed5"
+     ]
+    },
+    {
+     "finding": "promotion_associated_movement",
+     "assessment": "plausible_explanation",
+     "supporting_evidence": [
+      "ev_b6cbbd61ff4796",
+      "ev_7ccb9c0f3dcb80",
+      "ev_defc0b7fcb0fb0",
+      "ev_4808371e0c2bc7"
+     ],
+     "contradicting_evidence": [
+      "ev_a7d8b95b94a1eb",
+      "ev_ffca9f28628ad9"
+     ]
+    },
+    {
+     "finding": "forecast_revision_already_responding",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_041eaf38bfef51",
+      "ev_f2149fd3117204",
+      "ev_cd0b6532f4537e"
+     ],
+     "contradicting_evidence": [
+      "ev_3f2cdc59cd8eba",
+      "ev_d644a0b1898596"
+     ]
+    }
+   ],
+   "evidence_sufficient": false,
+   "recommended_action": "request_local_store_investigation",
+   "action_supporting_evidence": [
+    "ev_1ff12383e85c90",
+    "ev_e4e166d47c52bb",
+    "ev_54d6da5b1d0bbe",
+    "ev_defc0b7fcb0fb0"
+   ],
+   "action_contradicting_evidence": [
+    "ev_29255325f161b1",
+    "ev_e3ae5f8289f883",
+    "ev_3f2cdc59cd8eba"
+   ],
+   "missing_information": [
+    "on_hand_inventory",
+    "store_events_or_closures",
+    "true_unconstrained_demand",
+    "promotion_mechanics_and_plans"
+   ],
+   "rationale": "Focal week sales fell well below the store baseline while most peers held steady. Stockout time rose and promotion depth fell to zero, both plausible contributors the data cannot separate. The latest forecast already eased slightly but stays above the last observed week. Evidence is mixed, so a local review is needed first."
+  },
+  "card_markdown_shown_to_planner": "### INV-C-FRN-S140-P345-W09\n> Independent real retail investigation benchmark. Sales quantities are normalized. Financial values and actual lost demand are unavailable.\n\n**product_345 at store_140**, week 2024-06-05..2024-06-11 (investigated 2024-06-11). Exception codes: E1, E3, E9. Priority 3.00 (normalized volume exposure x (1 + 0.25 x persistence weeks); FRN ranking only).\n\n**Recommended next step:** Request a local store investigation. Owner: Store operations. Approval required: no. Review: Within 2 business days. Would change if: Comparable stores show the same movement.\n**Status:** accepted (arm C, model claude-haiku-5-5, prompt v2).\n\n**Facts and measures**\n- **Observed sales** (OBSERVED FACT): weekly sales = 3.30 normalized units, 2024-06-05..2024-06-11\n- **Eligible forecast** (DERIVED MEASURE): forecast lag1 = 5.30 normalized units, 2024-06-05..2024-06-11\n- **Forecast deviation** (DERIVED MEASURE): forecast pct error = -38%, 2024-06-05..2024-06-11\n- **Versus the 4-week baseline** (DERIVED MEASURE): sales ratio to baseline = 0.62x, 2024-06-05..2024-06-11\n- **Availability change** (DERIVED MEASURE): oos share change = +14 pts, 2024-05-08..2024-06-11\n- **Peer stores** (DERIVED MEASURE): peer median ratio = 0.78x, 2024-06-05..2024-06-11 [peers:city_0]\n- **Promotion depth change** (DERIVED MEASURE): discount depth change = -11 pts, 2024-05-08..2024-06-11\n\n**Possible explanations** (none is an established cause)\n- OBSERVED PATTERN: localized movement: weekly sales = 3.30 normalized units, 2024-06-05..2024-06-11; sales ratio to baseline = 0.62x, 2024-06-05..2024-06-11; peer median ratio = 0.78x, 2024-06-05..2024-06-11 [peers:city_0]; peer share same direction = 26%, 2024-06-05..2024-06-11 [peers:city_0]\n- PLAUSIBLE EXPLANATION: availability deterioration: oos share = 36%, 2024-06-05..2024-06-11; oos share baseline = 21%, 2024-05-08..2024-06-04; material stockout days = 2, 2024-06-05..2024-06-11; oos share change = +14 pts, 2024-05-08..2024-06-11\n- PLAUSIBLE EXPLANATION: promotion associated movement: discount depth mean = 11%, 2024-05-22..2024-05-28; discount depth mean = 4%, 2024-05-29..2024-06-04; activity share = 0%, 2024-06-05..2024-06-11; discount depth change = -11 pts, 2024-05-08..2024-06-11\n- OBSERVED PATTERN: forecast revision already responding: forecast revision pct = -9%, 2024-06-12..2024-06-18; forecast revision pct = -2%, 2024-06-05..2024-06-11; forecast lag1 = 4.83 normalized units, 2024-06-12..2024-06-18\n\n**Evidence against**\n- against localized movement: store median ratio = 0.96x, 2024-06-05..2024-06-11 [store_140:other_products]\n- against availability deterioration: first availability drop week: not available (availability did not drop by >= 15 points in the window); peer share oos rise = 13%, 2024-06-05..2024-06-11 [peers:city_0]\n- against promotion associated movement: weekly sales = 5.20 normalized units, 2024-05-22..2024-05-28; weekly sales = 7.10 normalized units, 2024-05-15..2024-05-21\n- against forecast revision already responding: scenario forecast = 3.30 normalized units, 2024-06-12..2024-06-18 (C last-week baseline; SIMULATED DECISION, no outcome information); scenario difference vs retain = -1.52 normalized units, 2024-06-12..2024-06-18\n- against the action: first availability drop week: not available (availability did not drop by >= 15 points in the window); store median ratio = 0.96x, 2024-06-05..2024-06-11 [store_140:other_products]; scenario forecast = 3.30 normalized units, 2024-06-12..2024-06-18 (C last-week baseline; SIMULATED DECISION, no outcome information)\n\n**What we do not know**\n- On-hand inventory and replenishment records\n- Store events, closures or local disruptions\n- Demand that was not met during stockouts\n- Promotion mechanics and future promotion plans\n\n**Alternatives for next week (SIMULATED DECISION, no outcome information)**\n- scenario forecast = 4.83 normalized units, 2024-06-12..2024-06-18 (A retain latest forecast; SIMULATED DECISION, no outcome information)\n- scenario forecast = 5.30 normalized units, 2024-06-12..2024-06-18 (B previous version, same target; SIMULATED DECISION, no outcome information)\n- scenario forecast = 3.30 normalized units, 2024-06-12..2024-06-18 (C last-week baseline; SIMULATED DECISION, no outcome information)\n\n**Rationale (verified free text):** Focal week sales fell well below the store baseline while most peers held steady. Stockout time rose and promotion depth fell to zero, both plausible contributors the data cannot separate. The latest forecast already eased slightly but stays above the last observed week. Evidence is mixed, so a local review is needed first.",
+  "cost_usd": 0.0027126399999999997,
+  "latency_s": 13.570216178894043
+ },
+ {
+  "label": "MEASURED live pilot trace; development case previously inspected; not an evaluation result",
+  "case_id": "FRN-S406-P677-W05",
+  "arm": "C",
+  "model_requested": "claude-haiku-5-5",
+  "served_models": [
+   "claude-haiku-5-5"
+  ],
+  "prompt_version": "v2",
+  "prompt_hash": "e9dc80c03ce75a86",
+  "effort": "medium",
+  "started_utc": "2026-12-21T22:05:51.406Z",
+  "status": "submitted",
+  "verification": "accepted",
+  "verification_failures": [],
+  "decision_source": "ai",
+  "card_status": "accepted",
+  "tool_calls": 1,
+  "steps": [
+   {
+    "ts_utc": "2026-12-21T22:06:03.483Z",
+    "round": 1,
+    "tool": "submit_investigation",
+    "kind": "recommend",
+    "status": "submitted"
+   }
+  ],
+  "submission": {
+   "case_id": "FRN-S406-P677-W05",
+   "findings": [
+    {
+     "finding": "localized_movement",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_9c9bd5f261638c",
+      "ev_eb484c535aea19",
+      "ev_45c1ac94564b5e"
+     ],
+     "contradicting_evidence": [
+      "ev_eb7bb939b6fb1b"
+     ]
+    },
+    {
+     "finding": "possible_sales_censoring",
+     "assessment": "plausible_explanation",
+     "supporting_evidence": [
+      "ev_c73d4b479f30c6",
+      "ev_7057cd79767879",
+      "ev_542fafbf78e1aa"
+     ],
+     "contradicting_evidence": [
+      "ev_82faca6ccda85f",
+      "ev_fcbbe1f75d77a5",
+      "ev_0456fd27f474e2"
+     ]
+    },
+    {
+     "finding": "persistent_forecast_bias",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_0c515c2350a5ac",
+      "ev_5734812f878f46",
+      "ev_ffa1be0e552ce4"
+     ],
+     "contradicting_evidence": [
+      "ev_aedeab5f0e0793"
+     ]
+    },
+    {
+     "finding": "forecast_revision_already_responding",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_8d9356f4869f60",
+      "ev_09afe00dcadd6a"
+     ],
+     "contradicting_evidence": [
+      "ev_88f1921e6c4bae"
+     ]
+    }
+   ],
+   "evidence_sufficient": true,
+   "recommended_action": "request_local_store_investigation",
+   "action_supporting_evidence": [
+    "ev_eb484c535aea19",
+    "ev_5d896daab80c0e",
+    "ev_45c1ac94564b5e",
+    "ev_c73d4b479f30c6"
+   ],
+   "action_contradicting_evidence": [
+    "ev_82faca6ccda85f",
+    "ev_0456fd27f474e2",
+    "ev_7dd17993da7df3"
+   ],
+   "missing_information": [
+    "on_hand_inventory",
+    "true_unconstrained_demand",
+    "store_events_or_closures"
+   ],
+   "rationale": "Sales at this store have fallen for several weeks while most city peers and other products show little movement, so the drop looks store specific. Stockout time rose in the latest week and may hide some demand. The latest forecast already moved down, so the next step is local confirmation before any further adjustment."
+  },
+  "card_markdown_shown_to_planner": "### INV-C-FRN-S406-P677-W05\n> Independent real retail investigation benchmark. Sales quantities are normalized. Financial values and actual lost demand are unavailable.\n\n**product_677 at store_406**, week 2024-05-08..2024-05-14 (investigated 2024-05-14). Exception codes: E1, E7. Priority 1.68 (normalized volume exposure x (1 + 0.25 x persistence weeks); FRN ranking only).\n\n**Recommended next step:** Request a local store investigation. Owner: Store operations. Approval required: no. Review: Within 2 business days. Would change if: Comparable stores show the same movement.\n**Status:** accepted (arm C, model claude-haiku-5-5, prompt v2).\n\n**Facts and measures**\n- **Observed sales** (OBSERVED FACT): weekly sales = 2.22 normalized units, 2024-05-08..2024-05-14\n- **Eligible forecast** (DERIVED MEASURE): forecast lag1 = 3.34 normalized units, 2024-05-08..2024-05-14\n- **Forecast deviation** (DERIVED MEASURE): forecast pct error = -34%, 2024-05-08..2024-05-14\n- **Versus the 4-week baseline** (DERIVED MEASURE): sales ratio to baseline = 0.66x, 2024-05-08..2024-05-14\n- **Availability change** (DERIVED MEASURE): oos share change = +14 pts, 2024-04-10..2024-05-14\n- **Peer stores** (DERIVED MEASURE): peer median ratio = 0.90x, 2024-05-08..2024-05-14 [peers:city_0]\n- **Promotion depth change** (DERIVED MEASURE): discount depth change = +0 pts, 2024-04-10..2024-05-14\n\n**Possible explanations** (none is an established cause)\n- OBSERVED PATTERN: localized movement: sales ratio to baseline = 0.66x, 2024-05-08..2024-05-14; peer share same direction = 17%, 2024-05-08..2024-05-14 [peers:city_0]; store median ratio = 0.98x, 2024-05-08..2024-05-14 [store_406:other_products]\n- PLAUSIBLE EXPLANATION: possible sales censoring: oos share = 23%, 2024-05-08..2024-05-14; late stockout days = 1, 2024-05-08..2024-05-14; material stockout days = 2, 2024-05-08..2024-05-14\n- OBSERVED PATTERN: persistent forecast bias: forecast error = -1.72 normalized units, 2024-05-01..2024-05-07; forecast error = -1.12 normalized units, 2024-05-08..2024-05-14; forecast pct error = -34%, 2024-05-08..2024-05-14\n- OBSERVED PATTERN: forecast revision already responding: forecast revision pct = -16%, 2024-05-15..2024-05-21; forecast lag1 = 2.82 normalized units, 2024-05-15..2024-05-21\n\n**Evidence against**\n- against localized movement: peer median ratio = 0.90x, 2024-05-08..2024-05-14 [peers:city_0]\n- against possible sales censoring: first availability drop week: not available (availability did not drop by >= 15 points in the window); oos share = 0%, 2024-04-24..2024-04-30; weekly sales = 2.70 normalized units, 2024-04-24..2024-04-30\n- against persistent forecast bias: noise band abs pct error: not available (only 1 prior errors (needs 4))\n- against forecast revision already responding: scenario forecast = 3.34 normalized units, 2024-05-15..2024-05-21 (B previous version, same target; SIMULATED DECISION, no outcome information)\n- against the action: first availability drop week: not available (availability did not drop by >= 15 points in the window); weekly sales = 2.70 normalized units, 2024-04-24..2024-04-30; anomalous discount days = 0, 2024-05-08..2024-05-14\n\n**What we do not know**\n- On-hand inventory and replenishment records\n- Demand that was not met during stockouts\n- Store events, closures or local disruptions\n\n**Alternatives for next week (SIMULATED DECISION, no outcome information)**\n- scenario forecast = 2.82 normalized units, 2024-05-15..2024-05-21 (A retain latest forecast; SIMULATED DECISION, no outcome information)\n- scenario forecast = 3.34 normalized units, 2024-05-15..2024-05-21 (B previous version, same target; SIMULATED DECISION, no outcome information)\n- scenario forecast = 2.22 normalized units, 2024-05-15..2024-05-21 (C last-week baseline; SIMULATED DECISION, no outcome information)\n\n**Rationale (verified free text):** Sales at this store have fallen for several weeks while most city peers and other products show little movement, so the drop looks store specific. Stockout time rose in the latest week and may hide some demand. The latest forecast already moved down, so the next step is local confirmation before any further adjustment.",
+  "cost_usd": 0.0022374399999999994,
+  "latency_s": 12.077124118804932
+ },
+ {
+  "label": "MEASURED live pilot trace; development case previously inspected; not an evaluation result",
+  "case_id": "FRN-S704-P23-W07",
+  "arm": "C",
+  "model_requested": "claude-haiku-5-5",
+  "served_models": [
+   "claude-haiku-5-5"
+  ],
+  "prompt_version": "v2",
+  "prompt_hash": "e9dc80c03ce75a86",
+  "effort": "medium",
+  "started_utc": "2026-12-21T22:04:57.696Z",
+  "status": "submitted",
+  "verification": "accepted",
+  "verification_failures": [],
+  "decision_source": "ai",
+  "card_status": "accepted",
+  "tool_calls": 1,
+  "steps": [
+   {
+    "ts_utc": "2026-12-21T22:05:12.359Z",
+    "round": 1,
+    "tool": "submit_investigation",
+    "kind": "recommend",
+    "status": "submitted"
+   }
+  ],
+  "submission": {
+   "case_id": "FRN-S704-P23-W07",
+   "findings": [
+    {
+     "finding": "emerging_demand_change",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_4bd6b2ae00867e",
+      "ev_d47a4a8356c1ee",
+      "ev_aeba3396435814",
+      "ev_4a29c2a5c497c5"
+     ],
+     "contradicting_evidence": [
+      "ev_caad8dc9a4bbf8"
+     ]
+    },
+    {
+     "finding": "widespread_movement",
+     "assessment": "plausible_explanation",
+     "supporting_evidence": [
+      "ev_b1d5e4953f5688",
+      "ev_30d3ae5135c23d"
+     ],
+     "contradicting_evidence": [
+      "ev_10d6d567648d43",
+      "ev_b806897506990f"
+     ]
+    },
+    {
+     "finding": "availability_deterioration",
+     "assessment": "unconfirmed_hypothesis",
+     "supporting_evidence": [
+      "ev_dd4e3f6db68dc4"
+     ],
+     "contradicting_evidence": [
+      "ev_8f9602db128405",
+      "ev_1880b818313bd9",
+      "ev_21fc78f1111048"
+     ]
+    },
+    {
+     "finding": "forecast_revision_already_responding",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_0c5ae676f104d2",
+      "ev_26d515155c4110"
+     ],
+     "contradicting_evidence": [
+      "ev_dd9a8026fa400e"
+     ]
+    }
+   ],
+   "evidence_sufficient": true,
+   "recommended_action": "review_downward_adjustment",
+   "action_supporting_evidence": [
+    "ev_4a29c2a5c497c5",
+    "ev_dd9a8026fa400e",
+    "ev_b1d5e4953f5688",
+    "ev_2530e94335ecb5",
+    "ev_dd4e3f6db68dc4"
+   ],
+   "action_contradicting_evidence": [
+    "ev_30d3ae5135c23d",
+    "ev_0c5ae676f104d2",
+    "ev_51b47f78e21e4f",
+    "ev_caad8dc9a4bbf8"
+   ],
+   "missing_information": [
+    "longer_history_for_seasonality",
+    "on_hand_inventory",
+    "true_unconstrained_demand"
+   ],
+   "rationale": "Sales have fallen for several weeks while stockouts were low in the latest week and no promotions ran; city peers show a similar median decline. The latest forecast was revised down only slightly and still sits above actuals. Seasonality cannot be tested on this short history, so review regional assumptions too."
+  },
+  "card_markdown_shown_to_planner": "### INV-C-FRN-S704-P23-W07\n> Independent real retail investigation benchmark. Sales quantities are normalized. Financial values and actual lost demand are unavailable.\n\n**product_23 at store_704**, week 2024-05-22..2024-05-28 (investigated 2024-05-28). Exception codes: E1, E8, E10. Priority 3.49 (normalized volume exposure x (1 + 0.25 x persistence weeks); FRN ranking only).\n\n**Recommended next step:** Review a potential downward adjustment. Owner: Demand planning. Approval required: yes. Review: Next demand review. Would change if: Availability explains the shortfall, peers recover, or the latest forecast already moved.\n**Status:** accepted (arm C, model claude-haiku-5-5, prompt v2).\n\n**Facts and measures**\n- **Observed sales** (OBSERVED FACT): weekly sales = 4.20 normalized units, 2024-05-22..2024-05-28\n- **Eligible forecast** (DERIVED MEASURE): forecast lag1 = 6.53 normalized units, 2024-05-22..2024-05-28\n- **Forecast deviation** (DERIVED MEASURE): forecast pct error = -36%, 2024-05-22..2024-05-28\n- **Versus the 4-week baseline** (DERIVED MEASURE): sales ratio to baseline = 0.64x, 2024-05-22..2024-05-28\n- **Availability change** (DERIVED MEASURE): oos share change = -15 pts, 2024-04-24..2024-05-28\n- **Peer stores** (DERIVED MEASURE): peer median ratio = 0.67x, 2024-05-22..2024-05-28 [peers:city_0]\n- **Promotion depth change** (DERIVED MEASURE): discount depth change = +0 pts, 2024-04-24..2024-05-28\n\n**Possible explanations** (none is an established cause)\n- OBSERVED PATTERN: emerging demand change: weekly sales = 4.20 normalized units, 2024-05-22..2024-05-28; weekly sales = 5.30 normalized units, 2024-05-15..2024-05-21; baseline weekly sales = 6.53 normalized units, 2024-04-24..2024-05-21; sales ratio to baseline = 0.64x, 2024-05-22..2024-05-28\n- PLAUSIBLE EXPLANATION: widespread movement: peer median ratio = 0.67x, 2024-05-22..2024-05-28 [peers:city_0]; peer share same direction = 61%, 2024-05-22..2024-05-28 [peers:city_0]\n- UNCONFIRMED HYPOTHESIS: availability deterioration: oos share = 4%, 2024-05-22..2024-05-28\n- OBSERVED PATTERN: forecast revision already responding: forecast revision pct = -12%, 2024-05-29..2024-06-04; scenario forecast = 5.72 normalized units, 2024-05-29..2024-06-04 (A retain latest forecast; SIMULATED DECISION, no outcome information)\n\n**Evidence against**\n- against emerging demand change: noise band abs pct error: not available (only 3 prior errors (needs 4))\n- against widespread movement: peer share oos rise = 0%, 2024-05-22..2024-05-28 [peers:city_0]; store median ratio = 1.00x, 2024-05-22..2024-05-28 [store_704:other_products]\n- against availability deterioration: oos share change = -15 pts, 2024-04-24..2024-05-28; material stockout days = 0, 2024-05-22..2024-05-28; first availability drop week: not available (availability did not drop by >= 15 points in the window)\n- against forecast revision already responding: forecast error = -2.33 normalized units, 2024-05-22..2024-05-28\n- against the action: peer share same direction = 61%, 2024-05-22..2024-05-28 [peers:city_0]; forecast revision pct = -12%, 2024-05-29..2024-06-04; holiday days = 2, 2024-05-22..2024-05-28; noise band abs pct error: not available (only 3 prior errors (needs 4))\n\n**What we do not know**\n- More than 90 days of history to judge seasonality\n- On-hand inventory and replenishment records\n- Demand that was not met during stockouts\n\n**Alternatives for next week (SIMULATED DECISION, no outcome information)**\n- scenario forecast = 5.72 normalized units, 2024-05-29..2024-06-04 (A retain latest forecast; SIMULATED DECISION, no outcome information)\n- scenario forecast = 6.53 normalized units, 2024-05-29..2024-06-04 (B previous version, same target; SIMULATED DECISION, no outcome information)\n- scenario forecast = 4.20 normalized units, 2024-05-29..2024-06-04 (C last-week baseline; SIMULATED DECISION, no outcome information)\n\n**Rationale (verified free text):** Sales have fallen for several weeks while stockouts were low in the latest week and no promotions ran; city peers show a similar median decline. The latest forecast was revised down only slightly and still sits above actuals. Seasonality cannot be tested on this short history, so review regional assumptions too.\n\nRegional group FRN-G-C0-P23-W07-down: 162 member cases (ids in the JSON card).",
+  "cost_usd": 0.0026427399999999998,
+  "latency_s": 14.66316294670105
+ },
+ {
+  "label": "MEASURED live pilot trace; development case previously inspected; not an evaluation result",
+  "case_id": "FRN-S771-P860-W09",
+  "arm": "C",
+  "model_requested": "claude-haiku-5-5",
+  "served_models": [
+   "claude-haiku-5-5"
+  ],
+  "prompt_version": "v2",
+  "prompt_hash": "e9dc80c03ce75a86",
+  "effort": "medium",
+  "started_utc": "2026-12-21T22:05:28.150Z",
+  "status": "submitted",
+  "verification": "accepted",
+  "verification_failures": [],
+  "decision_source": "ai",
+  "card_status": "accepted",
+  "tool_calls": 1,
+  "steps": [
+   {
+    "ts_utc": "2026-12-21T22:05:39.691Z",
+    "round": 1,
+    "tool": "submit_investigation",
+    "kind": "recommend",
+    "status": "submitted"
+   }
+  ],
+  "submission": {
+   "case_id": "FRN-S771-P860-W09",
+   "findings": [
+    {
+     "finding": "availability_deterioration",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_6e2693a31af4f0",
+      "ev_1a48dffd5aee2f",
+      "ev_4e9d190dacb164"
+     ],
+     "contradicting_evidence": [
+      "ev_7f5a8138fe34ab"
+     ]
+    },
+    {
+     "finding": "possible_sales_censoring",
+     "assessment": "plausible_explanation",
+     "supporting_evidence": [
+      "ev_e6d20b271d67d6",
+      "ev_90383cf1ad9933",
+      "ev_2bf1d3f768ee35"
+     ],
+     "contradicting_evidence": [
+      "ev_904f766568c2f5"
+     ]
+    },
+    {
+     "finding": "widespread_movement",
+     "assessment": "plausible_explanation",
+     "supporting_evidence": [
+      "ev_5676567f832c6e",
+      "ev_d8deb4f32be51d",
+      "ev_97180e84b36831"
+     ],
+     "contradicting_evidence": [
+      "ev_7f5a8138fe34ab",
+      "ev_b987b8f3bf45e3"
+     ]
+    },
+    {
+     "finding": "forecast_revision_already_responding",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_0faf2b9d16dfbf",
+      "ev_17e2ecfbd7172e",
+      "ev_13cc7a185283a6"
+     ],
+     "contradicting_evidence": [
+      "ev_c69dae6ef6af9b"
+     ]
+    }
+   ],
+   "evidence_sufficient": true,
+   "recommended_action": "investigate_availability",
+   "action_supporting_evidence": [
+    "ev_4e9d190dacb164",
+    "ev_1a48dffd5aee2f",
+    "ev_6e2693a31af4f0",
+    "ev_97180e84b36831"
+   ],
+   "action_contradicting_evidence": [
+    "ev_7f5a8138fe34ab",
+    "ev_0faf2b9d16dfbf"
+   ],
+   "missing_information": [
+    "on_hand_inventory",
+    "supplier_or_delivery_status",
+    "true_unconstrained_demand"
+   ],
+   "rationale": "Sales fell sharply while the product was out of stock on many trading hours, so recent sales understate demand and are not a clean demand signal. Peers in the same city moved the same way, and the forecast was already revised down. Check availability and supply before any demand adjustment."
+  },
+  "card_markdown_shown_to_planner": "### INV-C-FRN-S771-P860-W09\n> Independent real retail investigation benchmark. Sales quantities are normalized. Financial values and actual lost demand are unavailable.\n\n**product_860 at store_771**, week 2024-06-05..2024-06-11 (investigated 2024-06-11). Exception codes: E1, E4, E5, E6, E8, E11. Priority 4.65 (normalized volume exposure x (1 + 0.25 x persistence weeks); FRN ranking only).\n\n**Recommended next step:** Investigate product availability. Owner: Supply / replenishment. Approval required: no. Review: Within 2 business days. Would change if: Availability recovers and sales stay low (then demand, not supply, is the question).\n**Status:** accepted (arm C, model claude-haiku-5-5, prompt v2).\n\n**Facts and measures**\n- **Observed sales** (OBSERVED FACT): weekly sales = 0.20 normalized units, 2024-06-05..2024-06-11\n- **Eligible forecast** (DERIVED MEASURE): forecast lag1 = 2.52 normalized units, 2024-06-05..2024-06-11\n- **Forecast deviation** (DERIVED MEASURE): forecast pct error = -92%, 2024-06-05..2024-06-11\n- **Versus the 4-week baseline** (DERIVED MEASURE): sales ratio to baseline = 0.08x, 2024-06-05..2024-06-11\n- **Availability change** (DERIVED MEASURE): oos share change = +28 pts, 2024-05-08..2024-06-11\n- **Peer stores** (DERIVED MEASURE): peer median ratio = 0.11x, 2024-06-05..2024-06-11 [peers:city_3]\n- **Promotion depth change** (DERIVED MEASURE): discount depth change = -8 pts, 2024-05-08..2024-06-11\n\n**Possible explanations** (none is an established cause)\n- OBSERVED PATTERN: availability deterioration: first availability drop week = 7, 2024-05-15..2024-06-11; oos share change = +28 pts, 2024-05-08..2024-06-11; material stockout days = 4, 2024-06-05..2024-06-11\n- PLAUSIBLE EXPLANATION: possible sales censoring: early stockout days = 4, 2024-06-05..2024-06-11; sales ratio to baseline = 0.08x, 2024-06-05..2024-06-11; sellout shape days = 3, 2024-06-05..2024-06-11\n- PLAUSIBLE EXPLANATION: widespread movement: peer median ratio = 0.11x, 2024-06-05..2024-06-11 [peers:city_3]; peer share same direction = 100%, 2024-06-05..2024-06-11 [peers:city_3]; peer share oos rise = 82%, 2024-06-05..2024-06-11 [peers:city_3]\n- OBSERVED PATTERN: forecast revision already responding: forecast revision pct = -83%, 2024-06-12..2024-06-18; scenario forecast = 0.42 normalized units, 2024-06-12..2024-06-18 (A retain latest forecast; SIMULATED DECISION, no outcome information); forecast revision pct = -51%, 2024-06-05..2024-06-11\n\n**Evidence against**\n- against availability deterioration: store share same direction = 12%, 2024-06-05..2024-06-11 [store_771:other_products]\n- against possible sales censoring: discount depth mean = 5%, 2024-05-15..2024-05-21\n- against widespread movement: store share same direction = 12%, 2024-06-05..2024-06-11 [store_771:other_products]; store median ratio = 1.03x, 2024-06-05..2024-06-11 [store_771:other_products]\n- against forecast revision already responding: scenario difference vs retain = -0.23 normalized units, 2024-06-12..2024-06-18\n- against the action: store share same direction = 12%, 2024-06-05..2024-06-11 [store_771:other_products]; forecast revision pct = -83%, 2024-06-12..2024-06-18\n\n**What we do not know**\n- On-hand inventory and replenishment records\n- Supplier or delivery status\n- Demand that was not met during stockouts\n\n**Alternatives for next week (SIMULATED DECISION, no outcome information)**\n- scenario forecast = 0.42 normalized units, 2024-06-12..2024-06-18 (A retain latest forecast; SIMULATED DECISION, no outcome information)\n- scenario forecast = 2.52 normalized units, 2024-06-12..2024-06-18 (B previous version, same target; SIMULATED DECISION, no outcome information)\n- scenario forecast = 0.20 normalized units, 2024-06-12..2024-06-18 (C last-week baseline; SIMULATED DECISION, no outcome information)\n\n**Rationale (verified free text):** Sales fell sharply while the product was out of stock on many trading hours, so recent sales understate demand and are not a clean demand signal. Peers in the same city moved the same way, and the forecast was already revised down. Check availability and supply before any demand adjustment.\n\nRegional group FRN-G-C3-P860-W09-down: 67 member cases (ids in the JSON card).",
+  "cost_usd": 0.00240554,
+  "latency_s": 11.54111099243164
+ },
+ {
+  "label": "MEASURED live pilot trace; development case previously inspected; not an evaluation result",
+  "case_id": "FRN-S781-P151-W05",
+  "arm": "C",
+  "model_requested": "claude-haiku-5-5",
+  "served_models": [
+   "claude-haiku-5-5"
+  ],
+  "prompt_version": "v2",
+  "prompt_hash": "e9dc80c03ce75a86",
+  "effort": "medium",
+  "started_utc": "2026-12-21T22:04:28.398Z",
+  "status": "submitted",
+  "verification": "accepted",
+  "verification_failures": [],
+  "decision_source": "ai",
+  "card_status": "accepted",
+  "tool_calls": 1,
+  "steps": [
+   {
+    "ts_utc": "2026-12-21T22:04:40.137Z",
+    "round": 1,
+    "tool": "submit_investigation",
+    "kind": "recommend",
+    "status": "submitted"
+   }
+  ],
+  "submission": {
+   "case_id": "FRN-S781-P151-W05",
+   "findings": [
+    {
+     "finding": "availability_deterioration",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_05cdae425c90cc",
+      "ev_81a69b4ac4748e",
+      "ev_0c364a15c28d44",
+      "ev_5d1f85512e4484"
+     ],
+     "contradicting_evidence": [
+      "ev_56ab1d7a154147"
+     ]
+    },
+    {
+     "finding": "possible_sales_censoring",
+     "assessment": "plausible_explanation",
+     "supporting_evidence": [
+      "ev_743afd744454f7",
+      "ev_00f8cc4281395b",
+      "ev_8e60163885da13"
+     ],
+     "contradicting_evidence": [
+      "ev_8d5342fd4bc382"
+     ]
+    },
+    {
+     "finding": "localized_movement",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_c471b991c81fbe",
+      "ev_c75f7210c8c1f8",
+      "ev_7a890be05fd164"
+     ],
+     "contradicting_evidence": [
+      "ev_e666cc646a5300"
+     ]
+    },
+    {
+     "finding": "forecast_revision_already_responding",
+     "assessment": "observed_pattern",
+     "supporting_evidence": [
+      "ev_05d9c5396749ac",
+      "ev_323d7cbf4c0016"
+     ],
+     "contradicting_evidence": [
+      "ev_04bb065f62e164",
+      "ev_c074da2a740685"
+     ]
+    }
+   ],
+   "evidence_sufficient": true,
+   "recommended_action": "investigate_availability",
+   "action_supporting_evidence": [
+    "ev_05cdae425c90cc",
+    "ev_81a69b4ac4748e",
+    "ev_0c364a15c28d44",
+    "ev_c471b991c81fbe"
+   ],
+   "action_contradicting_evidence": [
+    "ev_ac003e927fbb23",
+    "ev_e666cc646a5300"
+   ],
+   "missing_information": [
+    "on_hand_inventory",
+    "supplier_or_delivery_status",
+    "true_unconstrained_demand",
+    "store_events_or_closures"
+   ],
+   "rationale": "Store sales for this product fell while out-of-stock time rose sharply over recent weeks. Peers and other products at the store moved little, so the drop looks local. Recent sales are likely censored by availability and do not show true demand. The latest forecast already lowered next-period values. Investigate availability before any demand-level adjustment."
+  },
+  "card_markdown_shown_to_planner": "### INV-C-FRN-S781-P151-W05\n> Independent real retail investigation benchmark. Sales quantities are normalized. Financial values and actual lost demand are unavailable.\n\n**product_151 at store_781**, week 2024-05-08..2024-05-14 (investigated 2024-05-14). Exception codes: E1, E5. Priority 1.50 (normalized volume exposure x (1 + 0.25 x persistence weeks); FRN ranking only).\n\n**Recommended next step:** Investigate product availability. Owner: Supply / replenishment. Approval required: no. Review: Within 2 business days. Would change if: Availability recovers and sales stay low (then demand, not supply, is the question).\n**Status:** accepted (arm C, model claude-haiku-5-5, prompt v2).\n\n**Facts and measures**\n- **Observed sales** (OBSERVED FACT): weekly sales = 1.90 normalized units, 2024-05-08..2024-05-14\n- **Eligible forecast** (DERIVED MEASURE): forecast lag1 = 2.90 normalized units, 2024-05-08..2024-05-14\n- **Forecast deviation** (DERIVED MEASURE): forecast pct error = -34%, 2024-05-08..2024-05-14\n- **Versus the 4-week baseline** (DERIVED MEASURE): sales ratio to baseline = 0.66x, 2024-05-08..2024-05-14\n- **Availability change** (DERIVED MEASURE): oos share change = +27 pts, 2024-04-10..2024-05-14\n- **Peer stores** (DERIVED MEASURE): peer median ratio = 0.86x, 2024-05-08..2024-05-14 [peers:city_0]\n- **Promotion depth change** (DERIVED MEASURE): discount depth change = +4 pts, 2024-04-10..2024-05-14\n\n**Possible explanations** (none is an established cause)\n- OBSERVED PATTERN: availability deterioration: oos share = 42%, 2024-05-08..2024-05-14; material stockout days = 4, 2024-05-08..2024-05-14; oos share change = +27 pts, 2024-04-10..2024-05-14; first availability drop week = 5, 2024-04-17..2024-05-14\n- PLAUSIBLE EXPLANATION: possible sales censoring: sellout shape days = 4, 2024-05-08..2024-05-14; late stockout days = 2, 2024-05-08..2024-05-14; max consecutive oos hours = 13, 2024-05-08..2024-05-14\n- OBSERVED PATTERN: localized movement: peer share same direction = 0%, 2024-05-08..2024-05-14 [peers:city_0]; store share same direction = 11%, 2024-05-08..2024-05-14 [store_781:other_products]; peer count = 13, 2024-05-08..2024-05-14 [peers:city_0]\n- OBSERVED PATTERN: forecast revision already responding: forecast revision pct = -13%, 2024-05-15..2024-05-21; forecast lag1 = 2.52 normalized units, 2024-05-15..2024-05-21\n\n**Evidence against**\n- against availability deterioration: material stockout days = 0, 2024-04-03..2024-04-09\n- against possible sales censoring: store median ratio = 1.02x, 2024-05-08..2024-05-14 [store_781:other_products]\n- against localized movement: peer median ratio = 0.86x, 2024-05-08..2024-05-14 [peers:city_0]\n- against forecast revision already responding: forecast error = -1.00 normalized units, 2024-05-08..2024-05-14; scenario difference vs retain = 0.38 normalized units, 2024-05-15..2024-05-21\n- against the action: store oos share = 18%, 2024-05-08..2024-05-14 [store_781:other_products]; peer median ratio = 0.86x, 2024-05-08..2024-05-14 [peers:city_0]\n\n**What we do not know**\n- On-hand inventory and replenishment records\n- Supplier or delivery status\n- Demand that was not met during stockouts\n- Store events, closures or local disruptions\n\n**Alternatives for next week (SIMULATED DECISION, no outcome information)**\n- scenario forecast = 2.52 normalized units, 2024-05-15..2024-05-21 (A retain latest forecast; SIMULATED DECISION, no outcome information)\n- scenario forecast = 2.90 normalized units, 2024-05-15..2024-05-21 (B previous version, same target; SIMULATED DECISION, no outcome information)\n- scenario forecast = 1.90 normalized units, 2024-05-15..2024-05-21 (C last-week baseline; SIMULATED DECISION, no outcome information)\n\n**Rationale (verified free text):** Store sales for this product fell while out-of-stock time rose sharply over recent weeks. Peers and other products at the store moved little, so the drop looks local. Recent sales are likely censored by availability and do not show true demand. The latest forecast already lowered next-period values. Investigate availability before any demand-level adjustment.",
+  "cost_usd": 0.00247875,
+  "latency_s": 11.739061832427979
+ }
+]

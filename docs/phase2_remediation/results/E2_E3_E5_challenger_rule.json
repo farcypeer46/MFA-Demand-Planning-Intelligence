@@ -1,0 +1,247 @@
+{
+  "lgbm_est": {
+    "challenger": "lgbm_est",
+    "wape_champion": 0.2835933786932392,
+    "wape_challenger": 0.2809015776019665,
+    "bias_champion": -0.0006554080152189913,
+    "bias_challenger": -0.008600339390145052,
+    "blocks_won": 3,
+    "block_wape_challenger": {
+      "231": 0.27953584199209813,
+      "239": 0.2825360175171654,
+      "247": 0.28449769292560434,
+      "255": 0.27443736225642446
+    },
+    "segments_worse": [
+      "erratic",
+      "inactive_52w"
+    ],
+    "bootstrap_ci_pp_champion_minus_challenger": [
+      0.06779513609814777,
+      0.4715108092981676
+    ],
+    "criteria": {
+      "1_lower_wape": true,
+      "2_lower_abs_bias": false,
+      "3_no_applicable_segment_worse_by_more_than_2pts": false,
+      "4_wins_majority_of_blocks": true,
+      "5_bootstrap_ci_above_zero": true
+    },
+    "ELIGIBLE_for_replacement": false,
+    "segments": [
+      {
+        "segment": "erratic",
+        "rows": 45951,
+        "units": 593301.0,
+        "applicable": true,
+        "challenger_minus_champion_pp": 2.8035809472643445
+      },
+      {
+        "segment": "inactive_52w",
+        "rows": 1805,
+        "units": 2697.0,
+        "applicable": true,
+        "challenger_minus_champion_pp": 29.4058574712486
+      },
+      {
+        "segment": "insufficient_evidence",
+        "rows": 196,
+        "units": 4433.0,
+        "applicable": true,
+        "challenger_minus_champion_pp": -8.30175176489068
+      },
+      {
+        "segment": "intermittent",
+        "rows": 130201,
+        "units": 1245765.0,
+        "applicable": true,
+        "challenger_minus_champion_pp": -0.9752625126028425
+      },
+      {
+        "segment": "lumpy",
+        "rows": 20298,
+        "units": 159994.0,
+        "applicable": true,
+        "challenger_minus_champion_pp": 0.17594574698556187
+      },
+      {
+        "segment": "not_launched",
+        "rows": 108,
+        "units": 6508.0,
+        "applicable": true,
+        "challenger_minus_champion_pp": -10.407677233775392
+      },
+      {
+        "segment": "smooth",
+        "rows": 903949,
+        "units": 19525849.0,
+        "applicable": true,
+        "challenger_minus_champion_pp": -0.32004195771026533
+      }
+    ],
+    "note": "eligibility only; promotion is a reviewer decision"
+  },
+  "lgbm_avail": {
+    "challenger": "lgbm_avail",
+    "wape_champion": 0.2835933786932392,
+    "wape_challenger": 0.2783947623318062,
+    "bias_champion": -0.0006554080152189913,
+    "bias_challenger": -0.046876866952164115,
+    "blocks_won": 3,
+    "block_wape_challenger": {
+      "231": 0.27892982564805824,
+      "239": 0.2771959216453959,
+      "247": 0.2814068236430145,
+      "255": 0.2744571380089427
+    },
+    "segments_worse": [
+      "inactive_52w",
+      "insufficient_evidence"
+    ],
+    "bootstrap_ci_pp_champion_minus_challenger": [
+      0.33251752105695515,
+      0.7060485077176386
+    ],
+    "criteria": {
+      "1_lower_wape": true,
+      "2_lower_abs_bias": false,
+      "3_no_applicable_segment_worse_by_more_than_2pts": false,
+      "4_wins_majority_of_blocks": true,
+      "5_bootstrap_ci_above_zero": true
+    },
+    "ELIGIBLE_for_replacement": false,
+    "segments": [
+      {
+        "segment": "erratic",
+        "rows": 45951,
+        "units": 593301.0,
+        "applicable": true,
+        "challenger_minus_champion_pp": 0.5016364470784074
+      },
+      {
+        "segment": "inactive_52w",
+        "rows": 1805,
+        "units": 2697.0,
+        "applicable": true,
+        "challenger_minus_champion_pp": 24.136158504515627
+      },
+      {
+        "segment": "insufficient_evidence",
+        "rows": 196,
+        "units": 4433.0,
+        "applicable": true,
+        "challenger_minus_champion_pp": 6.896082038195611
+      },
+      {
+        "segment": "intermittent",
+        "rows": 130201,
+        "units": 1245765.0,
+        "applicable": true,
+        "challenger_minus_champion_pp": -1.4248914109680433
+      },
+      {
+        "segment": "lumpy",
+        "rows": 20298,
+        "units": 159994.0,
+        "applicable": true,
+        "challenger_minus_champion_pp": 0.05050894750452395
+      },
+      {
+        "segment": "not_launched",
+        "rows": 108,
+        "units": 6508.0,
+        "applicable": true,
+        "challenger_minus_champion_pp": -11.5851029342104
+      },
+      {
+        "segment": "smooth",
+        "rows": 903949,
+        "units": 19525849.0,
+        "applicable": true,
+        "challenger_minus_champion_pp": -0.49923343514978735
+      }
+    ],
+    "note": "eligibility only; promotion is a reviewer decision"
+  },
+  "lgbm_median": {
+    "challenger": "lgbm_median",
+    "wape_champion": 0.2835933786932392,
+    "wape_challenger": 0.2740999699156,
+    "bias_champion": -0.0006554080152189913,
+    "bias_challenger": -0.05318832031110849,
+    "blocks_won": 4,
+    "block_wape_challenger": {
+      "231": 0.2697107719375892,
+      "239": 0.2768667478991766,
+      "247": 0.2783856295018578,
+      "255": 0.26997154396349576
+    },
+    "segments_worse": [
+      "inactive_52w"
+    ],
+    "bootstrap_ci_pp_champion_minus_challenger": [
+      0.7953302051883872,
+      1.1127934076370547
+    ],
+    "criteria": {
+      "1_lower_wape": true,
+      "2_lower_abs_bias": false,
+      "3_no_applicable_segment_worse_by_more_than_2pts": false,
+      "4_wins_majority_of_blocks": true,
+      "5_bootstrap_ci_above_zero": true
+    },
+    "ELIGIBLE_for_replacement": false,
+    "segments": [
+      {
+        "segment": "erratic",
+        "rows": 45951,
+        "units": 593301.0,
+        "applicable": true,
+        "challenger_minus_champion_pp": 0.45905906597720203
+      },
+      {
+        "segment": "inactive_52w",
+        "rows": 1805,
+        "units": 2697.0,
+        "applicable": true,
+        "challenger_minus_champion_pp": 68.91123225342058
+      },
+      {
+        "segment": "insufficient_evidence",
+        "rows": 196,
+        "units": 4433.0,
+        "applicable": true,
+        "challenger_minus_champion_pp": -2.7073729008373904
+      },
+      {
+        "segment": "intermittent",
+        "rows": 130201,
+        "units": 1245765.0,
+        "applicable": true,
+        "challenger_minus_champion_pp": -1.8157761776269987
+      },
+      {
+        "segment": "lumpy",
+        "rows": 20298,
+        "units": 159994.0,
+        "applicable": true,
+        "challenger_minus_champion_pp": 0.23555147486419292
+      },
+      {
+        "segment": "not_launched",
+        "rows": 108,
+        "units": 6508.0,
+        "applicable": true,
+        "challenger_minus_champion_pp": -4.437606680139162
+      },
+      {
+        "segment": "smooth",
+        "rows": 903949,
+        "units": 19525849.0,
+        "applicable": true,
+        "challenger_minus_champion_pp": -0.9546530650439089
+      }
+    ],
+    "note": "eligibility only; promotion is a reviewer decision"
+  }
+}

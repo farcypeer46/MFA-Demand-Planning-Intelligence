@@ -1,0 +1,749 @@
+{
+ "previously_accepted_or_repaired": 105,
+ "newly_rejected_or_repaired": 77,
+ "by_class": {
+  "wrong_statement": 32,
+  "threshold_short": 31,
+  "hypothesis_doubted": 14
+ },
+ "by_class_and_arm": {
+  "C": {
+   "wrong_statement": 15,
+   "threshold_short": 20,
+   "hypothesis_doubted": 4
+  },
+  "D": {
+   "threshold_short": 11,
+   "wrong_statement": 17,
+   "hypothesis_doubted": 10
+  }
+ },
+ "hypothesis_doubted_share_of_previously_accepted": 0.13333333333333333,
+ "answers": [
+  {
+   "case_id": "FRN-S672-P129-W07",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is widespread": "wrong_statement",
+    "unsupported_conclusion_in_free_text: 'rather than lower demand' stated without qualification": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S96-P200-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S96-P200-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S22-P541-W07",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "revision_target_mismatch: no next-week forecast version is cited": "wrong_statement",
+    "unsupported_conclusion_in_free_text: 'availability does not explain' is not supported by the evidence": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S624-P244-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "availability_direction_contradiction: availability_deterioration but the change is -0.13": "hypothesis_doubted",
+    "omitted_counter_evidence: a promotion change in the same direction is not cited": "wrong_statement",
+    "zero_claim_contradicted: 'stockout hours were zero' but the highest value is 0.036": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S431-P17-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S431-P17-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S554-P129-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S554-P129-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short",
+    "within_week_timing_unsupported: 'early in the week': no day-of-week evidence exists": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S544-P670-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "revision_direction_contradiction: the next-week revision is away_from_sales": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S544-P670-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "hypothesis_doubted",
+   "failures": {
+    "availability_direction_contradiction: availability_deterioration but the change is -0.24": "hypothesis_doubted"
+   }
+  },
+  {
+   "case_id": "FRN-S333-P835-W07",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short",
+    "revision_direction_contradiction: 'the forecast was not revised.' vs next week revision +0.62": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S305-P797-W07",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "revision_direction_contradiction: the next-week revision is away_from_sales": "wrong_statement",
+    "revision_direction_contradiction: 'the forecast already moved toward the latest level.' but the next week revision is away_from_sales": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S305-P797-W07",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "revision_direction_contradiction: the next-week revision is away_from_sales": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S42-P309-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "availability_direction_contradiction: availability_deterioration but the change is +0.08": "threshold_short",
+    "peer_evidence_contradiction: localized_movement but the peer pattern is widespread": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S145-P556-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "unsupported_conclusion_in_free_text: 'promotion-driven' stated without qualification": "wrong_statement",
+    "within_week_timing_unsupported: 'Late-week': no day-of-week evidence exists": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S145-P556-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is widespread": "wrong_statement",
+    "within_week_timing_unsupported: 'late in the week': no day-of-week evidence exists": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S729-P188-W07",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "availability_direction_contradiction: availability_deterioration but the change is +0.08": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S729-P188-W07",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "availability_direction_contradiction: availability_deterioration but the change is +0.08": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S508-P473-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "hypothesis_doubted",
+   "failures": {
+    "availability_direction_contradiction: availability_deterioration but the change is -0.01": "hypothesis_doubted"
+   }
+  },
+  {
+   "case_id": "FRN-S391-P132-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S391-P132-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short",
+    "revision_direction_contradiction: the next-week revision is not_checked": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S90-P845-W07",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S90-P845-W07",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S436-P127-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S365-P122-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short",
+    "unsupported_conclusion_in_free_text: 'availability does not explain' is not supported by the evidence": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S365-P122-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S68-P76-W07",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "availability_direction_contradiction: availability_deterioration but the change is -0.04": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S68-P76-W07",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "hypothesis_doubted",
+   "failures": {
+    "availability_direction_contradiction: availability_deterioration but the change is -0.04": "hypothesis_doubted",
+    "peer_evidence_contradiction: localized_movement but the peer pattern is insufficient": "hypothesis_doubted"
+   }
+  },
+  {
+   "case_id": "FRN-S263-P201-W07",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "within_week_timing_unsupported: 'late in the latest week': no day-of-week evidence exists": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S166-P166-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: widespread_movement but the peer pattern is mixed": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S166-P166-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: widespread_movement but the peer pattern is mixed": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S132-P489-W07",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "within_week_timing_unsupported: 'end of the week': no day-of-week evidence exists": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S132-P489-W07",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "peer_evidence_contradiction: widespread_movement but the peer pattern is localized": "wrong_statement",
+    "within_week_timing_unsupported: 'late in the week': no day-of-week evidence exists": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S344-P694-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "hypothesis_doubted",
+   "failures": {
+    "availability_direction_contradiction: availability_deterioration but the change is -0.19": "hypothesis_doubted"
+   }
+  },
+  {
+   "case_id": "FRN-S344-P694-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "hypothesis_doubted",
+   "failures": {
+    "availability_direction_contradiction: availability_deterioration but the change is -0.19": "hypothesis_doubted"
+   }
+  },
+  {
+   "case_id": "FRN-S538-P190-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S538-P190-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short",
+    "availability_direction_contradiction: availability_deterioration but the change is -0.17": "hypothesis_doubted",
+    "revision_target_mismatch: no next-week forecast version is cited": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S101-P70-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S62-P635-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short",
+    "availability_direction_contradiction: availability_deterioration but the change is -0.20": "hypothesis_doubted"
+   }
+  },
+  {
+   "case_id": "FRN-S62-P635-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "hypothesis_doubted",
+   "failures": {
+    "availability_direction_contradiction: availability_deterioration but the change is -0.20": "hypothesis_doubted"
+   }
+  },
+  {
+   "case_id": "FRN-S55-P379-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "revision_target_mismatch: no next-week forecast version is cited": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S124-P115-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S124-P115-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S647-P118-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short",
+    "availability_direction_contradiction: availability_deterioration but the change is -0.00": "hypothesis_doubted"
+   }
+  },
+  {
+   "case_id": "FRN-S647-P118-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short",
+    "availability_direction_contradiction: availability_deterioration but the change is -0.00": "hypothesis_doubted"
+   }
+  },
+  {
+   "case_id": "FRN-S172-P41-W07",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "availability_direction_contradiction: availability_deterioration but the change is -0.22": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S515-P343-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "hypothesis_doubted",
+   "failures": {
+    "availability_direction_contradiction: availability_deterioration but the change is -0.22": "hypothesis_doubted"
+   }
+  },
+  {
+   "case_id": "FRN-S609-P600-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short",
+    "availability_direction_contradiction: availability_deterioration but the change is -0.14": "hypothesis_doubted"
+   }
+  },
+  {
+   "case_id": "FRN-S144-P250-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S144-P250-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short",
+    "within_week_timing_unsupported: 'late-week': no day-of-week evidence exists": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S50-P802-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "revision_direction_contradiction: the next-week revision is away_from_sales": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S367-P300-W07",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short",
+    "within_week_timing_unsupported: 'late-week': no day-of-week evidence exists": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S753-P92-W07",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "within_week_timing_unsupported: 'late in the week': no day-of-week evidence exists": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S475-P11-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "hypothesis_doubted",
+   "failures": {
+    "availability_direction_contradiction: availability_deterioration but the change is -0.03": "hypothesis_doubted"
+   }
+  },
+  {
+   "case_id": "FRN-S501-P768-W07",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "hypothesis_doubted",
+   "failures": {
+    "availability_direction_contradiction: availability_deterioration but the change is -0.07": "hypothesis_doubted"
+   }
+  },
+  {
+   "case_id": "FRN-S9-P525-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is insufficient": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S722-P858-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "availability_direction_contradiction: availability_deterioration but the change is -0.08": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S722-P858-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "hypothesis_doubted",
+   "failures": {
+    "availability_direction_contradiction: availability_deterioration but the change is -0.08": "hypothesis_doubted"
+   }
+  },
+  {
+   "case_id": "FRN-S135-P136-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "peer_evidence_contradiction: widespread_movement but the peer pattern is mixed": "threshold_short",
+    "availability_direction_contradiction: availability_deterioration but the change is -0.18": "hypothesis_doubted",
+    "revision_target_mismatch: no next-week forecast version is cited": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S364-P200-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "hypothesis_doubted",
+   "failures": {
+    "availability_direction_contradiction: availability_deterioration but the change is -0.14": "hypothesis_doubted"
+   }
+  },
+  {
+   "case_id": "FRN-S340-P631-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "hypothesis_doubted",
+   "failures": {
+    "availability_direction_contradiction: availability_deterioration but the change is +0.01": "hypothesis_doubted"
+   }
+  },
+  {
+   "case_id": "FRN-S340-P631-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "hypothesis_doubted",
+   "failures": {
+    "availability_direction_contradiction: availability_deterioration but the change is +0.01": "hypothesis_doubted"
+   }
+  },
+  {
+   "case_id": "FRN-S681-P796-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short",
+    "availability_direction_contradiction: availability_deterioration but the change is +0.12": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S681-P796-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "availability_direction_contradiction: availability_deterioration but the change is +0.12": "threshold_short",
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S181-P99-W07",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "hypothesis_doubted",
+   "failures": {
+    "availability_direction_contradiction: availability_deterioration but the change is -0.10": "hypothesis_doubted"
+   }
+  },
+  {
+   "case_id": "FRN-S181-P99-W07",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short",
+    "omitted_counter_evidence: a promotion change in the same direction is not cited": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S53-P467-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "revision_target_mismatch: no next-week forecast version is cited": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S825-P531-W07",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "causal_assertion_in_free_text: confirm that": "historical_repair",
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S825-P531-W07",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short",
+    "availability_direction_contradiction: availability_deterioration but the change is -0.10": "hypothesis_doubted",
+    "unsupported_conclusion_in_free_text: 'availability does not explain' is not supported by the evidence": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S763-P398-W07",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S763-P398-W07",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: widespread_movement but the peer pattern is mixed": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S760-P731-W07",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "wrong_statement",
+   "failures": {
+    "revision_target_mismatch: no next-week forecast version is cited": "wrong_statement",
+    "availability_direction_contradiction: availability_deterioration but the change is -0.16": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S171-P666-W07",
+   "arm": "C",
+   "current_state": "repaired",
+   "class": "wrong_statement",
+   "failures": {
+    "zero_claim_contradicted: 'Zero recorded stockout days' but the highest value is 0.330": "wrong_statement"
+   }
+  },
+  {
+   "case_id": "FRN-S551-P21-W07",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S330-P580-W08",
+   "arm": "C",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short"
+   }
+  },
+  {
+   "case_id": "FRN-S330-P580-W08",
+   "arm": "D",
+   "current_state": "rejected",
+   "class": "threshold_short",
+   "failures": {
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed": "threshold_short",
+    "availability_direction_contradiction: availability_deterioration but the change is -0.15": "hypothesis_doubted"
+   }
+  }
+ ]
+}

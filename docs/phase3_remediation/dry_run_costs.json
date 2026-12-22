@@ -1,0 +1,31 @@
+{
+  "label": "ESTIMATED (dry run, no API call)",
+  "assumptions": "Estimated tokens and cost per case for arms C and D (no API call). Expected: chars/4, prompt caching of the\n    system prompt and tool list after round 1, 5 rounds with 9 tool calls, 350 output tokens per round and 900 for the\n    submission. Conservative: chars/3, no caching, 8 rounds, the full output cap every round, x retry factor.",
+  "claude-sonnet-5-5": {
+    "arm_C_expected_mean": 0.022109633333333333,
+    "arm_C_conservative_mean": 0.0936995,
+    "arm_D_expected_mean": 0.07792236666666666,
+    "arm_D_conservative_mean_capped": 0.09999999999999996,
+    "arm_D_uncapped_conservative_exceeds_cap_share": null
+  },
+  "claude-haiku-5-5": {
+    "arm_C_expected_mean": 0.0011054816666666667,
+    "arm_C_conservative_mean": 0.004684974999999999,
+    "arm_D_expected_mean": 0.003896118333333334,
+    "arm_D_conservative_mean_capped": 0.0279577125,
+    "arm_D_uncapped_conservative_exceeds_cap_share": null
+  },
+  "registered_model_rule": "dry-run mean arm-D expected cost with claude-sonnet-5-5 = $0.0779; threshold $0.05 -> model for C and D: claude-haiku-5-5",
+  "model_for_live_comparison": "claude-haiku-5-5",
+  "live_run_estimate": {
+    "cases": 60,
+    "arms": [
+      "C",
+      "D",
+      "R (D on the ambiguous subset; no extra calls beyond D's results)"
+    ],
+    "expected_usd": 0.3000960000000001,
+    "conservative_usd": 1.9585612499999998,
+    "hard_cap_usd": 12.0
+  }
+}

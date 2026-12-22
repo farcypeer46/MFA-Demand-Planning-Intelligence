@@ -1,0 +1,109 @@
+{
+ "firm_localized_label_while_peers_moved_10pct_or_more": [
+  {
+   "case_id": "FRN-S96-P200-W08",
+   "review_rows": [
+    13
+   ],
+   "peer_median_ratio": 0.735438,
+   "outputs_before": 2,
+   "outputs_after": 0
+  },
+  {
+   "case_id": "FRN-S431-P17-W08",
+   "review_rows": [
+    31,
+    32
+   ],
+   "peer_median_ratio": 0.822117,
+   "outputs_before": 2,
+   "outputs_after": 0
+  },
+  {
+   "case_id": "FRN-S554-P129-W08",
+   "review_rows": [
+    36,
+    37
+   ],
+   "peer_median_ratio": 0.74463,
+   "outputs_before": 2,
+   "outputs_after": 0
+  },
+  {
+   "case_id": "FRN-S333-P835-W07",
+   "review_rows": [
+    43,
+    44
+   ],
+   "peer_median_ratio": 1.237753,
+   "outputs_before": 1,
+   "outputs_after": 0
+  },
+  {
+   "case_id": "FRN-S508-P473-W08",
+   "review_rows": [
+    74
+   ],
+   "peer_median_ratio": 0.828829,
+   "outputs_before": 0,
+   "outputs_after": 0
+  },
+  {
+   "case_id": "FRN-S391-P132-W08",
+   "review_rows": [
+    79,
+    81
+   ],
+   "peer_median_ratio": 1.271986,
+   "outputs_before": 2,
+   "outputs_after": 0
+  },
+  {
+   "case_id": "FRN-S90-P845-W07",
+   "review_rows": [
+    83,
+    84
+   ],
+   "peer_median_ratio": 1.147686,
+   "outputs_before": 2,
+   "outputs_after": 0
+  },
+  {
+   "case_id": "FRN-S436-P127-W08",
+   "review_rows": [
+    86
+   ],
+   "peer_median_ratio": 1.105455,
+   "outputs_before": 1,
+   "outputs_after": 0
+  },
+  {
+   "case_id": "FRN-S365-P122-W08",
+   "review_rows": [
+    90,
+    93
+   ],
+   "peer_median_ratio": 1.174603,
+   "outputs_before": 2,
+   "outputs_after": 0
+  }
+ ],
+ "alternatives_per_card_S132": {
+  "before": [
+   0,
+   2,
+   2,
+   2
+  ],
+  "after": [
+   0,
+   3,
+   3,
+   3
+  ]
+ },
+ "adjustment_reviews_S624": {
+  "before": 1,
+  "after": 0
+ }
+}

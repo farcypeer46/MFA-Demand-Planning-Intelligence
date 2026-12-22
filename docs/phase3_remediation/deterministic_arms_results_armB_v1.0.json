@@ -1,0 +1,4082 @@
+{
+  "label": "MEASURED (deterministic arms A and B; SIMULATED DECISION / OBSERVED OUTCOME)",
+  "n_cases": 60,
+  "cases": [
+    {
+      "case_id": "FRN-S812-P740-W07",
+      "stratum": "conflicting",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 10,
+        "reexecuted_calls": 3,
+        "action": "request_additional_information",
+        "evidence_sufficient": false,
+        "findings": [
+          "localized_movement",
+          "conflicting_evidence"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 5,
+        "required_called": 5,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 1.5999999999999996,
+            "B_previous_version": 2.875,
+            "C_last_week": 1.3000000000000007
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -1.2750000000000004,
+            "C_last_week": 0.29999999999999893
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.10714285714285714
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 18,
+        "reexecuted_calls": 2,
+        "action": "escalate_to_planning_manager",
+        "evidence_sufficient": false,
+        "findings": [
+          "localized_movement",
+          "store_wide_disruption",
+          "conflicting_evidence"
+        ],
+        "contradictions_listed": 2,
+        "required_tools": 5,
+        "required_called": 5,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 1.5999999999999996,
+            "B_previous_version": 2.875,
+            "C_last_week": 1.3000000000000007
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -1.2750000000000004,
+            "C_last_week": 0.29999999999999893
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.10714285714285714
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S672-P129-W07",
+      "stratum": "conflicting",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 16,
+        "reexecuted_calls": 4,
+        "action": "request_additional_information",
+        "evidence_sufficient": false,
+        "findings": [
+          "availability_deterioration",
+          "widespread_movement",
+          "persistent_forecast_bias",
+          "conflicting_evidence"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 5,
+        "required_called": 5,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 3.2999999999999994,
+            "B_previous_version": 5.049999999999999,
+            "C_last_week": 1.2999999999999998
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -1.7499999999999996,
+            "C_last_week": 1.9999999999999996
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.5892857142857143
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 20,
+        "reexecuted_calls": 4,
+        "action": "review_regional_demand_assumptions",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration",
+          "widespread_movement",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 6,
+        "required_tools": 5,
+        "required_called": 5,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 3.2999999999999994,
+            "B_previous_version": 5.049999999999999,
+            "C_last_week": 1.2999999999999998
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -1.7499999999999996,
+            "C_last_week": 1.9999999999999996
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.5892857142857143
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S96-P200-W08",
+      "stratum": "conflicting",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 14,
+        "reexecuted_calls": 3,
+        "action": "request_additional_information",
+        "evidence_sufficient": false,
+        "findings": [
+          "availability_deterioration",
+          "promotion_associated_movement",
+          "conflicting_evidence"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 5,
+        "required_called": 5,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.125,
+            "B_previous_version": 0.4500000000000002,
+            "C_last_week": 0.9000000000000004
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.3250000000000002,
+            "C_last_week": -0.7750000000000004
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.11607142857142858
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 20,
+        "reexecuted_calls": 2,
+        "action": "request_additional_information",
+        "evidence_sufficient": false,
+        "findings": [
+          "availability_deterioration",
+          "possible_sales_censoring",
+          "promotion_associated_movement",
+          "conflicting_evidence"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 5,
+        "required_called": 5,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.125,
+            "B_previous_version": 0.4500000000000002,
+            "C_last_week": 0.9000000000000004
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.3250000000000002,
+            "C_last_week": -0.7750000000000004
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.11607142857142858
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S490-P510-W07",
+      "stratum": "insufficient",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 10,
+        "reexecuted_calls": 4,
+        "action": "monitor_next_period",
+        "evidence_sufficient": false,
+        "findings": [
+          "promotion_associated_movement",
+          "persistent_forecast_bias",
+          "insufficient_evidence"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 1.475,
+            "B_previous_version": 0.32499999999999973,
+            "C_last_week": 3.4
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 1.1500000000000004,
+            "C_last_week": -1.9249999999999998
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.3482142857142857
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 8,
+        "reexecuted_calls": 3,
+        "action": "monitor_next_period",
+        "evidence_sufficient": false,
+        "findings": [
+          "insufficient_evidence",
+          "promotion_associated_movement",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 1.475,
+            "B_previous_version": 0.32499999999999973,
+            "C_last_week": 3.4
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 1.1500000000000004,
+            "C_last_week": -1.9249999999999998
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.3482142857142857
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S22-P541-W07",
+      "stratum": "insufficient",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 8,
+        "reexecuted_calls": 3,
+        "action": "monitor_next_period",
+        "evidence_sufficient": false,
+        "findings": [
+          "promotion_associated_movement",
+          "insufficient_evidence"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 7.2500000000000036,
+            "B_previous_version": 12.862500000000002,
+            "C_last_week": 3.599999999999998
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -5.612499999999999,
+            "C_last_week": 3.6500000000000057
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.0
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 10,
+        "reexecuted_calls": 3,
+        "action": "monitor_next_period",
+        "evidence_sufficient": false,
+        "findings": [
+          "possible_sales_censoring",
+          "insufficient_evidence",
+          "promotion_associated_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 7.2500000000000036,
+            "B_previous_version": 12.862500000000002,
+            "C_last_week": 3.599999999999998
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -5.612499999999999,
+            "C_last_week": 3.6500000000000057
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S624-P244-W08",
+      "stratum": "insufficient",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 12,
+        "reexecuted_calls": 4,
+        "action": "monitor_next_period",
+        "evidence_sufficient": false,
+        "findings": [
+          "promotion_associated_movement",
+          "emerging_demand_change",
+          "insufficient_evidence"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 4,
+        "required_called": 4,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 5.437499999999999,
+            "B_previous_version": 4.7924999999999995,
+            "C_last_week": 9.879999999999999
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.6449999999999996,
+            "C_last_week": -4.4425
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.03571428571428571
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 14,
+        "reexecuted_calls": 4,
+        "action": "monitor_next_period",
+        "evidence_sufficient": false,
+        "findings": [
+          "possible_temporary_fluctuation",
+          "insufficient_evidence",
+          "promotion_associated_movement",
+          "emerging_demand_change"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 4,
+        "required_called": 4,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 5.437499999999999,
+            "B_previous_version": 4.7924999999999995,
+            "C_last_week": 9.879999999999999
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.6449999999999996,
+            "C_last_week": -4.4425
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.03571428571428571
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S743-P386-W08",
+      "stratum": "availability_decline",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 8,
+        "reexecuted_calls": 2,
+        "action": "investigate_availability",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration",
+          "localized_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 4,
+        "required_called": 4,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 1.5500000000000007,
+            "B_previous_version": 0.5,
+            "C_last_week": 3.8999999999999995
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 1.0500000000000007,
+            "C_last_week": -2.3499999999999988
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.21428571428571427
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 18,
+        "reexecuted_calls": 2,
+        "action": "request_additional_information",
+        "evidence_sufficient": false,
+        "findings": [
+          "availability_deterioration",
+          "localized_movement",
+          "conflicting_evidence"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 4,
+        "required_called": 4,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 1.5500000000000007,
+            "B_previous_version": 0.5,
+            "C_last_week": 3.8999999999999995
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 1.0500000000000007,
+            "C_last_week": -2.3499999999999988
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.21428571428571427
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S431-P17-W08",
+      "stratum": "availability_decline",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "investigate_availability",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.5750000000000002,
+            "B_previous_version": 0.04999999999999982,
+            "C_last_week": 1.6999999999999993
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.5250000000000004,
+            "C_last_week": -1.1249999999999991
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.16071428571428573
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 6,
+        "reexecuted_calls": 1,
+        "action": "investigate_availability",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.5750000000000002,
+            "B_previous_version": 0.04999999999999982,
+            "C_last_week": 1.6999999999999993
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.5250000000000004,
+            "C_last_week": -1.1249999999999991
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.16071428571428573
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S554-P129-W08",
+      "stratum": "availability_decline",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 6,
+        "reexecuted_calls": 2,
+        "action": "investigate_availability",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 5.250000000000001,
+            "B_previous_version": 7.2749999999999995,
+            "C_last_week": 0.6000000000000001
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -2.0249999999999986,
+            "C_last_week": 4.65
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.6875
+        }
+      },
+      "B": {
+        "state": "rejected",
+        "failures": [
+          "abstention_inconsistent"
+        ],
+        "citations": 12,
+        "reexecuted_calls": 3,
+        "action": "review_downward_adjustment",
+        "evidence_sufficient": false,
+        "findings": [
+          "availability_deterioration",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 4,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 5.250000000000001,
+            "B_previous_version": 7.2749999999999995,
+            "C_last_week": 0.6000000000000001
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -2.0249999999999986,
+            "C_last_week": 4.65
+          },
+          "adopted_alternative": "C_last_week",
+          "intervention_regret": -4.65,
+          "outcome_oos_share": 0.6875
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S544-P670-W08",
+      "stratum": "repeated_availability",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "investigate_availability",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 1.0499999999999998,
+            "B_previous_version": 1.0999999999999996,
+            "C_last_week": 1.2999999999999998
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.04999999999999982,
+            "C_last_week": -0.25
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.19642857142857142
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 8,
+        "reexecuted_calls": 2,
+        "action": "retain_pending_evidence",
+        "evidence_sufficient": false,
+        "findings": [
+          "possible_temporary_fluctuation",
+          "availability_deterioration"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 1.0499999999999998,
+            "B_previous_version": 1.0999999999999996,
+            "C_last_week": 1.2999999999999998
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.04999999999999982,
+            "C_last_week": -0.25
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.19642857142857142
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S333-P835-W07",
+      "stratum": "repeated_availability",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "investigate_availability",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 2.7750000000000004,
+            "B_previous_version": 3.4000000000000004,
+            "C_last_week": 1.200000000000001
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.625,
+            "C_last_week": 1.5749999999999993
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.0
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 8,
+        "reexecuted_calls": 2,
+        "action": "investigate_availability",
+        "evidence_sufficient": false,
+        "findings": [
+          "availability_deterioration",
+          "data_quality_concern"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 2.7750000000000004,
+            "B_previous_version": 3.4000000000000004,
+            "C_last_week": 1.200000000000001
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.625,
+            "C_last_week": 1.5749999999999993
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S305-P797-W07",
+      "stratum": "repeated_availability",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "investigate_availability",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 0.9500000000000002,
+            "B_previous_version": 0.5,
+            "C_last_week": 0.7000000000000002
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.4500000000000002,
+            "C_last_week": 0.25
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.29464285714285715
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "investigate_availability",
+        "evidence_sufficient": false,
+        "findings": [
+          "availability_deterioration"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 0.9500000000000002,
+            "B_previous_version": 0.5,
+            "C_last_week": 0.7000000000000002
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.4500000000000002,
+            "C_last_week": 0.25
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.29464285714285715
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S42-P309-W08",
+      "stratum": "widespread",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "review_regional_demand_assumptions",
+        "evidence_sufficient": true,
+        "findings": [
+          "widespread_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 3.6999999999999993,
+            "B_previous_version": 7.200000000000003,
+            "C_last_week": 3.5
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -3.5000000000000036,
+            "C_last_week": 0.1999999999999993
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.36607142857142855
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 10,
+        "reexecuted_calls": 2,
+        "action": "review_regional_demand_assumptions",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration",
+          "widespread_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 3.6999999999999993,
+            "B_previous_version": 7.200000000000003,
+            "C_last_week": 3.5
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -3.5000000000000036,
+            "C_last_week": 0.1999999999999993
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.36607142857142855
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S145-P556-W08",
+      "stratum": "widespread",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "review_regional_demand_assumptions",
+        "evidence_sufficient": true,
+        "findings": [
+          "widespread_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 2.5249999999999995,
+            "B_previous_version": 2.249999999999999,
+            "C_last_week": 0.10000000000000009
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.27500000000000036,
+            "C_last_week": 2.4249999999999994
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.17857142857142858
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 14,
+        "reexecuted_calls": 3,
+        "action": "review_regional_demand_assumptions",
+        "evidence_sufficient": true,
+        "findings": [
+          "possible_temporary_fluctuation",
+          "possible_sales_censoring",
+          "widespread_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 2.5249999999999995,
+            "B_previous_version": 2.249999999999999,
+            "C_last_week": 0.10000000000000009
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.27500000000000036,
+            "C_last_week": 2.4249999999999994
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.17857142857142858
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S556-P6-W07",
+      "stratum": "widespread",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 6,
+        "reexecuted_calls": 2,
+        "action": "review_regional_demand_assumptions",
+        "evidence_sufficient": true,
+        "findings": [
+          "widespread_movement",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 4.575000000000001,
+            "B_previous_version": 6.450000000000001,
+            "C_last_week": 0.7000000000000011
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -1.875,
+            "C_last_week": 3.875
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.16964285714285715
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 8,
+        "reexecuted_calls": 2,
+        "action": "review_regional_demand_assumptions",
+        "evidence_sufficient": true,
+        "findings": [
+          "widespread_movement",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 4.575000000000001,
+            "B_previous_version": 6.450000000000001,
+            "C_last_week": 0.7000000000000011
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -1.875,
+            "C_last_week": 3.875
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.16964285714285715
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S432-P119-W07",
+      "stratum": "localized",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "request_local_store_investigation",
+        "evidence_sufficient": true,
+        "findings": [
+          "localized_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.3249999999999993,
+            "B_previous_version": 1.9499999999999993,
+            "C_last_week": 2.0
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -1.625,
+            "C_last_week": -1.6750000000000007
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.026785714285714284
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "request_local_store_investigation",
+        "evidence_sufficient": true,
+        "findings": [
+          "localized_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.3249999999999993,
+            "B_previous_version": 1.9499999999999993,
+            "C_last_week": 2.0
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -1.625,
+            "C_last_week": -1.6750000000000007
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.026785714285714284
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S108-P315-W08",
+      "stratum": "localized",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "request_local_store_investigation",
+        "evidence_sufficient": true,
+        "findings": [
+          "localized_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.29000000000000004,
+            "B_previous_version": 0.3400000000000003,
+            "C_last_week": 1.7100000000000004
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.050000000000000266,
+            "C_last_week": -1.4200000000000004
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.0
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "request_local_store_investigation",
+        "evidence_sufficient": true,
+        "findings": [
+          "localized_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.29000000000000004,
+            "B_previous_version": 0.3400000000000003,
+            "C_last_week": 1.7100000000000004
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.050000000000000266,
+            "C_last_week": -1.4200000000000004
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S729-P188-W07",
+      "stratum": "localized",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "request_local_store_investigation",
+        "evidence_sufficient": true,
+        "findings": [
+          "localized_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 4.075,
+            "B_previous_version": 4.3,
+            "C_last_week": 2.4000000000000004
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.22499999999999964,
+            "C_last_week": 1.6749999999999998
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.8571428571428571
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 8,
+        "reexecuted_calls": 2,
+        "action": "request_local_store_investigation",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration",
+          "localized_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 4.075,
+            "B_previous_version": 4.3,
+            "C_last_week": 2.4000000000000004
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.22499999999999964,
+            "C_last_week": 1.6749999999999998
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.8571428571428571
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S508-P473-W08",
+      "stratum": "promotion",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "review_promotional_assumptions",
+        "evidence_sufficient": true,
+        "findings": [
+          "promotion_associated_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.4249999999999998,
+            "B_previous_version": 0.02499999999999991,
+            "C_last_week": 1.2999999999999998
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.3999999999999999,
+            "C_last_week": -0.875
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.10714285714285714
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "review_promotional_assumptions",
+        "evidence_sufficient": true,
+        "findings": [
+          "promotion_associated_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.4249999999999998,
+            "B_previous_version": 0.02499999999999991,
+            "C_last_week": 1.2999999999999998
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.3999999999999999,
+            "C_last_week": -0.875
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.10714285714285714
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S391-P132-W08",
+      "stratum": "promotion",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "review_promotional_assumptions",
+        "evidence_sufficient": true,
+        "findings": [
+          "promotion_associated_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 1.8499999999999996,
+            "B_previous_version": 3.575000000000001,
+            "C_last_week": 1.5
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -1.7250000000000014,
+            "C_last_week": 0.34999999999999964
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.08928571428571429
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "review_promotional_assumptions",
+        "evidence_sufficient": true,
+        "findings": [
+          "promotion_associated_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 1.8499999999999996,
+            "B_previous_version": 3.575000000000001,
+            "C_last_week": 1.5
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -1.7250000000000014,
+            "C_last_week": 0.34999999999999964
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.08928571428571429
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S90-P845-W07",
+      "stratum": "promotion",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "review_promotional_assumptions",
+        "evidence_sufficient": true,
+        "findings": [
+          "promotion_associated_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 2.455,
+            "B_previous_version": 3.045,
+            "C_last_week": 1.2000000000000002
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.5899999999999999,
+            "C_last_week": 1.255
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.35714285714285715
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 8,
+        "reexecuted_calls": 2,
+        "action": "review_promotional_assumptions",
+        "evidence_sufficient": true,
+        "findings": [
+          "possible_sales_censoring",
+          "promotion_associated_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 2.455,
+            "B_previous_version": 3.045,
+            "C_last_week": 1.2000000000000002
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.5899999999999999,
+            "C_last_week": 1.255
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.35714285714285715
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S436-P127-W08",
+      "stratum": "persistent_or_emerging",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 2,
+        "reexecuted_calls": 1,
+        "action": "review_upward_adjustment",
+        "evidence_sufficient": true,
+        "findings": [
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 2.1400000000000006,
+            "B_previous_version": 2.425,
+            "C_last_week": 1.6600000000000001
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.28499999999999925,
+            "C_last_week": 0.4800000000000004
+          },
+          "adopted_alternative": "C_last_week",
+          "intervention_regret": -0.4800000000000004,
+          "outcome_oos_share": 0.05357142857142857
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 6,
+        "reexecuted_calls": 1,
+        "action": "retain_pending_evidence",
+        "evidence_sufficient": false,
+        "findings": [
+          "possible_temporary_fluctuation",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 2.1400000000000006,
+            "B_previous_version": 2.425,
+            "C_last_week": 1.6600000000000001
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.28499999999999925,
+            "C_last_week": 0.4800000000000004
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.05357142857142857
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S365-P122-W08",
+      "stratum": "persistent_or_emerging",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 2,
+        "reexecuted_calls": 1,
+        "action": "review_upward_adjustment",
+        "evidence_sufficient": true,
+        "findings": [
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 2.602500000000001,
+            "B_previous_version": 3.7775000000000016,
+            "C_last_week": 1.200000000000001
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -1.1750000000000007,
+            "C_last_week": 1.4024999999999999
+          },
+          "adopted_alternative": "C_last_week",
+          "intervention_regret": -1.4024999999999999,
+          "outcome_oos_share": 0.4107142857142857
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 6,
+        "reexecuted_calls": 1,
+        "action": "retain_pending_evidence",
+        "evidence_sufficient": false,
+        "findings": [
+          "possible_temporary_fluctuation",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 2.602500000000001,
+            "B_previous_version": 3.7775000000000016,
+            "C_last_week": 1.200000000000001
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -1.1750000000000007,
+            "C_last_week": 1.4024999999999999
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.4107142857142857
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S68-P76-W07",
+      "stratum": "persistent_or_emerging",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 2,
+        "action": "review_downward_adjustment",
+        "evidence_sufficient": true,
+        "findings": [
+          "emerging_demand_change"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.20750000000000046,
+            "B_previous_version": 0.6825000000000001,
+            "C_last_week": 0.5
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.47499999999999964,
+            "C_last_week": -0.29249999999999954
+          },
+          "adopted_alternative": "C_last_week",
+          "intervention_regret": 0.29249999999999954,
+          "outcome_oos_share": 0.0
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 6,
+        "reexecuted_calls": 3,
+        "action": "monitor_next_period",
+        "evidence_sufficient": false,
+        "findings": [
+          "insufficient_evidence",
+          "emerging_demand_change"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.20750000000000046,
+            "B_previous_version": 0.6825000000000001,
+            "C_last_week": 0.5
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.47499999999999964,
+            "C_last_week": -0.29249999999999954
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S263-P201-W07",
+      "stratum": "other_deviation",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "monitor_next_period",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 2.0999999999999996,
+            "B_previous_version": 2.2499999999999982,
+            "C_last_week": 1.299999999999999
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.14999999999999858,
+            "C_last_week": 0.8000000000000007
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.125
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 14,
+        "reexecuted_calls": 2,
+        "action": "investigate_availability",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration",
+          "possible_sales_censoring",
+          "data_quality_concern"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 2.0999999999999996,
+            "B_previous_version": 2.2499999999999982,
+            "C_last_week": 1.299999999999999
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.14999999999999858,
+            "C_last_week": 0.8000000000000007
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.125
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S166-P166-W08",
+      "stratum": "other_deviation",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "monitor_next_period",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 1.9050000000000011,
+            "B_previous_version": 2.255000000000001,
+            "C_last_week": 0.75
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.34999999999999964,
+            "C_last_week": 1.1550000000000011
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.5
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 6,
+        "reexecuted_calls": 1,
+        "action": "investigate_availability",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 1.9050000000000011,
+            "B_previous_version": 2.255000000000001,
+            "C_last_week": 0.75
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.34999999999999964,
+            "C_last_week": 1.1550000000000011
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.5
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S132-P489-W07",
+      "stratum": "other_deviation",
+      "human_sample": true,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "monitor_next_period",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.0,
+            "B_previous_version": 0.15000000000000036,
+            "C_last_week": 0.0
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.15000000000000036,
+            "C_last_week": 0.0
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.08035714285714286
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 14,
+        "reexecuted_calls": 3,
+        "action": "retain_pending_evidence",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration",
+          "possible_sales_censoring",
+          "forecast_revision_already_responding"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.0,
+            "B_previous_version": 0.15000000000000036,
+            "C_last_week": 0.0
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.15000000000000036,
+            "C_last_week": 0.0
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.08035714285714286
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S344-P694-W08",
+      "stratum": "localized",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "request_local_store_investigation",
+        "evidence_sufficient": true,
+        "findings": [
+          "localized_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.9749999999999996,
+            "B_previous_version": 0.6499999999999995,
+            "C_last_week": 2.5999999999999996
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.3250000000000002,
+            "C_last_week": -1.625
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.044642857142857144
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 8,
+        "reexecuted_calls": 2,
+        "action": "request_local_store_investigation",
+        "evidence_sufficient": true,
+        "findings": [
+          "possible_temporary_fluctuation",
+          "localized_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.9749999999999996,
+            "B_previous_version": 0.6499999999999995,
+            "C_last_week": 2.5999999999999996
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.3250000000000002,
+            "C_last_week": -1.625
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.044642857142857144
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S632-P468-W07",
+      "stratum": "other_deviation",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "monitor_next_period",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 0.15000000000000036,
+            "B_previous_version": 0.5750000000000002,
+            "C_last_week": 0.1999999999999993
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.4249999999999998,
+            "C_last_week": -0.049999999999998934
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.4107142857142857
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 10,
+        "reexecuted_calls": 3,
+        "action": "retain_pending_evidence",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration",
+          "forecast_revision_already_responding"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 0.15000000000000036,
+            "B_previous_version": 0.5750000000000002,
+            "C_last_week": 0.1999999999999993
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.4249999999999998,
+            "C_last_week": -0.049999999999998934
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.4107142857142857
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S538-P190-W08",
+      "stratum": "other_deviation",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 2,
+        "reexecuted_calls": 2,
+        "action": "monitor_next_period",
+        "evidence_sufficient": false,
+        "findings": [],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 1.5299999999999994,
+            "B_previous_version": 1.7999999999999998,
+            "C_last_week": 0.4199999999999995
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.27000000000000046,
+            "C_last_week": 1.1099999999999999
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.5089285714285714
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 1,
+        "reexecuted_calls": 1,
+        "action": "monitor_next_period",
+        "evidence_sufficient": false,
+        "findings": [],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 1.5299999999999994,
+            "B_previous_version": 1.7999999999999998,
+            "C_last_week": 0.4199999999999995
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.27000000000000046,
+            "C_last_week": 1.1099999999999999
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.5089285714285714
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S101-P70-W08",
+      "stratum": "promotion",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "review_promotional_assumptions",
+        "evidence_sufficient": true,
+        "findings": [
+          "promotion_associated_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 2.3249999999999957,
+            "B_previous_version": 3.7749999999999986,
+            "C_last_week": 4.800000000000004
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -1.4500000000000028,
+            "C_last_week": -2.4750000000000085
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.05357142857142857
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "review_promotional_assumptions",
+        "evidence_sufficient": true,
+        "findings": [
+          "promotion_associated_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 2.3249999999999957,
+            "B_previous_version": 3.7749999999999986,
+            "C_last_week": 4.800000000000004
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -1.4500000000000028,
+            "C_last_week": -2.4750000000000085
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.05357142857142857
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S62-P635-W08",
+      "stratum": "other_deviation",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 2,
+        "reexecuted_calls": 2,
+        "action": "monitor_next_period",
+        "evidence_sufficient": false,
+        "findings": [],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 0.11750000000000016,
+            "B_previous_version": 0.2925,
+            "C_last_week": 1.0
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.17499999999999982,
+            "C_last_week": -0.8824999999999998
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.375
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 8,
+        "reexecuted_calls": 2,
+        "action": "retain_pending_evidence",
+        "evidence_sufficient": false,
+        "findings": [
+          "possible_temporary_fluctuation",
+          "data_quality_concern"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 0.11750000000000016,
+            "B_previous_version": 0.2925,
+            "C_last_week": 1.0
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.17499999999999982,
+            "C_last_week": -0.8824999999999998
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.375
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S55-P379-W08",
+      "stratum": "persistent_or_emerging",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 2,
+        "reexecuted_calls": 1,
+        "action": "review_upward_adjustment",
+        "evidence_sufficient": true,
+        "findings": [
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 1.5,
+            "B_previous_version": 2.750000000000001,
+            "C_last_week": 1.1000000000000005
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -1.2500000000000009,
+            "C_last_week": 0.39999999999999947
+          },
+          "adopted_alternative": "C_last_week",
+          "intervention_regret": -0.39999999999999947,
+          "outcome_oos_share": 0.29464285714285715
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 18,
+        "reexecuted_calls": 4,
+        "action": "retain_pending_evidence",
+        "evidence_sufficient": true,
+        "findings": [
+          "possible_temporary_fluctuation",
+          "possible_sales_censoring",
+          "forecast_revision_already_responding",
+          "widespread_movement",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 1.5,
+            "B_previous_version": 2.750000000000001,
+            "C_last_week": 1.1000000000000005
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -1.2500000000000009,
+            "C_last_week": 0.39999999999999947
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.29464285714285715
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S124-P115-W08",
+      "stratum": "availability_decline",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 6,
+        "reexecuted_calls": 2,
+        "action": "investigate_availability",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.17500000000000027,
+            "B_previous_version": 0.5850000000000004,
+            "C_last_week": 1.24
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.41000000000000014,
+            "C_last_week": -1.0649999999999997
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.23214285714285715
+        }
+      },
+      "B": {
+        "state": "rejected",
+        "failures": [
+          "abstention_inconsistent"
+        ],
+        "citations": 12,
+        "reexecuted_calls": 3,
+        "action": "review_downward_adjustment",
+        "evidence_sufficient": false,
+        "findings": [
+          "availability_deterioration",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 4,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.17500000000000027,
+            "B_previous_version": 0.5850000000000004,
+            "C_last_week": 1.24
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.41000000000000014,
+            "C_last_week": -1.0649999999999997
+          },
+          "adopted_alternative": "C_last_week",
+          "intervention_regret": 1.0649999999999997,
+          "outcome_oos_share": 0.23214285714285715
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S647-P118-W08",
+      "stratum": "persistent_or_emerging",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 2,
+        "reexecuted_calls": 1,
+        "action": "review_downward_adjustment",
+        "evidence_sufficient": true,
+        "findings": [
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 0.8749999999999991,
+            "B_previous_version": 2.624999999999999,
+            "C_last_week": 0.39999999999999947
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -1.75,
+            "C_last_week": 0.47499999999999964
+          },
+          "adopted_alternative": "C_last_week",
+          "intervention_regret": -0.47499999999999964,
+          "outcome_oos_share": 0.36607142857142855
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 10,
+        "reexecuted_calls": 2,
+        "action": "retain_pending_evidence",
+        "evidence_sufficient": false,
+        "findings": [
+          "possible_temporary_fluctuation",
+          "forecast_revision_already_responding",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 0.8749999999999991,
+            "B_previous_version": 2.624999999999999,
+            "C_last_week": 0.39999999999999947
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -1.75,
+            "C_last_week": 0.47499999999999964
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.36607142857142855
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S172-P41-W07",
+      "stratum": "repeated_availability",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 6,
+        "reexecuted_calls": 2,
+        "action": "investigate_availability",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 2.0749999999999997,
+            "B_previous_version": 1.3249999999999997,
+            "C_last_week": 1.8999999999999995
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.75,
+            "C_last_week": 0.17500000000000027
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.13392857142857142
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 10,
+        "reexecuted_calls": 3,
+        "action": "retain_pending_evidence",
+        "evidence_sufficient": false,
+        "findings": [
+          "availability_deterioration",
+          "forecast_revision_already_responding",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 2.0749999999999997,
+            "B_previous_version": 1.3249999999999997,
+            "C_last_week": 1.8999999999999995
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.75,
+            "C_last_week": 0.17500000000000027
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.13392857142857142
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S515-P343-W08",
+      "stratum": "localized",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "request_local_store_investigation",
+        "evidence_sufficient": true,
+        "findings": [
+          "localized_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.41500000000000004,
+            "B_previous_version": 1.1599999999999997,
+            "C_last_week": 1.29
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.7449999999999997,
+            "C_last_week": -0.875
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.017857142857142856
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 12,
+        "reexecuted_calls": 3,
+        "action": "retain_pending_evidence",
+        "evidence_sufficient": true,
+        "findings": [
+          "possible_temporary_fluctuation",
+          "forecast_revision_already_responding",
+          "localized_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.41500000000000004,
+            "B_previous_version": 1.1599999999999997,
+            "C_last_week": 1.29
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.7449999999999997,
+            "C_last_week": -0.875
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.017857142857142856
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S609-P600-W08",
+      "stratum": "insufficient",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 2,
+        "action": "monitor_next_period",
+        "evidence_sufficient": false,
+        "findings": [
+          "insufficient_evidence"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.10000000000000009,
+            "B_previous_version": 0.4750000000000001,
+            "C_last_week": 0.7999999999999998
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.375,
+            "C_last_week": -0.6999999999999997
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.16964285714285715
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 12,
+        "reexecuted_calls": 4,
+        "action": "monitor_next_period",
+        "evidence_sufficient": false,
+        "findings": [
+          "possible_sales_censoring",
+          "data_quality_concern",
+          "insufficient_evidence"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.10000000000000009,
+            "B_previous_version": 0.4750000000000001,
+            "C_last_week": 0.7999999999999998
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.375,
+            "C_last_week": -0.6999999999999997
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.16964285714285715
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S144-P250-W08",
+      "stratum": "other_deviation",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "monitor_next_period",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 0.45500000000000007,
+            "B_previous_version": 0.20999999999999996,
+            "C_last_week": 0.0699999999999994
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.2450000000000001,
+            "C_last_week": 0.3850000000000007
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.39285714285714285
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 18,
+        "reexecuted_calls": 3,
+        "action": "retain_pending_evidence",
+        "evidence_sufficient": false,
+        "findings": [
+          "possible_temporary_fluctuation",
+          "availability_deterioration",
+          "possible_sales_censoring"
+        ],
+        "contradictions_listed": 4,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 0.45500000000000007,
+            "B_previous_version": 0.20999999999999996,
+            "C_last_week": 0.0699999999999994
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.2450000000000001,
+            "C_last_week": 0.3850000000000007
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.39285714285714285
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S336-P118-W08",
+      "stratum": "persistent_or_emerging",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 2,
+        "reexecuted_calls": 1,
+        "action": "review_downward_adjustment",
+        "evidence_sufficient": true,
+        "findings": [
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 0.40000000000000036,
+            "B_previous_version": 1.1000000000000005,
+            "C_last_week": 0.20000000000000018
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.7000000000000002,
+            "C_last_week": 0.20000000000000018
+          },
+          "adopted_alternative": "C_last_week",
+          "intervention_regret": -0.20000000000000018,
+          "outcome_oos_share": 0.33035714285714285
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 14,
+        "reexecuted_calls": 3,
+        "action": "retain_pending_evidence",
+        "evidence_sufficient": false,
+        "findings": [
+          "possible_temporary_fluctuation",
+          "possible_sales_censoring",
+          "forecast_revision_already_responding",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 0.40000000000000036,
+            "B_previous_version": 1.1000000000000005,
+            "C_last_week": 0.20000000000000018
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.7000000000000002,
+            "C_last_week": 0.20000000000000018
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.33035714285714285
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S50-P802-W08",
+      "stratum": "other_deviation",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "monitor_next_period",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 2.15,
+            "B_previous_version": 2.625,
+            "C_last_week": 3.4
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.4750000000000001,
+            "C_last_week": -1.25
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.0
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 14,
+        "reexecuted_calls": 3,
+        "action": "retain_pending_evidence",
+        "evidence_sufficient": false,
+        "findings": [
+          "possible_temporary_fluctuation",
+          "availability_deterioration"
+        ],
+        "contradictions_listed": 4,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 2.15,
+            "B_previous_version": 2.625,
+            "C_last_week": 3.4
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.4750000000000001,
+            "C_last_week": -1.25
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S367-P300-W07",
+      "stratum": "other_deviation",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "monitor_next_period",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 1.9699999999999989,
+            "B_previous_version": 1.7449999999999974,
+            "C_last_week": 6.07
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.22500000000000142,
+            "C_last_week": -4.100000000000001
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.125
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 10,
+        "reexecuted_calls": 1,
+        "action": "investigate_availability",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration",
+          "possible_sales_censoring"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 1.9699999999999989,
+            "B_previous_version": 1.7449999999999974,
+            "C_last_week": 6.07
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.22500000000000142,
+            "C_last_week": -4.100000000000001
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.125
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S753-P92-W07",
+      "stratum": "availability_decline",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 8,
+        "reexecuted_calls": 2,
+        "action": "investigate_availability",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration",
+          "localized_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 4,
+        "required_called": 4,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 5.625,
+            "B_previous_version": 6.149999999999999,
+            "C_last_week": 2.4000000000000004
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.5249999999999986,
+            "C_last_week": 3.2249999999999996
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.6428571428571429
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 20,
+        "reexecuted_calls": 2,
+        "action": "request_additional_information",
+        "evidence_sufficient": false,
+        "findings": [
+          "availability_deterioration",
+          "possible_sales_censoring",
+          "localized_movement",
+          "conflicting_evidence"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 4,
+        "required_called": 4,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 5.625,
+            "B_previous_version": 6.149999999999999,
+            "C_last_week": 2.4000000000000004
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.5249999999999986,
+            "C_last_week": 3.2249999999999996
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.6428571428571429
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S475-P11-W08",
+      "stratum": "persistent_or_emerging",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 2,
+        "reexecuted_calls": 1,
+        "action": "review_downward_adjustment",
+        "evidence_sufficient": true,
+        "findings": [
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 1.0250000000000004,
+            "B_previous_version": 0.6500000000000004,
+            "C_last_week": 1.0000000000000004
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.375,
+            "C_last_week": 0.02499999999999991
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.21428571428571427
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 10,
+        "reexecuted_calls": 2,
+        "action": "retain_pending_evidence",
+        "evidence_sufficient": false,
+        "findings": [
+          "possible_temporary_fluctuation",
+          "forecast_revision_already_responding",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 1.0250000000000004,
+            "B_previous_version": 0.6500000000000004,
+            "C_last_week": 1.0000000000000004
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.375,
+            "C_last_week": 0.02499999999999991
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.21428571428571427
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S501-P768-W07",
+      "stratum": "localized",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 8,
+        "reexecuted_calls": 2,
+        "action": "request_local_store_investigation",
+        "evidence_sufficient": true,
+        "findings": [
+          "localized_movement",
+          "promotion_associated_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 4,
+        "required_called": 4,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.2250000000000001,
+            "B_previous_version": 0.125,
+            "C_last_week": 1.9
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.10000000000000009,
+            "C_last_week": -1.6749999999999998
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.0
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 18,
+        "reexecuted_calls": 2,
+        "action": "request_additional_information",
+        "evidence_sufficient": false,
+        "findings": [
+          "localized_movement",
+          "promotion_associated_movement",
+          "data_quality_concern",
+          "conflicting_evidence"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 4,
+        "required_called": 4,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.2250000000000001,
+            "B_previous_version": 0.125,
+            "C_last_week": 1.9
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.10000000000000009,
+            "C_last_week": -1.6749999999999998
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S9-P525-W08",
+      "stratum": "insufficient",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 2,
+        "action": "monitor_next_period",
+        "evidence_sufficient": false,
+        "findings": [
+          "insufficient_evidence"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.12250000000000005,
+            "B_previous_version": 0.5099999999999998,
+            "C_last_week": 1.6
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.38749999999999973,
+            "C_last_week": -1.4775
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.08928571428571429
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 2,
+        "reexecuted_calls": 1,
+        "action": "monitor_next_period",
+        "evidence_sufficient": false,
+        "findings": [
+          "insufficient_evidence"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.12250000000000005,
+            "B_previous_version": 0.5099999999999998,
+            "C_last_week": 1.6
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.38749999999999973,
+            "C_last_week": -1.4775
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.08928571428571429
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S722-P858-W08",
+      "stratum": "persistent_or_emerging",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 2,
+        "reexecuted_calls": 1,
+        "action": "review_downward_adjustment",
+        "evidence_sufficient": true,
+        "findings": [
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 9.3725,
+            "B_previous_version": 8.6225,
+            "C_last_week": 9.34
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.75,
+            "C_last_week": 0.03250000000000064
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.26785714285714285
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 16,
+        "reexecuted_calls": 3,
+        "action": "retain_pending_evidence",
+        "evidence_sufficient": true,
+        "findings": [
+          "possible_temporary_fluctuation",
+          "forecast_revision_already_responding",
+          "widespread_movement",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 9.3725,
+            "B_previous_version": 8.6225,
+            "C_last_week": 9.34
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.75,
+            "C_last_week": 0.03250000000000064
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.26785714285714285
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S135-P136-W08",
+      "stratum": "persistent_or_emerging",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 2,
+        "reexecuted_calls": 1,
+        "action": "review_upward_adjustment",
+        "evidence_sufficient": true,
+        "findings": [
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.44999999999999973,
+            "B_previous_version": 0.9249999999999994,
+            "C_last_week": 0.20000000000000018
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.47499999999999964,
+            "C_last_week": 0.24999999999999956
+          },
+          "adopted_alternative": "C_last_week",
+          "intervention_regret": -0.24999999999999956,
+          "outcome_oos_share": 0.08035714285714286
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 6,
+        "reexecuted_calls": 1,
+        "action": "retain_pending_evidence",
+        "evidence_sufficient": false,
+        "findings": [
+          "possible_temporary_fluctuation",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.44999999999999973,
+            "B_previous_version": 0.9249999999999994,
+            "C_last_week": 0.20000000000000018
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.47499999999999964,
+            "C_last_week": 0.24999999999999956
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.08035714285714286
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S364-P200-W08",
+      "stratum": "localized",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "request_local_store_investigation",
+        "evidence_sufficient": true,
+        "findings": [
+          "localized_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 0.17500000000000027,
+            "B_previous_version": 0.2749999999999999,
+            "C_last_week": 0.7999999999999998
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.09999999999999964,
+            "C_last_week": -0.6249999999999996
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.36607142857142855
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 8,
+        "reexecuted_calls": 2,
+        "action": "request_local_store_investigation",
+        "evidence_sufficient": true,
+        "findings": [
+          "possible_sales_censoring",
+          "localized_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 0.17500000000000027,
+            "B_previous_version": 0.2749999999999999,
+            "C_last_week": 0.7999999999999998
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.09999999999999964,
+            "C_last_week": -0.6249999999999996
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.36607142857142855
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S340-P631-W08",
+      "stratum": "localized",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "request_local_store_investigation",
+        "evidence_sufficient": true,
+        "findings": [
+          "localized_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.10999999999999943,
+            "B_previous_version": 0.45500000000000007,
+            "C_last_week": 1.2000000000000002
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.34500000000000064,
+            "C_last_week": -1.0900000000000007
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.22321428571428573
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 8,
+        "reexecuted_calls": 2,
+        "action": "request_local_store_investigation",
+        "evidence_sufficient": true,
+        "findings": [
+          "possible_sales_censoring",
+          "localized_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.10999999999999943,
+            "B_previous_version": 0.45500000000000007,
+            "C_last_week": 1.2000000000000002
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.34500000000000064,
+            "C_last_week": -1.0900000000000007
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.22321428571428573
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S681-P796-W08",
+      "stratum": "persistent_or_emerging",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 2,
+        "reexecuted_calls": 1,
+        "action": "review_downward_adjustment",
+        "evidence_sufficient": true,
+        "findings": [
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.4900000000000002,
+            "B_previous_version": 0.08499999999999996,
+            "C_last_week": 1.9
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.40500000000000025,
+            "C_last_week": -1.4099999999999997
+          },
+          "adopted_alternative": "C_last_week",
+          "intervention_regret": 1.4099999999999997,
+          "outcome_oos_share": 0.125
+        }
+      },
+      "B": {
+        "state": "rejected",
+        "failures": [
+          "abstention_inconsistent"
+        ],
+        "citations": 6,
+        "reexecuted_calls": 2,
+        "action": "review_downward_adjustment",
+        "evidence_sufficient": false,
+        "findings": [
+          "availability_deterioration",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.4900000000000002,
+            "B_previous_version": 0.08499999999999996,
+            "C_last_week": 1.9
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.40500000000000025,
+            "C_last_week": -1.4099999999999997
+          },
+          "adopted_alternative": "C_last_week",
+          "intervention_regret": 1.4099999999999997,
+          "outcome_oos_share": 0.125
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S181-P99-W07",
+      "stratum": "promotion",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 6,
+        "reexecuted_calls": 2,
+        "action": "review_promotional_assumptions",
+        "evidence_sufficient": true,
+        "findings": [
+          "promotion_associated_movement",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 1.9375000000000004,
+            "B_previous_version": 1.2374999999999998,
+            "C_last_week": 2.5000000000000004
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.7000000000000006,
+            "C_last_week": -0.5625
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.3392857142857143
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 10,
+        "reexecuted_calls": 3,
+        "action": "retain_pending_evidence",
+        "evidence_sufficient": true,
+        "findings": [
+          "forecast_revision_already_responding",
+          "promotion_associated_movement",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": true,
+          "abs_errors": {
+            "A_retain": 1.9375000000000004,
+            "B_previous_version": 1.2374999999999998,
+            "C_last_week": 2.5000000000000004
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.7000000000000006,
+            "C_last_week": -0.5625
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.3392857142857143
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S53-P467-W08",
+      "stratum": "localized",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 6,
+        "reexecuted_calls": 2,
+        "action": "request_local_store_investigation",
+        "evidence_sufficient": true,
+        "findings": [
+          "localized_movement",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 2.125000000000001,
+            "B_previous_version": 1.0750000000000002,
+            "C_last_week": 3.500000000000001
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 1.0500000000000007,
+            "C_last_week": -1.375
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.0
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 14,
+        "reexecuted_calls": 3,
+        "action": "request_local_store_investigation",
+        "evidence_sufficient": true,
+        "findings": [
+          "possible_temporary_fluctuation",
+          "localized_movement",
+          "data_quality_concern",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 2.125000000000001,
+            "B_previous_version": 1.0750000000000002,
+            "C_last_week": 3.500000000000001
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 1.0500000000000007,
+            "C_last_week": -1.375
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S825-P531-W07",
+      "stratum": "persistent_or_emerging",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 2,
+        "reexecuted_calls": 1,
+        "action": "review_upward_adjustment",
+        "evidence_sufficient": true,
+        "findings": [
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 2.0149999999999997,
+            "B_previous_version": 3.01,
+            "C_last_week": 0.019999999999999574
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.9950000000000001,
+            "C_last_week": 1.995
+          },
+          "adopted_alternative": "C_last_week",
+          "intervention_regret": -1.995,
+          "outcome_oos_share": 0.0625
+        }
+      },
+      "B": {
+        "state": "rejected",
+        "failures": [
+          "abstention_inconsistent"
+        ],
+        "citations": 10,
+        "reexecuted_calls": 3,
+        "action": "review_upward_adjustment",
+        "evidence_sufficient": false,
+        "findings": [
+          "possible_sales_censoring",
+          "data_quality_concern",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 2.0149999999999997,
+            "B_previous_version": 3.01,
+            "C_last_week": 0.019999999999999574
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.9950000000000001,
+            "C_last_week": 1.995
+          },
+          "adopted_alternative": "C_last_week",
+          "intervention_regret": -1.995,
+          "outcome_oos_share": 0.0625
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S763-P398-W07",
+      "stratum": "other_deviation",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 2,
+        "reexecuted_calls": 2,
+        "action": "monitor_next_period",
+        "evidence_sufficient": false,
+        "findings": [],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.9100000000000006,
+            "B_previous_version": 1.4100000000000001,
+            "C_last_week": 0.5000000000000004
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.49999999999999956,
+            "C_last_week": 0.41000000000000014
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.16964285714285715
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 8,
+        "reexecuted_calls": 3,
+        "action": "retain_pending_evidence",
+        "evidence_sufficient": false,
+        "findings": [
+          "possible_sales_censoring",
+          "forecast_revision_already_responding"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.9100000000000006,
+            "B_previous_version": 1.4100000000000001,
+            "C_last_week": 0.5000000000000004
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.49999999999999956,
+            "C_last_week": 0.41000000000000014
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.16964285714285715
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S505-P768-W07",
+      "stratum": "localized",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "request_local_store_investigation",
+        "evidence_sufficient": true,
+        "findings": [
+          "localized_movement"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.32499999999999973,
+            "B_previous_version": 0.8999999999999999,
+            "C_last_week": 1.2999999999999998
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.5750000000000002,
+            "C_last_week": -0.9750000000000001
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.0
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 8,
+        "reexecuted_calls": 2,
+        "action": "request_local_store_investigation",
+        "evidence_sufficient": true,
+        "findings": [
+          "localized_movement",
+          "data_quality_concern"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.32499999999999973,
+            "B_previous_version": 0.8999999999999999,
+            "C_last_week": 1.2999999999999998
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.5750000000000002,
+            "C_last_week": -0.9750000000000001
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S760-P731-W07",
+      "stratum": "repeated_availability",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "investigate_availability",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.7999999999999998,
+            "B_previous_version": 1.1499999999999995,
+            "C_last_week": 0.09999999999999964
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.34999999999999964,
+            "C_last_week": 0.7000000000000002
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.08928571428571429
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "investigate_availability",
+        "evidence_sufficient": false,
+        "findings": [
+          "availability_deterioration"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.7999999999999998,
+            "B_previous_version": 1.1499999999999995,
+            "C_last_week": 0.09999999999999964
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.34999999999999964,
+            "C_last_week": 0.7000000000000002
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.08928571428571429
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S171-P666-W07",
+      "stratum": "other_deviation",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 4,
+        "reexecuted_calls": 1,
+        "action": "monitor_next_period",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 2.075,
+            "B_previous_version": 2.05,
+            "C_last_week": 2.8000000000000007
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.025000000000000355,
+            "C_last_week": -0.7250000000000005
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.125
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 6,
+        "reexecuted_calls": 1,
+        "action": "investigate_availability",
+        "evidence_sufficient": true,
+        "findings": [
+          "availability_deterioration"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 1,
+        "required_called": 1,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 2.075,
+            "B_previous_version": 2.05,
+            "C_last_week": 2.8000000000000007
+          },
+          "fva_vs_retain": {
+            "B_previous_version": 0.025000000000000355,
+            "C_last_week": -0.7250000000000005
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.125
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S551-P21-W07",
+      "stratum": "promotion",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 6,
+        "reexecuted_calls": 2,
+        "action": "review_promotional_assumptions",
+        "evidence_sufficient": true,
+        "findings": [
+          "promotion_associated_movement",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.3999999999999999,
+            "B_previous_version": 0.5249999999999999,
+            "C_last_week": 2.4
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.125,
+            "C_last_week": -2.0
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.08035714285714286
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 6,
+        "reexecuted_calls": 2,
+        "action": "review_promotional_assumptions",
+        "evidence_sufficient": true,
+        "findings": [
+          "promotion_associated_movement",
+          "persistent_forecast_bias"
+        ],
+        "contradictions_listed": 0,
+        "required_tools": 3,
+        "required_called": 3,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 0.3999999999999999,
+            "B_previous_version": 0.5249999999999999,
+            "C_last_week": 2.4
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.125,
+            "C_last_week": -2.0
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.08035714285714286
+        }
+      }
+    },
+    {
+      "case_id": "FRN-S330-P580-W08",
+      "stratum": "other_deviation",
+      "human_sample": false,
+      "A": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 2,
+        "reexecuted_calls": 2,
+        "action": "monitor_next_period",
+        "evidence_sufficient": false,
+        "findings": [],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 4.675,
+            "B_previous_version": 5.225,
+            "C_last_week": 2.6999999999999993
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.5499999999999998,
+            "C_last_week": 1.9750000000000005
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.20535714285714285
+        }
+      },
+      "B": {
+        "state": "accepted",
+        "failures": [],
+        "citations": 1,
+        "reexecuted_calls": 1,
+        "action": "monitor_next_period",
+        "evidence_sufficient": false,
+        "findings": [],
+        "contradictions_listed": 0,
+        "required_tools": 2,
+        "required_called": 2,
+        "outcome": {
+          "available": true,
+          "censored": false,
+          "abs_errors": {
+            "A_retain": 4.675,
+            "B_previous_version": 5.225,
+            "C_last_week": 2.6999999999999993
+          },
+          "fva_vs_retain": {
+            "B_previous_version": -0.5499999999999998,
+            "C_last_week": 1.9750000000000005
+          },
+          "adopted_alternative": "A_retain",
+          "intervention_regret": 0.0,
+          "outcome_oos_share": 0.20535714285714285
+        }
+      }
+    }
+  ],
+  "arms": {
+    "A": {
+      "raw_outputs": 60,
+      "verification": {
+        "accepted": 60
+      },
+      "acceptance_rate": 1.0,
+      "citations_checked": 284,
+      "accepted_wrong_identity_citations": 0,
+      "required_evidence_retrieval": 1.0,
+      "counter_evidence_identification_vs_B_checks": 0.0,
+      "action_mix": {
+        "request_additional_information": 3,
+        "monitor_next_period": 17,
+        "investigate_availability": 10,
+        "review_regional_demand_assumptions": 3,
+        "request_local_store_investigation": 10,
+        "review_promotional_assumptions": 6,
+        "review_upward_adjustment": 5,
+        "review_downward_adjustment": 6
+      },
+      "adjustment_review_share": 0.18333333333333332,
+      "escalation_share": 0.0,
+      "abstain_or_monitor_share": 0.3333333333333333,
+      "replay_available": 60,
+      "replay_censored_outcomes": 20,
+      "mean_intervention_regret_uncensored": -0.025562500000000023,
+      "interventions_uncensored": 5
+    },
+    "B": {
+      "raw_outputs": 60,
+      "verification": {
+        "accepted": 56,
+        "rejected": 4
+      },
+      "acceptance_rate": 0.9333333333333333,
+      "citations_checked": 584,
+      "accepted_wrong_identity_citations": 0,
+      "required_evidence_retrieval": 1.0,
+      "counter_evidence_identification_vs_B_checks": 1.0,
+      "action_mix": {
+        "escalate_to_planning_manager": 1,
+        "review_regional_demand_assumptions": 4,
+        "request_additional_information": 4,
+        "monitor_next_period": 8,
+        "investigate_availability": 8,
+        "review_downward_adjustment": 3,
+        "retain_pending_evidence": 18,
+        "request_local_store_investigation": 8,
+        "review_promotional_assumptions": 5,
+        "review_upward_adjustment": 1
+      },
+      "adjustment_review_share": 0.06666666666666667,
+      "escalation_share": 0.016666666666666666,
+      "abstain_or_monitor_share": 0.5,
+      "replay_available": 60,
+      "replay_censored_outcomes": 20,
+      "mean_intervention_regret_uncensored": 0.011999999999999988,
+      "interventions_uncensored": 3
+    }
+  },
+  "alternatives_mean_abs_error_uncensored": {
+    "A_retain": 1.5183125,
+    "B_previous_version": 1.9140625,
+    "C_last_week": 1.9442499999999998
+  },
+  "paired_regret_A_minus_B": {
+    "n": 40,
+    "mean": -0.037562500000000006,
+    "ci95": [
+      -0.10437499999999997,
+      0.008374999999999988
+    ],
+    "note": "descriptive; one case per city x product, so cases are the clusters"
+  },
+  "agreement_A_B_action": {
+    "share": 0.5,
+    "note": "agreement is not accuracy"
+  }
+}

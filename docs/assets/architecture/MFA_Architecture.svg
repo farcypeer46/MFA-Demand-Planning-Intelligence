@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1060" width="1600" height="1060" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Monthly Forecast Assistant (MFA) architecture</title>
+<desc id="d">Data and signals feed origin-safe forecasts; exceptions are ranked by dollar exposure, investigated with verified evidence, passed through a policy gate and decided by a planner in the workbook. The read-only workspace and its Copilot read the UI export; Claude is used only in bounded, verified steps.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6770"/></marker></defs>
+<rect width="1600" height="1060" fill="#ffffff"/>
+<text x="40" y="48" font-size="26" font-weight="700" fill="#1d2329">Monthly Forecast Assistant (MFA) architecture</text>
+<text x="40" y="76" font-size="15" fill="#4a555e">Python runs the planning cycle in a fixed order. Language-model steps are bounded and checked by code; a named planner decides every forecast change.</text>
+<text x="40" y="106" font-size="13" font-weight="700" fill="#5b6770" letter-spacing="0.4">1 · DATA AND PROMOTION SIGNALS</text>
+<text x="420" y="106" font-size="13" font-weight="700" fill="#5b6770" letter-spacing="0.4">2 · FORECASTING AND EVALUATION</text>
+<text x="800" y="106" font-size="13" font-weight="700" fill="#5b6770" letter-spacing="0.4">3 · EXCEPTIONS, INVESTIGATION, GOVERNANCE</text>
+<text x="1190" y="106" font-size="13" font-weight="700" fill="#5b6770" letter-spacing="0.4">4 · PLANNER SURFACES</text>
+<path d="M205,182 L205,205" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M205,267 L205,290" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M205,472 L205,495" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M205,557 L205,580" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M205,642 L205,665" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M370,321 L420,321" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M370,696 L395,696 L395,236 L420,236" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M585,267 L585,290" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M585,352 L585,375" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M585,437 L585,460" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M585,522 L585,545" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M750,321 L800,321" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M970,352 L970,375" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M970,437 L970,460" fill="none" stroke="#5b6770" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<path d="M970,522 L970,545" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M970,607 L970,630" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M970,692 L970,715" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M370,851 L780,851 L780,406 L800,406" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M1140,661 L1165,661 L1165,321 L1190,321" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M1165,491 L1190,491" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M1165,576 L1190,576" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M1375,352 L1375,375" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M1375,607 L1375,630" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M1280,692 L1280,715" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M1470,692 L1470,715" fill="none" stroke="#5b6770" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M1280,777 L1280,820" fill="none" stroke="#5b6770" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<rect x="40" y="120" width="330" height="62" rx="8" fill="#f3f5f7" stroke="#5b6770" stroke-width="1.5"/>
+<text x="54" y="146" font-size="15" font-weight="600" fill="#1d2329">M5 point-of-sale data (real)</text>
+<text x="54" y="167" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">make data · mfa/ingestion/download.py</text>
+<rect x="40" y="205" width="330" height="62" rx="8" fill="#ffffff" stroke="#5b6770" stroke-width="1.5"/>
+<text x="54" y="231" font-size="15" font-weight="600" fill="#1d2329">Contracts, hygiene, stockout zeros</text>
+<text x="54" y="252" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">mfa/data_contracts · mfa/ingestion</text>
+<rect x="40" y="290" width="330" height="62" rx="8" fill="#f3f5f7" stroke="#5b6770" stroke-width="1.5"/>
+<text x="54" y="316" font-size="15" font-weight="600" fill="#1d2329">Planning database (DuckDB)</text>
+<text x="54" y="337" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">data/processed/mfa.duckdb · read-only views</text>
+<rect x="40" y="410" width="330" height="62" rx="8" fill="#f3f5f7" stroke="#5b6770" stroke-width="1.5"/>
+<text x="54" y="436" font-size="15" font-weight="600" fill="#1d2329">Retailer promotion calendar</text>
+<text x="54" y="457" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">mfa/ingestion/adapters/promo_feed.py</text>
+<rect x="283.4" y="401" width="76.60000000000001" height="18" rx="4" fill="#fdf1dc" stroke="#b7791f" stroke-width="1"/>
+<text x="321.7" y="414" font-size="11" font-weight="700" text-anchor="middle" fill="#8a5a12">SYNTHETIC</text>
+<rect x="40" y="495" width="330" height="62" rx="8" fill="#f3f5f7" stroke="#5b6770" stroke-width="1.5"/>
+<text x="54" y="521" font-size="15" font-weight="600" fill="#1d2329">Account-team promotion emails</text>
+<text x="54" y="542" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">mfa/promo_intake.py</text>
+<rect x="283.4" y="486" width="76.60000000000001" height="18" rx="4" fill="#fdf1dc" stroke="#b7791f" stroke-width="1"/>
+<text x="321.7" y="499" font-size="11" font-weight="700" text-anchor="middle" fill="#8a5a12">SYNTHETIC</text>
+<rect x="40" y="580" width="330" height="62" rx="8" fill="#eef4fb" stroke="#2f6db3" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="54" y="606" font-size="15" font-weight="600" fill="#1d2329">Signal Extraction Agent</text>
+<text x="54" y="627" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">ai_agents/signal_agent.py · quote check</text>
+<rect x="305.6" y="571" width="54.400000000000006" height="18" rx="4" fill="#e8edf3" stroke="#5b6770" stroke-width="1"/>
+<text x="332.8" y="584" font-size="11" font-weight="700" text-anchor="middle" fill="#33404a">OPT-IN</text>
+<rect x="40" y="665" width="330" height="62" rx="8" fill="#ffffff" stroke="#5b6770" stroke-width="1.5"/>
+<text x="54" y="691" font-size="15" font-weight="600" fill="#1d2329">Promotion reconciliation</text>
+<text x="54" y="712" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">mfa/promo_reconciliation.py</text>
+<rect x="40" y="820" width="330" height="62" rx="8" fill="#f3f5f7" stroke="#5b6770" stroke-width="1.5"/>
+<text x="54" y="846" font-size="15" font-weight="600" fill="#1d2329">FreshRetailNet-50K benchmark (real)</text>
+<text x="54" y="867" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">mfa/investigation/frn_build.py</text>
+<rect x="420" y="205" width="330" height="62" rx="8" fill="#ffffff" stroke="#5b6770" stroke-width="1.5"/>
+<text x="434" y="231" font-size="15" font-weight="600" fill="#1d2329">Origin-safe features</text>
+<text x="434" y="252" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">mfa/feature_engineering</text>
+<rect x="420" y="290" width="330" height="62" rx="8" fill="#ffffff" stroke="#5b6770" stroke-width="1.5"/>
+<text x="434" y="316" font-size="15" font-weight="600" fill="#1d2329">Baselines, LightGBM, champion, P10/P90</text>
+<text x="434" y="337" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">mfa/demand_forecasting</text>
+<rect x="420" y="375" width="330" height="62" rx="8" fill="#ffffff" stroke="#5b6770" stroke-width="1.5"/>
+<text x="434" y="401" font-size="15" font-weight="600" fill="#1d2329">Rolling-origin backtest and metrics</text>
+<text x="434" y="422" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">demand_forecasting/backtest.py, metrics.py</text>
+<rect x="420" y="460" width="330" height="62" rx="8" fill="#ffffff" stroke="#5b6770" stroke-width="1.5"/>
+<text x="434" y="486" font-size="15" font-weight="600" fill="#1d2329">Inventory translation</text>
+<text x="434" y="507" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">mfa/inventory_simulation</text>
+<rect x="663.4" y="451" width="76.60000000000001" height="18" rx="4" fill="#fdf1dc" stroke="#b7791f" stroke-width="1"/>
+<text x="701.7" y="464" font-size="11" font-weight="700" text-anchor="middle" fill="#8a5a12">SIMULATED</text>
+<rect x="420" y="545" width="330" height="62" rx="8" fill="#ffffff" stroke="#5b6770" stroke-width="1.5"/>
+<text x="434" y="571" font-size="15" font-weight="600" fill="#1d2329">Evaluation harness and red team</text>
+<text x="434" y="592" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">mfa/model_validation</text>
+<rect x="800" y="290" width="340" height="62" rx="8" fill="#ffffff" stroke="#5b6770" stroke-width="1.5"/>
+<text x="814" y="316" font-size="15" font-weight="600" fill="#1d2329">Exception screen and $ ranking</text>
+<text x="814" y="337" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">mfa/planning_outputs/analytics.py</text>
+<rect x="800" y="375" width="340" height="62" rx="8" fill="#ffffff" stroke="#5b6770" stroke-width="1.5"/>
+<text x="814" y="401" font-size="15" font-weight="600" fill="#1d2329">Rule-based investigator (default)</text>
+<text x="814" y="422" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">mfa/investigation/arms.py</text>
+<rect x="800" y="460" width="340" height="62" rx="8" fill="#eef4fb" stroke="#2f6db3" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="814" y="486" font-size="15" font-weight="600" fill="#1d2329">Root-Cause Investigation Agent</text>
+<text x="814" y="507" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">mfa/investigation/agent.py, replay.py</text>
+<rect x="1060.8" y="451" width="69.2" height="18" rx="4" fill="#e8edf3" stroke="#5b6770" stroke-width="1"/>
+<text x="1095.4" y="464" font-size="11" font-weight="700" text-anchor="middle" fill="#33404a">RECORDED</text>
+<rect x="800" y="545" width="340" height="62" rx="8" fill="#ffffff" stroke="#5b6770" stroke-width="1.5"/>
+<text x="814" y="571" font-size="15" font-weight="600" fill="#1d2329">Evidence verification, rule fallback</text>
+<text x="814" y="592" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">mfa/investigation/verification.py</text>
+<rect x="800" y="630" width="340" height="62" rx="8" fill="#ffffff" stroke="#5b6770" stroke-width="1.5"/>
+<text x="814" y="656" font-size="15" font-weight="600" fill="#1d2329">Policy gate: tiers, frozen horizon, cap</text>
+<text x="814" y="677" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">governance_controls/policy.py</text>
+<rect x="800" y="715" width="340" height="62" rx="8" fill="#ffffff" stroke="#5b6770" stroke-width="1.5"/>
+<text x="814" y="741" font-size="15" font-weight="600" fill="#1d2329">Hash-chained audit log</text>
+<text x="814" y="762" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">mfa/governance_controls/audit.py</text>
+<rect x="1190" y="290" width="370" height="62" rx="8" fill="#eaf5ef" stroke="#1f7a4d" stroke-width="1.5"/>
+<text x="1204" y="316" font-size="15" font-weight="600" fill="#1d2329">Planner workbook: approve, reject, edit</text>
+<text x="1204" y="337" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">planning_outputs/workbook.py, approvals.py</text>
+<rect x="1190" y="375" width="370" height="62" rx="8" fill="#ffffff" stroke="#5b6770" stroke-width="1.5"/>
+<text x="1204" y="401" font-size="15" font-weight="600" fill="#1d2329">Planner decisions feed the next cycle</text>
+<text x="1204" y="422" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">planning_outputs/planning_store.py</text>
+<rect x="1190" y="460" width="370" height="62" rx="8" fill="#ffffff" stroke="#5b6770" stroke-width="1.5"/>
+<text x="1204" y="486" font-size="15" font-weight="600" fill="#1d2329">S&amp;OP summary, IBP-style, Power BI</text>
+<text x="1204" y="507" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">sop_onepager.py, powerbi.py</text>
+<rect x="1190" y="545" width="370" height="62" rx="8" fill="#ffffff" stroke="#5b6770" stroke-width="1.5"/>
+<text x="1204" y="571" font-size="15" font-weight="600" fill="#1d2329">UI export (contract 1.1; 1.2 opt-in)</text>
+<text x="1204" y="592" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">mfa/planning_outputs/ui_export.py</text>
+<rect x="1190" y="630" width="370" height="62" rx="8" fill="#ffffff" stroke="#5b6770" stroke-width="1.5"/>
+<text x="1204" y="656" font-size="15" font-weight="600" fill="#1d2329">Streamlit workspace (read-only)</text>
+<text x="1204" y="677" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">ui/app.py</text>
+<rect x="1190" y="715" width="180" height="62" rx="8" fill="#ffffff" stroke="#5b6770" stroke-width="1.5"/>
+<text x="1204" y="741" font-size="15" font-weight="600" fill="#1d2329">Planning Copilot</text>
+<text x="1204" y="762" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">ui/copilot/tools</text>
+<rect x="1380" y="715" width="180" height="62" rx="8" fill="#ffffff" stroke="#5b6770" stroke-width="1.5"/>
+<text x="1394" y="741" font-size="15" font-weight="600" fill="#1d2329">Scenario analysis</text>
+<text x="1394" y="762" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">services/scenario.py</text>
+<rect x="1190" y="820" width="370" height="62" rx="8" fill="#eef4fb" stroke="#2f6db3" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="1204" y="846" font-size="15" font-weight="600" fill="#1d2329">Claude explanation, verified by code</text>
+<text x="1204" y="867" font-size="12" font-family="SFMono-Regular, Menlo, Consolas, monospace" fill="#4a555e">only if MFA_COPILOT_LIVE=1</text>
+<rect x="1436.4" y="811" width="113.60000000000001" height="18" rx="4" fill="#e8edf3" stroke="#5b6770" stroke-width="1"/>
+<text x="1493.2" y="824" font-size="11" font-weight="700" text-anchor="middle" fill="#33404a">OFF BY DEFAULT</text>
+<text x="1190" y="905" font-size="12" fill="#4a555e">Copilot runs offline by default: answers are calculated by code.</text>
+<text x="40" y="905" font-size="12" fill="#4a555e">Kept separate from M5: own database, contract and read-only connection; never joined.</text>
+<rect x="40" y="936" width="34" height="20" rx="5" fill="#ffffff" stroke="#5b6770" stroke-width="1.5"/>
+<text x="84" y="951" font-size="13" fill="#1d2329">Deterministic code</text>
+<rect x="239" y="936" width="34" height="20" rx="5" fill="#f3f5f7" stroke="#5b6770" stroke-width="1.5"/>
+<text x="283" y="951" font-size="13" fill="#1d2329">Data source or store</text>
+<rect x="453" y="936" width="34" height="20" rx="5" fill="#eef4fb" stroke="#2f6db3" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="497" y="951" font-size="13" fill="#1d2329">Bounded language-model step, checked by code</text>
+<rect x="839" y="936" width="34" height="20" rx="5" fill="#eaf5ef" stroke="#1f7a4d" stroke-width="1.5"/>
+<text x="883" y="951" font-size="13" fill="#1d2329">Human decision</text>
+<rect x="1009" y="937" width="86" height="18" rx="4" fill="#fdf1dc" stroke="#b7791f"/>
+<text x="1052" y="950" font-size="11" font-weight="700" text-anchor="middle" fill="#8a5a12">SYNTHETIC</text>
+<text x="1105" y="951" font-size="13" fill="#1d2329">or SIMULATED values are labelled</text>
+<rect x="40" y="977" width="69.2" height="18" rx="4" fill="#e8edf3" stroke="#5b6770"/>
+<text x="74.6" y="990" font-size="11" font-weight="700" text-anchor="middle" fill="#33404a">RECORDED</text>
+<text x="119.2" y="991" font-size="13" fill="#1d2329">recorded AI outputs, replayed and re-verified by current code</text>
+<rect x="569" y="977" width="54.400000000000006" height="18" rx="4" fill="#e8edf3" stroke="#5b6770"/>
+<text x="596.2" y="990" font-size="11" font-weight="700" text-anchor="middle" fill="#33404a">OPT-IN</text>
+<text x="633.4" y="991" font-size="13" fill="#1d2329">runs only when you supply an API key</text>
+<rect x="911" y="977" width="113.60000000000001" height="18" rx="4" fill="#e8edf3" stroke="#5b6770"/>
+<text x="967.8" y="990" font-size="11" font-weight="700" text-anchor="middle" fill="#33404a">OFF BY DEFAULT</text>
+<text x="1034.6" y="991" font-size="13" fill="#1d2329">live Copilot; the hosted demo keeps it off</text>
+</svg>

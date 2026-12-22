@@ -1,0 +1,45 @@
+{
+  "extractor": "cached",
+  "dev": {
+    "emails": 120,
+    "extracted_events": 159,
+    "usable_events": 148,
+    "promo_records": 168,
+    "rejected_fields": 23
+  },
+  "cycle": {
+    "emails": 41,
+    "extracted_events": 45,
+    "usable_events": 43,
+    "promo_records": 55,
+    "rejected_fields": 2
+  },
+  "calendar": {
+    "rows_accepted": 1955,
+    "rows_rejected": 20,
+    "rejected_by_reason": {
+      "retailer item not in the crosswalk": 5,
+      "end date before start date": 5,
+      "promo price not below regular price": 5,
+      "duplicate feed row id": 5
+    }
+  },
+  "reconciliation": {
+    "calendar": {
+      "calendar_only": 1860
+    },
+    "dev": {
+      "email_only": 77,
+      "confirmed": 57,
+      "email_changes_calendar": 25,
+      "cancelled_by_email": 9
+    },
+    "cycle": {
+      "confirmed": 23,
+      "email_changes_calendar": 15,
+      "cancelled_by_email": 9,
+      "email_only": 8
+    }
+  },
+  "record_ids_unique": true
+}

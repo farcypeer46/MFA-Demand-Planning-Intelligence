@@ -1,0 +1,89 @@
+--- a/mfa/planning_outputs/investigations.py
++++ b/mfa/planning_outputs/investigations.py
+@@ -25,7 +25,8 @@
+ from mfa.investigation.arms import FULL_SEQUENCE, gather
+ from mfa.investigation.cards import CardLine, DecisionCard
+ from mfa.investigation.evidence import InvestigationSubmission
+-from mfa.investigation.settings import InvestigationSettings, load_investigation_settings
++from mfa.investigation.history import recheck_recorded
++from mfa.investigation.settings import InvestigationSettings, load_investigation_settings, settings_for
+ from mfa.investigation.tools import InvestigationCase, ToolError, frn_open, run_tool
+ from mfa.investigation.tools_m5 import detect_m5, m5_case, m5_open
+ from mfa.log import get_logger
+@@ -33,6 +34,7 @@
+ log = get_logger(__name__)
+ 
+ PILOT = "docs/phase3_remediation/fix1/pilot1/live_ai_progress.jsonl"
++PILOT_EXPERIMENT = "fix1-pilot1"  # the recording is replayed under the rules it was made with
+ SAMPLING_MANIFEST = "docs/phase3_remediation/sampling_manifest.json"
+ DEMO_CASES = (
+     "FRN-S781-P151-W05",
+@@ -142,6 +144,8 @@
+     ("forecast bias 4wk", "forecast bias, last 4 weeks"),
+     ("noise band abs pct error", "usual size of forecast misses"),
+     ("forecast revision pct", "change between forecast versions"),
++    ("forecast revision abs", "change between forecast versions (units)"),
++    ("forecast revision gap change", "change in distance to sales"),
+     ("oos share baseline", "usual out-of-stock share"),
+     ("oos share change", "change in out-of-stock share"),
+     ("oos share", "out-of-stock share"),
+@@ -420,6 +424,26 @@
+         trace=_trace(calls),
+         model=model,
+         prompt_version=pv,
++    )
++
++
++def _current_or_fallback(
++    con: duckdb.DuckDBPyConnection, s: InvestigationSettings, case: InvestigationCase, row: dict[str, Any]
++) -> InvestigationRecord:
++    """Replay a recorded answer under its historical rules, then check it under the current ones. An answer that
++    fails now is history only: the corrected arm B investigation is shown, marked as a rejected AI output."""
++    old = _replay_recorded(con, settings_for(s, PILOT_EXPERIMENT), case, row)
++    if recheck_recorded(con, s, case, row).currently_verified:
++        return old
++    return to_record(
++        rn.run_deterministic(con, s, case, "B"),
++        exception_id=f"EXC-{case.case_id}",
++        source_type="recorded_fallback",
++        verification="rejected",
++        trace=old.tool_trace,
++        model=str(row["model_requested"]),
++        prompt_version=str(row["prompt_version"]),
++        arm=row["arm"],
+     )
+ 
+ 
+@@ -454,7 +478,7 @@
+                     trace=_deterministic_trace(b),
+                 )
+             )
+-            out += [_replay_recorded(con, s, case, r) for r in rec if r["case_id"] == cid]
++            out += [_current_or_fallback(con, s, case, r) for r in rec if r["case_id"] == cid]
+     finally:
+         con.close()
+     return out
+--- a/tests/planning/test_investigation_integration.py
++++ b/tests/planning/test_investigation_integration.py
+@@ -75,7 +75,7 @@
+     rule = recs["INV-B-FRN-S771-P860-W09"]
+     assert bad.source_type == "recorded_fallback" and bad.verification_status == "rejected"
+     assert bad.recommendation == rule.recommendation and bad.supporting_evidence == rule.supporting_evidence
+-    assert sum(r.source_type == "recorded_ai" for r in recs.values()) == 9
++    assert sum(r.source_type == "recorded_ai" for r in recs.values()) == 3
+     assert not set(iv.DEMO_CASES) & iv.excluded_case_ids(CFG.root)
+ 
+ 
+@@ -84,10 +84,10 @@
+     import json
+ 
+     from mfa.investigation import runner as rn
+-    from mfa.investigation.settings import load_investigation_settings
++    from mfa.investigation.settings import load_investigation_settings, settings_for
+     from mfa.investigation.tools import frn_open
+ 
+-    s = load_investigation_settings(root=CFG.root)
++    s = settings_for(load_investigation_settings(root=CFG.root), iv.PILOT_EXPERIMENT)
+     row = next(json.loads(x) for x in (CFG.root / iv.PILOT).read_text().splitlines() if '"C"' in x)
+     case = rn.find_case(rn.load_frn_cases(s), *iv._case_key(row["case_id"]))
+     con = frn_open(s)

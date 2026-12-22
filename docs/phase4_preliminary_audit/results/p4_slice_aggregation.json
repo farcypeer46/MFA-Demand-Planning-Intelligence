@@ -1,0 +1,89 @@
+{
+  "source_files": [
+    "reports/forecast_by_slice.csv",
+    "reports/forecast_overall.csv"
+  ],
+  "model": "champion",
+  "slice_columns": [
+    "dimension",
+    "value",
+    "model",
+    "wape",
+    "accuracy_pct",
+    "bias",
+    "mape",
+    "mape_excluded",
+    "rows",
+    "volume"
+  ],
+  "has_abs_error_numerator": false,
+  "dimensions": [
+    "abc",
+    "category",
+    "promo_week",
+    "segment",
+    "signal_week",
+    "state",
+    "xyz"
+  ],
+  "n_models_in_sheet": 6,
+  "models_in_sheet": [
+    "champion",
+    "champion_signal",
+    "champion_signal_ml",
+    "lgbm",
+    "planner_proxy",
+    "snaive"
+  ],
+  "slice_rows_for_model": 20,
+  "true_overall": {
+    "wape": 0.24473184220108377,
+    "volume": 22529238.05546218,
+    "rows": 1061117
+  },
+  "sum_over_all_slices": {
+    "volume": 157704666.3882353,
+    "rows": 7427819
+  },
+  "multiple_count_factor": {
+    "volume": 7.0,
+    "rows": 7.0
+  },
+  "per_dimension_totals": {
+    "abc": {
+      "rows": 1061117.0,
+      "volume": 22529238.055462185
+    },
+    "category": {
+      "rows": 1061117.0,
+      "volume": 22529238.055462185
+    },
+    "promo_week": {
+      "rows": 1061117.0,
+      "volume": 22529238.05546219
+    },
+    "segment": {
+      "rows": 1061117.0,
+      "volume": 22529238.055462185
+    },
+    "signal_week": {
+      "rows": 1061117.0,
+      "volume": 22529238.055462185
+    },
+    "state": {
+      "rows": 1061117.0,
+      "volume": 22529238.055462185
+    },
+    "xyz": {
+      "rows": 1061117.0,
+      "volume": 22529238.05546218
+    }
+  },
+  "wape_recomputed": {
+    "unweighted_average_of_slice_wape": 0.309722,
+    "volume_weighted_over_all_slices": 0.244732,
+    "true_pooled": 0.244732,
+    "unweighted_error_pts": 6.5,
+    "weighted_error_pts": -0.0
+  }
+}

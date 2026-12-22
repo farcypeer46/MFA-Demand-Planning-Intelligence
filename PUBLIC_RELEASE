@@ -1,0 +1,1 @@
+This file marks the public release of the Monthly Forecast Assistant (MFA). Tests that need data withheld from it (individual M5 observations, docs/DATA_DISTRIBUTION.md section 6) skip with a stated reason when that data is absent.

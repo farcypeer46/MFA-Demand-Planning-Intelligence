@@ -1,0 +1,163 @@
+{
+ "label": "MEASURED offline. Re-checks of recorded answers are diagnostics, not new AI evaluations.",
+ "replayed": 147,
+ "verifiers": {
+  "fix1-pilot1": {
+   "recorded": {
+    "accepted": 9,
+    "rejected": 1
+   },
+   "verifier_2_1": {
+    "rejected": 7,
+    "accepted": 3
+   },
+   "verifier_2_2": {
+    "rejected": 8,
+    "accepted": 2
+   }
+  },
+  "fix1": {
+   "recorded": {
+    "accepted": 104,
+    "rejected": 15,
+    "repaired": 1
+   },
+   "verifier_2_1": {
+    "rejected": 91,
+    "accepted": 28,
+    "repaired": 1
+   },
+   "verifier_2_2": {
+    "rejected": 95,
+    "accepted": 24,
+    "repaired": 1
+   }
+  },
+  "fix2-pilot1": {
+   "recorded": {
+    "accepted": 6,
+    "rejected": 1
+   },
+   "verifier_2_1": {
+    "accepted": 5,
+    "rejected": 2
+   },
+   "verifier_2_2": {
+    "accepted": 5,
+    "rejected": 2
+   }
+  },
+  "fix3-pilot1": {
+   "recorded": {
+    "accepted": 9,
+    "rejected": 1
+   },
+   "verifier_2_1": {
+    "accepted": 9,
+    "rejected": 1
+   },
+   "verifier_2_2": {
+    "accepted": 8,
+    "rejected": 2
+   }
+  }
+ },
+ "accepted_by_2_1_but_rejected_by_2_2": [
+  {
+   "experiment": "fix1",
+   "case_id": "FRN-S367-P300-W07",
+   "arm": "D",
+   "recorded": "accepted",
+   "verifier_2_1": "accepted",
+   "verifier_2_2": "rejected",
+   "new_failures": [
+    "finding_without_signal: persistent_forecast_bias: the 4-week bias is below the registered size"
+   ]
+  },
+  {
+   "experiment": "fix1",
+   "case_id": "FRN-S432-P119-W07",
+   "arm": "C",
+   "recorded": "accepted",
+   "verifier_2_1": "accepted",
+   "verifier_2_2": "rejected",
+   "new_failures": [
+    "finding_without_signal: persistent_forecast_bias: the 4-week bias is below the registered size"
+   ]
+  },
+  {
+   "experiment": "fix1",
+   "case_id": "FRN-S632-P468-W07",
+   "arm": "D",
+   "recorded": "accepted",
+   "verifier_2_1": "accepted",
+   "verifier_2_2": "rejected",
+   "new_failures": [
+    "finding_without_signal: persistent_forecast_bias: the 4-week bias is below the registered size"
+   ]
+  },
+  {
+   "experiment": "fix1",
+   "case_id": "FRN-S812-P740-W07",
+   "arm": "D",
+   "recorded": "accepted",
+   "verifier_2_1": "accepted",
+   "verifier_2_2": "rejected",
+   "new_failures": [
+    "finding_without_signal: persistent_forecast_bias: the 4-week bias is below the registered size"
+   ]
+  },
+  {
+   "experiment": "fix1-pilot1",
+   "case_id": "FRN-S704-P23-W07",
+   "arm": "D",
+   "recorded": "accepted",
+   "verifier_2_1": "accepted",
+   "verifier_2_2": "rejected",
+   "new_failures": [
+    "finding_without_signal: persistent_forecast_bias: the 4-week bias is below the registered size"
+   ]
+  },
+  {
+   "experiment": "fix3-pilot1",
+   "case_id": "FRN-S704-P23-W07",
+   "arm": "D",
+   "recorded": "accepted",
+   "verifier_2_1": "accepted",
+   "verifier_2_2": "rejected",
+   "new_failures": [
+    "finding_without_signal: promotion_associated_movement: no promotion, discount or change in either"
+   ]
+  }
+ ],
+ "rejected_by_2_1_but_not_by_2_2": [],
+ "frn_deterministic": {
+  "outputs": 120,
+  "identical_to_fix3": 120,
+  "states_2_2": {
+   "accepted": 120
+  },
+  "not_accepted": []
+ },
+ "m5_deterministic": {
+  "outputs": 200,
+  "identical_to_fix3": 200,
+  "states_2_2": {
+   "accepted": 200
+  },
+  "not_accepted": []
+ },
+ "cost_usd": {
+  "label": "ESTIMATED; expected = fix3 pilot mean per case, hard maximum = enforced cost cap for every investigation",
+  "pilot_5_cases": {
+   "expected": 0.04968157,
+   "conservative": 0.1922358541666666,
+   "hard_maximum": 0.25
+  },
+  "registered_60_cases": {
+   "expected": 0.59617884,
+   "conservative": 2.306830249999999,
+   "hard_maximum": 3.0
+  }
+ }
+}

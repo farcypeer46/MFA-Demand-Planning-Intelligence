@@ -1,0 +1,92 @@
+{
+  "experiment_id": "v1",
+  "label": "MEASURED technical reliability (raw AI; fallbacks counted, never credited)",
+  "arms": {
+    "C": {
+      "attempts": 60,
+      "valid_raw_submissions": 0,
+      "accepted": 0,
+      "repaired": 0,
+      "rejected": 0,
+      "no_valid_submission": 60,
+      "fallback_to_B": 60,
+      "acceptance_share_of_attempts": 0.0,
+      "status": {
+        "truncated": 60
+      },
+      "token_limit_failures": 60,
+      "schema_failure_runs": 0,
+      "character_limit_failure_runs": 0,
+      "schema_error_kinds": {},
+      "verification_failure_kinds": {},
+      "unsupported_claims_in_accepted": 0,
+      "free_text_repairs_causal_or_digits": 0,
+      "rationale_chars": {
+        "n": 0,
+        "median": null,
+        "max": null,
+        "over_500": 0
+      },
+      "tool_calls_mean": 0.0,
+      "latency_s": {
+        "median": 9.67129361629486,
+        "p95": 11.566334128379818
+      },
+      "input_tokens_mean": 11787.166666666666,
+      "output_tokens_mean": 2000.0,
+      "cost_usd": {
+        "mean": 0.00197321825,
+        "total": 0.118393095
+      },
+      "rounds_observed": 0,
+      "rounds_with_thinking_blocks": 0,
+      "rounds_with_text_blocks": 0,
+      "truncated_rounds_block_types": {}
+    },
+    "D": {
+      "attempts": 60,
+      "valid_raw_submissions": 0,
+      "accepted": 0,
+      "repaired": 0,
+      "rejected": 0,
+      "no_valid_submission": 60,
+      "fallback_to_B": 60,
+      "acceptance_share_of_attempts": 0.0,
+      "status": {
+        "truncated": 53,
+        "incomplete": 7
+      },
+      "token_limit_failures": 53,
+      "schema_failure_runs": 7,
+      "character_limit_failure_runs": 7,
+      "schema_error_kinds": {
+        "too_long:findings": 1,
+        "string_too_long:rationale": 14
+      },
+      "verification_failure_kinds": {},
+      "unsupported_claims_in_accepted": 0,
+      "free_text_repairs_causal_or_digits": 0,
+      "rationale_chars": {
+        "n": 14,
+        "median": 597.0,
+        "max": 700,
+        "over_500": 14
+      },
+      "tool_calls_mean": 9.066666666666666,
+      "latency_s": {
+        "median": 15.504963159561157,
+        "p95": 20.102318549156188
+      },
+      "input_tokens_mean": 47741.45,
+      "output_tokens_mean": 3525.75,
+      "cost_usd": {
+        "mean": 0.0047733383333333325,
+        "total": 0.28640029999999983
+      },
+      "rounds_observed": 0,
+      "rounds_with_thinking_blocks": 0,
+      "rounds_with_text_blocks": 0,
+      "truncated_rounds_block_types": {}
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "label": "Phase 3 registered live evaluation (eval plan v2.5 section 15)",
+  "started_utc": "2026-12-21T21:08:48.692220+00:00",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "prompt_versions": {
+    "D": "v1",
+    "C": "v1"
+  },
+  "agent_bounds": {
+    "model_primary": "claude-sonnet-5-5",
+    "model_fallback": "claude-haiku-5-5",
+    "effort": "medium",
+    "prompt_version": "v1",
+    "fixed_context_prompt_version": "v1",
+    "max_tool_calls": 12,
+    "max_rounds": 8,
+    "max_output_tokens": 2000,
+    "max_input_tokens": 80000,
+    "per_case_cost_cap_usd": 0.1,
+    "timeout_s": 120.0,
+    "max_consecutive_errors": 3,
+    "adoption_cost_usd": 0.05,
+    "adoption_p95_latency_s": 30.0
+  },
+  "manifest_sha256": "f2b7319f095d9858d5a63a7802e5c275d0a114d158df74e8083dd33d52a83a76",
+  "ledger_total_before_usd": 7.450791000000014,
+  "authorized_increment_usd": 4.0,
+  "ceiling_usd": 11.450791000000013,
+  "global_limit_usd": 17.0,
+  "git_state_at_start": {
+    "revision": "319128fafa4abac7043f0797278df7e0504afd85",
+    "dirty": true,
+    "dirty_paths": [
+      "config/investigation.yaml",
+      ".claude/"
+    ],
+    "available": true
+  },
+  "sessions": [
+    {
+      "started_utc": "2026-12-21T21:08:50.516409+00:00",
+      "limit": 1,
+      "git_state": {
+        "revision": "319128fafa4abac7043f0797278df7e0504afd85",
+        "dirty": true,
+        "dirty_paths": [
+          "config/investigation.yaml",
+          ".claude/"
+        ],
+        "available": true
+      },
+      "ended_utc": "2026-12-21T21:09:31.031762+00:00",
+      "state": "complete",
+      "pairs_recorded_total": 2,
+      "ledger_total_after_usd": 7.457953000000015
+    },
+    {
+      "started_utc": "2026-12-21T21:12:18.416266+00:00",
+      "limit": 0,
+      "git_state": {
+        "revision": "319128fafa4abac7043f0797278df7e0504afd85",
+        "dirty": true,
+        "dirty_paths": [
+          "config/investigation.yaml",
+          "reports/MFA_LLM_Cost_Ledger.csv",
+          ".claude/",
+          "docs/phase3_remediation/live_ai_progress.jsonl",
+          "docs/phase3_remediation/live_ai_run_meta.json"
+        ],
+        "available": true
+      },
+      "ended_utc": "2026-12-21T21:37:46.757824+00:00",
+      "state": "complete",
+      "pairs_recorded_total": 120,
+      "ledger_total_after_usd": 7.855588000000009
+    }
+  ],
+  "model_check": {
+    "id": "claude-haiku-5-5",
+    "checked_utc": "2026-12-21T21:08:50.246421+00:00"
+  },
+  "experiment_spend_usd": 0.40479699999999497
+}

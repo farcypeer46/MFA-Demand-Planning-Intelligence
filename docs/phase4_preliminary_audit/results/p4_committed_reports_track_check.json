@@ -1,0 +1,115 @@
+{
+  "method": "committed reports/ checked against the assertions of tests/integration/test_pipeline.py::test_track_a_and_track_b_outputs_are_separated",
+  "note": "that test runs on a fresh demo-synthetic run, never on these committed files",
+  "revision": "67cd9e9",
+  "n_checks": 10,
+  "n_failed": 10,
+  "checks": [
+    {
+      "assertion": "forecast_overall.csv contains Track A models only",
+      "file": "reports/forecast_overall.csv",
+      "exists": true,
+      "pass": false,
+      "track_b_models_present": [
+        "champion_calendar",
+        "champion_signal",
+        "champion_signal_ml",
+        "lgbm_signal",
+        "planner_proxy"
+      ]
+    },
+    {
+      "assertion": "forecast_by_lag.csv contains Track A models only",
+      "file": "reports/forecast_by_lag.csv",
+      "exists": true,
+      "pass": false,
+      "track_b_models_present": [
+        "champion_signal",
+        "champion_signal_ml",
+        "planner_proxy"
+      ]
+    },
+    {
+      "assertion": "forecast_by_slice.csv contains Track A models only",
+      "file": "reports/forecast_by_slice.csv",
+      "exists": true,
+      "pass": false,
+      "track_b_models_present": [
+        "champion_signal",
+        "champion_signal_ml",
+        "planner_proxy"
+      ]
+    },
+    {
+      "assertion": "forecast_by_block.csv contains Track A models only",
+      "file": "reports/forecast_by_block.csv",
+      "exists": true,
+      "pass": false,
+      "track_b_models_present": [
+        "champion_signal",
+        "champion_signal_ml",
+        "planner_proxy"
+      ]
+    },
+    {
+      "assertion": "'signal_week' is NOT a dimension of forecast_by_slice.csv (Track A file)",
+      "file": "reports/forecast_by_slice.csv",
+      "exists": true,
+      "pass": false,
+      "dimensions_present": [
+        "abc",
+        "category",
+        "promo_week",
+        "segment",
+        "signal_week",
+        "state",
+        "xyz"
+      ]
+    },
+    {
+      "assertion": "forecast_summary.json pass_bars carry track='A_I0_primary' and planner_proxy_i0_wape",
+      "file": "reports/forecast_summary.json",
+      "exists": true,
+      "pass": false,
+      "pass_bars_keys": [
+        "PASS",
+        "beats_planner_proxy",
+        "beats_snaive",
+        "blocks",
+        "blocks_won_vs_snaive",
+        "champion_bias",
+        "champion_wape",
+        "champion_wape_vs_raw_units",
+        "coverage_in_target",
+        "coverage_p10_p90",
+        "planner_proxy_wape",
+        "snaive_wape",
+        "stable"
+      ]
+    },
+    {
+      "assertion": "forecast_overall_trackB_SYNTHETIC.csv exists and every row carries information_label",
+      "file": "reports/forecast_overall_trackB_SYNTHETIC.csv",
+      "exists": false,
+      "pass": false
+    },
+    {
+      "assertion": "forecast_by_slice_trackB_SYNTHETIC.csv exists and every row carries information_label",
+      "file": "reports/forecast_by_slice_trackB_SYNTHETIC.csv",
+      "exists": false,
+      "pass": false
+    },
+    {
+      "assertion": "forecast_fva_trackB_SYNTHETIC.csv exists and every row carries information_label",
+      "file": "reports/forecast_fva_trackB_SYNTHETIC.csv",
+      "exists": false,
+      "pass": false
+    },
+    {
+      "assertion": "forecast_signal_lift.csv exists and every row carries information_label",
+      "file": "reports/forecast_signal_lift.csv",
+      "exists": true,
+      "pass": false
+    }
+  ]
+}

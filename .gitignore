@@ -1,0 +1,38 @@
+data/raw/
+data/processed/
+runs/
+mlruns/
+.env
+.venv/
+__pycache__/
+*.pyc
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store
+*.duckdb
+*.duckdb.wal
+# private demonstration material (never committed)
+docs/demo/
+
+# Phase 3: budget reservation state (runtime only)
+reports/MFA_LLM_Budget_Reservations.json
+reports/MFA_LLM_Budget_Reservations.tmp
+reports/.mfa_llm_budget.lock
+
+# release additions
+.claude/
+.idea/
+.vscode/
+*.log
+*.swp
+.env.*
+!.env.example
+ui/.venv/
+# ui/demo_bundle/ holds the SYNTHETIC public package and is committed in the public release.
+ui/review_package/
+docs/phase3_remediation/blinding_key/
+docs/phase3_remediation/human_eval/
+docs/phase3_remediation/*.xlsx

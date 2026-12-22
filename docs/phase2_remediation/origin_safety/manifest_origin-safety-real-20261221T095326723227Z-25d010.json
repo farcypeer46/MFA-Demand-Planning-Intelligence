@@ -1,0 +1,97 @@
+{
+  "manifest_version": "manifest-v2",
+  "run_id": "origin-safety-real-20261221T095326723227Z-25d010",
+  "kind": "origin-safety-real",
+  "status": "completed",
+  "started_utc": "2026-12-21T09:53:26.723354+00:00",
+  "finished_utc": "2026-12-21T09:56:38.132089+00:00",
+  "release_mode": true,
+  "evidence_class": "release (clean tree)",
+  "git": {
+    "revision": "1f995a103ebd8450cde72ea6c49b88b6ea6ba6ad",
+    "dirty": false,
+    "dirty_paths": [],
+    "available": true
+  },
+  "inputs": {
+    "raw_files": {},
+    "processed_tables_read": {}
+  },
+  "outputs": {
+    "processed_tables_written": {},
+    "files_written": {
+      "docs/phase2_remediation/origin_safety/MFA_Origin_Safety_Real_DEV.md": "289fd647d2e0b93ed9b971e5455ce00aa2e54df0a24960c2d00e33745912a22b",
+      "docs/phase2_remediation/origin_safety/origin_safety_real_dev.json": "ed1c27e59265cb49644e954f61cc1b6b2051001eda671dec08114a92a7d24b2b"
+    }
+  },
+  "table_hash": {
+    "algorithm": "table-hash-v1",
+    "mode": "exact"
+  },
+  "config": {
+    "parsed_sha256": "6cdb20f2058c4d0f43f4710c98bc823b2ce19b4643da6e59c973fa0b4b5f3e50",
+    "files": {
+      "context.yaml": "ad8fd2245e1add7a466ff7c9b893b7f0d3774e96dade617f482dafe0bc72d2f4",
+      "planning_model.yaml": "0dfd88c76af53343d10cf6d000efaff6cca21156979c1e83ae7e526453ecce1f",
+      "policy.yaml": "ac256e857fa304c35e40c23ca1b394f1b506f054553f2ac0b050a8bb73230a3c",
+      "settings.yaml": "128833bed0bd4988a93f4592eb0d2df5b20a80b20476cf83ca0c3958f040a5bc"
+    }
+  },
+  "evaluation_plans": {
+    "v1": {
+      "file": "docs/MFA_Evaluation_Plan_PreRegistered.md",
+      "version": "v1.7",
+      "sha256": "38780d24890095cebf7dd6420414e59c9bc20df6455f24ea926fcacc2c5cd1b7"
+    },
+    "v2": {
+      "file": "docs/MFA_Evaluation_Plan_v2_Revised.md",
+      "version": "v2.4",
+      "sha256": "c84f4535f0ee679f825af74a9dd31b6d643b12d47cada06dd41c538d98a9eeef"
+    },
+    "active": "v2"
+  },
+  "environment": {
+    "python": "3.11.15",
+    "python_implementation": "CPython",
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "architecture": "arm64",
+    "uv_lock_sha256": "b64a9216e411279c8e54fa207fe0fa18e3ec9cd461b8c1783c521e707deefd9a",
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "duckdb": "2.0.1",
+      "pandera": "0.37.1",
+      "pydantic": "2.14.4",
+      "lightgbm": "4.7.0",
+      "statsforecast": "2.1.1",
+      "anthropic": "2.23.0",
+      "openpyxl": "3.1.5",
+      "sqlglot": "30.41.0"
+    }
+  },
+  "seeds": {
+    "settings.seed": 42
+  },
+  "ai": {
+    "used": [],
+    "configured": {
+      "models": {
+        "signal": "claude-haiku-5-5",
+        "rootcause": "claude-sonnet-5-5",
+        "email_generator": "claude-opus-5-5"
+      },
+      "prompt_versions": {
+        "signal": "v1",
+        "rootcause": "v2"
+      }
+    }
+  },
+  "input_note": "truncated development raw read (ADR-020): day columns to d_1848, prices to wm_yr_wk 11603",
+  "unexpected_differences_total": 0,
+  "origins": [
+    240,
+    248,
+    256,
+    263
+  ]
+}

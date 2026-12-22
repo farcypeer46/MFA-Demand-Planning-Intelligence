@@ -1,0 +1,38 @@
+--- a/tests/planning/test_business_scenarios.py
++++ b/tests/planning/test_business_scenarios.py
+@@ -1201,7 +1201,8 @@
+     assert "at most 2" in text and "not evaluated this cycle" in text
+     assert not limitations([vars(c) for c in rule_checks(CFG, DataFacts(6, 1612, 8, 9, 13), 3, 5)])
+     stored = plan.cycle()["context"]["rule_checks"]
+-    assert any(c["rule"] == "Comparison with other regions" and c["status"] == "limited" for c in stored)
++    # Phase 3 fix3 and later: M5 needs two other regions and has two, so the stored check is met, not "limited"
++    assert any(c["rule"] == "Comparison with other regions" and c["status"] == "ok" for c in stored)
+     st = plan.cfg.settings
+     bad = st.model_copy(
+         update={"monitoring": st.monitoring.model_copy(update={"tracking_signal_alert": 13.0})}
+--- a/docs/phase4_remediation/business_rule_matrix.yaml
++++ b/docs/phase4_remediation/business_rule_matrix.yaml
+@@ -348,10 +348,10 @@
+   inputs: The same item in comparable stores or states, same week
+   evidence: Number of peers and how they moved
+   assumptions: Peers face similar conditions
+-  calculation: At least three peers (Phase 3 rule in this checkout)
+-  config: {investigation.exceptions.peer_min: 3, investigation.exceptions.widespread_min_stores: 5}
+-  threshold_origin: Registered for FreshRetailNet; owner Phase 3
+-  eligibility: FreshRetailNet; M5 has two other states at most, so the rule can never be met
++  calculation: At least three stores in FreshRetailNet; two other regions in M5, as limited support only
++  config: {investigation.exceptions.peer_min: 3, investigation.m5.peer_min_regions: 2, investigation.exceptions.widespread_min_stores: 5}
++  threshold_origin: Registered per dataset (M5 amendment in docs/phase3_fix3); owner Phase 3
++  eligibility: FreshRetailNet stores; M5 products listed and priced in both other states that week
+   missing_data: Shown as unavailable, never as "the forecast is right"
+   contradictory: Mixed peers support neither statement
+   expected: No local or shared statement without peers
+@@ -360,7 +360,7 @@
+   audit: Rule check stored with the cycle
+   implementation: mfa/planning_outputs/feasibility.py
+   tests: [test_s07, test_s08, test_s09, test_s10]
+-  limitations: The M5 two-region rule exists on the unmerged Phase 3 branch (fix3)
++  limitations: Two regions never justify a conclusion on their own
+ - id: BR-18
+   name: Recorded AI answers
+   class: [A, D]

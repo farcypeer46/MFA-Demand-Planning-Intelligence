@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.1",
+  "run_id": "cycle-20261222T123606213013Z-c88c35",
+  "source_commit": "44934e77b2003c0d9ee9c33f7c49eda0722c8185",
+  "generated_at": "2026-12-22T12:36:39.605985+00:00",
+  "data_as_of": "2014-03-29",
+  "datasets": [
+    "SYNTHETIC",
+    "FRN"
+  ],
+  "live_ai": false,
+  "files": {
+    "overview.json": {
+      "sha256": "0ac322036af1f20b7f59c2a0604779bd08499ecf51f84ebf6868bdfd0d8381c1",
+      "rows": 1
+    },
+    "exceptions.csv": {
+      "sha256": "4e19726e7ae525376403ee8fa3836c8a240723c9b85a44bde5a6d9d7a9fa0702",
+      "rows": 55
+    },
+    "forecast_history.csv": {
+      "sha256": "1eeb1b6517e1142e2424172076cb0886969de08194778dcee6a29d38ab0929b3",
+      "rows": 2786
+    },
+    "decisions.csv": {
+      "sha256": "f02db8062cbdfec5ec9934764c6a4c67a079c477214d55c5e70e9f68a8bdb29c",
+      "rows": 0
+    },
+    "investigation_history.csv": {
+      "sha256": "ebe1badea28ea1982456c2d452298fa1c5a28246396b2ff86482e870819124ae",
+      "rows": 36
+    },
+    "decision_history.csv": {
+      "sha256": "8c859af26107a2e73394e8b3b2a63af358c1b2da6d868b266913036fd74116db",
+      "rows": 0
+    },
+    "review_history.csv": {
+      "sha256": "d9449404aaf8ffcd771510b2344b7a4e2473995b23b30e217c5964cce549b153",
+      "rows": 0
+    },
+    "investigations.json": {
+      "sha256": "b506575677f245c54a7fc978f196f87dd61143e6998af6763327281c0e6797b0",
+      "rows": 61
+    },
+    "definitions.json": {
+      "sha256": "b0c31fe638d5f0225c9460804bea2409d4edbbb2801ec5aba843ac7ea17f2cdc",
+      "rows": 69
+    }
+  },
+  "package": {
+    "built_at": "2026-12-22T13:47:57+00:00",
+    "built_from_run_id": "cycle-20261222T123606213013Z-c88c35",
+    "removed_fields": [
+      "planning_workbook"
+    ],
+    "sanitized": true,
+    "approved_for_public_use": false,
+    "synthetic": true
+  }
+}

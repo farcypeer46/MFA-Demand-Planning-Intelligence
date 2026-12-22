@@ -1,0 +1,23 @@
+repos:
+  - repo: local
+    hooks:
+      - id: ruff
+        name: ruff (lint)
+        entry: uv run ruff check --fix
+        language: system
+        types: [python]
+      - id: ruff-format
+        name: ruff (format)
+        entry: uv run ruff format
+        language: system
+        types: [python]
+      - id: mypy
+        name: mypy (strict on mfa/)
+        entry: uv run mypy mfa
+        language: system
+        pass_filenames: false
+        files: ^mfa/
+      - id: block-secrets-and-raw-data
+        name: block .env, data/raw and large files
+        entry: bash -c 'for f in "$@"; do case "$f" in .env|*/.env|data/raw/*|*.duckdb) echo "blocked: $f"; exit 1;; esac; if [ -f "$f" ] && [ $(wc -c <"$f") -gt 5000000 ]; then echo "blocked large file: $f"; exit 1; fi; done' --
+        language: system

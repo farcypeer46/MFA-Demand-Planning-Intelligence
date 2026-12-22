@@ -1,0 +1,167 @@
+{
+  "manifest_version": "manifest-v2",
+  "run_id": "phase2-dev-20261221T094157629101Z-91c571",
+  "kind": "phase2-dev",
+  "status": "completed",
+  "started_utc": "2026-12-21T09:41:57.629228+00:00",
+  "finished_utc": "2026-12-21T09:52:31.616827+00:00",
+  "release_mode": true,
+  "evidence_class": "release (clean tree)",
+  "git": {
+    "revision": "7d7bbc14afeafe542b491236fd5e421a81c815f9",
+    "dirty": false,
+    "dirty_paths": [],
+    "available": true
+  },
+  "inputs": {
+    "raw_files": {},
+    "processed_tables_read": {
+      "sales_weekly": "e79ae4dcdef1dad29cca7449e17fafffac9b5877ddb710654c4032db2ddb0e07",
+      "calendar_weekly": "cad83b0d2d3ca53937c96c2e249a9a2463e9414286cde5a91cd1368574e7c5d1",
+      "availability_runs": "59778e109217b87dd00643cd9eddb2a4c097d04d0235157224c6002ac3f38d59",
+      "availability_run_weeks": "d04675b9259319d328e8d2876cecfe187229f1d17c202852a887f9dd38313a0e",
+      "price_episodes": "53e78359c2ae7ca890c89fa54bf762a1afac102c435d16232f61619fe498c488",
+      "dev_window_meta": "95dd8a6131a6bfd6a78b03900c72cc47110233f823f46391811ccf18f244460f",
+      "promo_events": "f881f04cc84084b054d7912824df90618a15942cded3469a4b19ef8038e0b0ed"
+    }
+  },
+  "outputs": {
+    "processed_tables_written": {},
+    "files_written": {
+      "docs/phase2_remediation/results/cohort_reconciliation.csv": "e17b18810c9aeadafe6520e613774e3c1f9a9095f8f46cea7bc056141a61b19b",
+      "docs/phase2_remediation/results/E6_E7_views_pos_primary.csv": "faa254938df3e93aa0e81e74b8cc2d2f1a4b9fb4d6cd401798670d659a5e08f2",
+      "docs/phase2_remediation/results/E10_views_est_secondary_dev_end_vintage.csv": "5b50235a9841b4aa6927a67fcdd49a7ae87d0ddadbf094b54d8ced12904a7272",
+      "docs/phase2_remediation/results/E11_views_pos_excluding_stockout_weeks.csv": "76a3be1577ae1ab7040b691fbb3bb139e28b5133ec6f474bce377d689fbefb2c",
+      "docs/phase2_remediation/results/E11_removed_cells.json": "535305ffd8d1ab0cb3d2dc1eaf41ef8cf789aaa1b42435a999779f268e5a20f6",
+      "docs/phase2_remediation/results/scaled_errors_rmsse_mase.csv": "959a269503cbca280eedb303ce64f4afbf24e840a0efd523f73fff7bf695c3a6",
+      "docs/phase2_remediation/results/E8_pass_criteria.json": "8725faac422cf5c6961c015ffb427204ebefa5a5abb875cd0b2a79f2392c8aac",
+      "docs/phase2_remediation/results/E8_champion_choices.json": "168bff30b55d4bd34e8eeea979d7cf74ff6abebe78b55749dcc9033d03c2f63f",
+      "docs/phase2_remediation/results/E8_selection_log.csv": "788ec5d722dd7439812f88080ad0e63ee75820d81b14e3788ca4c6c1fe982d86",
+      "docs/phase2_remediation/results/E8_fva_track_a.csv": "2a00a7ef622c24abf27d40f994ca814471cb96662a3a9d1cc7e3ceacef0c3086",
+      "docs/phase2_remediation/results/E2_E3_E5_challenger_rule.json": "ab4af0e6332f3875fe995b954d3a5dee79bb06db4956cdb4cecfd09cb02122d5",
+      "docs/phase2_remediation/results/E9_intervals.csv": "4b72841035ae468bcefdbae0d3127795b8685e5fb9b4fcf4a064fea2a7507e76",
+      "docs/phase2_remediation/results/E9_calibration_by_block.csv": "4d92c049e8d1488b51644f97cb454f46a1c962106ae8965f3a7ef3256133012a",
+      "docs/phase2_remediation/results/E9_final_offsets_c263.json": "d37eaeac5caffba0930d6763a3f5e3caad93ee043399dee59732cf0b8d94f3ac",
+      "docs/phase2_remediation/results/E13_npi_analogue.json": "4d9e59084f89695a728c6878ffe6cf20f800486a7e3b7b4d306aca78ac7b90c1",
+      "docs/phase2_remediation/results/E14_bootstrap_family.csv": "6997c2b8264d211e6e1b8a9e47e55c0606fbe1145f62868e7988a4027e5f29d6",
+      "docs/phase2_remediation/results/TB_track_b_SYNTHETIC_ADVANCE_INFORMATION.csv": "c840a40bfadff603b24d53423d49b140d88b54dfbae178f7b6e0747bd863acfc",
+      "docs/phase2_remediation/results/where_it_fails_series.csv": "5eadf256950f331ed90ab440975dfa9527b9d7b9c5936ff92042e322364e6f87",
+      "docs/phase2_remediation/results/where_it_fails_slices.csv": "4967afce80e51546fd0dbf18ac29b9968edc573ecce4a360e2354b34d5ef42d4",
+      "docs/phase2_remediation/results/weighting_concentration_exploratory.json": "684a72b0fd4e3e22605e02b9c804b8e733201cc184543d7ef4b3c40d4808cfba",
+      "docs/phase2_remediation/results/feature_importance_lgbm_gain.csv": "47a22f863767c409fb1f966797fa6b5a45ba68bfb92853f2ca17d293fc4d2165",
+      "docs/phase2_remediation/results/E12_stockout_run_sensitivity.csv": "e29fdc98a69008c2060b69450eee1390cc9ea718c9a9c08c9f15aa7c8a42aa10",
+      "docs/phase2_remediation/results/E15_inventory_grid_SIMULATED.csv": "f62ebaa9882440c7f007e7b0b233f7125673cb3584d17fc68c1758dd0df37f6d",
+      "docs/phase2_remediation/results/E15_inventory_matched_SIMULATED.csv": "8a265390afbdc44e9d49003b245916d7dac54e031568da47c0e6500cc2e04e4c",
+      "docs/phase2_remediation/results/E15_inventory_sensitivity_SIMULATED.csv": "b4774d698e5ef2d61f37996b66a9c82415f023796d71e7bc5dfae6a76e3dd217",
+      "docs/phase2_remediation/results/E15_inventory_ledger_champion_aggregate_SIMULATED.csv": "fcea7769eb07c14d7108211877c435c5226a8397622e673a4fb9fb51bbbc13fa",
+      "docs/phase2_remediation/results/E15_inventory_ledger_one_series_SIMULATED.csv": "f6cea2fa9ecaee56b020af0efb3acc6556cb1ea02567c9d74530a238b2a5f0f7",
+      "docs/phase2_remediation/results/phase2_dev_summary.json": "23428a92c7495e97c4a69380e65dd5385bb31d4491a1e4236c46c062d34712ea"
+    }
+  },
+  "table_hash": {
+    "algorithm": "table-hash-v1",
+    "mode": "exact"
+  },
+  "config": {
+    "parsed_sha256": "19d1e6a05c8fd43647dd9e3fb31bd5cc2395800f6de5d15c9d8a0a5d63cea27b",
+    "files": {
+      "context.yaml": "ad8fd2245e1add7a466ff7c9b893b7f0d3774e96dade617f482dafe0bc72d2f4",
+      "planning_model.yaml": "0dfd88c76af53343d10cf6d000efaff6cca21156979c1e83ae7e526453ecce1f",
+      "policy.yaml": "ac256e857fa304c35e40c23ca1b394f1b506f054553f2ac0b050a8bb73230a3c",
+      "settings.yaml": "128833bed0bd4988a93f4592eb0d2df5b20a80b20476cf83ca0c3958f040a5bc"
+    }
+  },
+  "evaluation_plans": {
+    "v1": {
+      "file": "docs/MFA_Evaluation_Plan_PreRegistered.md",
+      "version": "v1.7",
+      "sha256": "38780d24890095cebf7dd6420414e59c9bc20df6455f24ea926fcacc2c5cd1b7"
+    },
+    "v2": {
+      "file": "docs/MFA_Evaluation_Plan_v2_Revised.md",
+      "version": "v2.4",
+      "sha256": "c84f4535f0ee679f825af74a9dd31b6d643b12d47cada06dd41c538d98a9eeef"
+    },
+    "active": "v2"
+  },
+  "environment": {
+    "python": "3.11.15",
+    "python_implementation": "CPython",
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "architecture": "arm64",
+    "uv_lock_sha256": "b64a9216e411279c8e54fa207fe0fa18e3ec9cd461b8c1783c521e707deefd9a",
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "duckdb": "2.0.1",
+      "pandera": "0.37.1",
+      "pydantic": "2.14.4",
+      "lightgbm": "4.7.0",
+      "statsforecast": "2.1.1",
+      "anthropic": "2.23.0",
+      "openpyxl": "3.1.5",
+      "sqlglot": "30.41.0"
+    }
+  },
+  "seeds": {
+    "settings.seed": 42,
+    "lightgbm": 42,
+    "bootstrap": 42
+  },
+  "ai": {
+    "used": [],
+    "configured": {
+      "models": {
+        "signal": "claude-haiku-5-5",
+        "rootcause": "claude-sonnet-5-5",
+        "email_generator": "claude-opus-5-5"
+      },
+      "prompt_versions": {
+        "signal": "v1",
+        "rootcause": "v2"
+      }
+    }
+  },
+  "phase2_dev": {
+    "scored_cells": 1102508,
+    "fit_counts": {
+      "lgbm": 18,
+      "lgbm_est": 4,
+      "lgbm_avail": 4,
+      "lgbm_median": 4,
+      "lgbm_promo_scenario": 6
+    },
+    "runtime_s": 634.0,
+    "peak_memory_gb": 2.94,
+    "output_files": [
+      "cohort_reconciliation.csv",
+      "E6_E7_views_pos_primary.csv",
+      "E10_views_est_secondary_dev_end_vintage.csv",
+      "E11_views_pos_excluding_stockout_weeks.csv",
+      "E11_removed_cells.json",
+      "scaled_errors_rmsse_mase.csv",
+      "E8_pass_criteria.json",
+      "E8_champion_choices.json",
+      "E8_selection_log.csv",
+      "E8_fva_track_a.csv",
+      "E2_E3_E5_challenger_rule.json",
+      "E9_intervals.csv",
+      "E9_calibration_by_block.csv",
+      "E9_final_offsets_c263.json",
+      "E13_npi_analogue.json",
+      "E14_bootstrap_family.csv",
+      "TB_track_b_SYNTHETIC_ADVANCE_INFORMATION.csv",
+      "where_it_fails_series.csv",
+      "where_it_fails_slices.csv",
+      "weighting_concentration_exploratory.json",
+      "feature_importance_lgbm_gain.csv",
+      "E12_stockout_run_sensitivity.csv",
+      "E15_inventory_grid_SIMULATED.csv",
+      "E15_inventory_matched_SIMULATED.csv",
+      "E15_inventory_sensitivity_SIMULATED.csv",
+      "E15_inventory_ledger_champion_aggregate_SIMULATED.csv",
+      "E15_inventory_ledger_one_series_SIMULATED.csv",
+      "phase2_dev_summary.json"
+    ]
+  }
+}

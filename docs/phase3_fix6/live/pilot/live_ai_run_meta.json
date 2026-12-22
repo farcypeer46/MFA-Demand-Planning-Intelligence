@@ -1,0 +1,83 @@
+{
+  "label": "Phase 3 final pilot (fresh development cases, fix6 rules)",
+  "experiment_id": "fix6-pilot",
+  "started_utc": "2026-12-22T02:50:27.085124+00:00",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "prompt_versions": {
+    "D": "v7",
+    "C": "v7"
+  },
+  "prompt_file_sha256": {
+    "D": "cbbe77dc4324cddf157a737e758249c97f7d49f7f5a7e10c8a6a3970a8751e19",
+    "C": "b883b589db510893465105d36656a5d7fc336d74fae36b55bd715b1b6cf4ab22"
+  },
+  "agent_bounds": {
+    "model_primary": "claude-sonnet-5-5",
+    "model_fallback": "claude-haiku-5-5",
+    "effort": "medium",
+    "prompt_version": "v7",
+    "fixed_context_prompt_version": "v7",
+    "max_tool_calls": 12,
+    "max_rounds": 8,
+    "max_output_tokens": 8192,
+    "max_input_tokens": 80000,
+    "per_case_cost_cap_usd": 0.025,
+    "timeout_s": 120.0,
+    "max_consecutive_errors": 3,
+    "adoption_cost_usd": 0.05,
+    "adoption_p95_latency_s": 30.0,
+    "rationale_guidance": "Plain words, no digits, no causal claims. Aim for 250-350 characters; hard maximum 500."
+  },
+  "manifest_sha256": "f2b7319f095d9858d5a63a7802e5c275d0a114d158df74e8083dd33d52a83a76",
+  "ledger_total_before_usd": 8.50291200000001,
+  "authorized_increment_usd": 0.25,
+  "ceiling_usd": 8.75291200000001,
+  "authorization_ceiling_usd": 8.76165,
+  "global_limit_usd": 17.0,
+  "git_state_at_start": {
+    "revision": "1243065fabe99a5645612d7e7b8dac3a4e26a20c",
+    "dirty": true,
+    "dirty_paths": [
+      "config/investigation.yaml",
+      "reports/MFA_LLM_Cost_Ledger.csv",
+      "docs/phase3_fix6/live/"
+    ],
+    "available": true
+  },
+  "sessions": [
+    {
+      "started_utc": "2026-12-22T02:50:28.473510+00:00",
+      "limit": 0,
+      "git_state": {
+        "revision": "1243065fabe99a5645612d7e7b8dac3a4e26a20c",
+        "dirty": true,
+        "dirty_paths": [
+          "config/investigation.yaml",
+          "reports/MFA_LLM_Cost_Ledger.csv",
+          "docs/phase3_fix6/live/"
+        ],
+        "available": true
+      },
+      "ended_utc": "2026-12-22T02:53:56.566768+00:00",
+      "state": "complete",
+      "pairs_recorded_total": 10,
+      "ledger_total_after_usd": 8.551926000000009,
+      "possibly_billed_without_usage_report_usd": 0.0
+    }
+  ],
+  "cases": [
+    "FRN-S550-P291-W06",
+    "FRN-S557-P374-W06",
+    "FRN-S709-P456-W04",
+    "FRN-S890-P18-W05",
+    "FRN-S733-P559-W06"
+  ],
+  "description": "development diagnostics only; previously inspected cases",
+  "reveal_outcomes": false,
+  "model_check": {
+    "id": "claude-haiku-5-5",
+    "checked_utc": "2026-12-22T02:50:28.337538+00:00"
+  },
+  "experiment_spend_usd": 0.04901399999999967
+}

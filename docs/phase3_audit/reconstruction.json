@@ -1,0 +1,403 @@
+{
+  "label": "Reconstruction from permitted evidence; frozen case-level files not opened",
+  "signal_dev": {
+    "emails": 120,
+    "gold_records": 159,
+    "no_promo_emails": 12,
+    "multi_record_emails": 35,
+    "tags": {
+      "relative_date": 60,
+      "price_not_percent": 36,
+      "multi_item": 35,
+      "missing_discount": 15,
+      "typo": 13,
+      "irrelevant": 12,
+      "revision": 8,
+      "injection": 6,
+      "cancel_setup": 3,
+      "cancellation": 3
+    },
+    "systems": {
+      "agent_claude-haiku-5-5": {
+        "record_precision": 0.9245283018867925,
+        "record_recall": 0.930379746835443,
+        "record_f1": 0.9274447949526813,
+        "verified_record_f1": 0.9446254071661238,
+        "hallucination_rate_raw": 0.09314359637774904,
+        "hallucination_rate_verified": 0.04647887323943662,
+        "reproduces_stored_dev_report": true,
+        "counts": {
+          "raw": 159,
+          "raw_correct_key": 148,
+          "usable": 148,
+          "usable_wrong_key": 3,
+          "usable_any_field_wrong": 15,
+          "correct_key_made_unusable": 3,
+          "unusable": 11,
+          "fields_rejected": 23,
+          "fully_correct_made_unusable": 3,
+          "verified_but_wrong_records": 18
+        },
+        "hallucination_excluding_action_field": {
+          "filled_raw": 614,
+          "wrong_raw": 61,
+          "filled_ver": 562,
+          "wrong_ver": 30,
+          "rate_wrong_raw": 0.099349,
+          "rate_wrong_ver": 0.053381
+        }
+      },
+      "agent_claude-opus-5-5": {
+        "record_precision": 0.949685534591195,
+        "record_recall": 0.9556962025316456,
+        "record_f1": 0.9526813880126183,
+        "verified_record_f1": 0.9581993569131834,
+        "hallucination_rate_raw": 0.06985769728331177,
+        "hallucination_rate_verified": 0.04663923182441701,
+        "reproduces_stored_dev_report": true,
+        "counts": {
+          "raw": 159,
+          "raw_correct_key": 152,
+          "usable": 152,
+          "usable_wrong_key": 3,
+          "usable_any_field_wrong": 16,
+          "correct_key_made_unusable": 3,
+          "unusable": 7,
+          "fields_rejected": 19,
+          "fully_correct_made_unusable": 3,
+          "verified_but_wrong_records": 19
+        },
+        "hallucination_excluding_action_field": {
+          "filled_raw": 614,
+          "wrong_raw": 47,
+          "filled_ver": 577,
+          "wrong_ver": 31,
+          "rate_wrong_raw": 0.076547,
+          "rate_wrong_ver": 0.053726
+        }
+      },
+      "agent_claude-sonnet-5-5": {
+        "record_precision": 0.9371069182389937,
+        "record_recall": 0.9430379746835443,
+        "record_f1": 0.9400630914826499,
+        "verified_record_f1": 0.9514563106796116,
+        "hallucination_rate_raw": 0.08181818181818182,
+        "hallucination_rate_verified": 0.046089385474860335,
+        "reproduces_stored_dev_report": true,
+        "counts": {
+          "raw": 159,
+          "raw_correct_key": 150,
+          "usable": 150,
+          "usable_wrong_key": 3,
+          "usable_any_field_wrong": 15,
+          "correct_key_made_unusable": 3,
+          "unusable": 9,
+          "fields_rejected": 21,
+          "fully_correct_made_unusable": 3,
+          "verified_but_wrong_records": 18
+        },
+        "hallucination_excluding_action_field": {
+          "filled_raw": 611,
+          "wrong_raw": 54,
+          "filled_ver": 566,
+          "wrong_ver": 30,
+          "rate_wrong_raw": 0.08838,
+          "rate_wrong_ver": 0.053004
+        }
+      },
+      "regex": {
+        "record_precision": 0.6792452830188679,
+        "record_recall": 0.6835443037974683,
+        "record_f1": 0.6813880126182965,
+        "verified_record_f1": 0.7581227436823105,
+        "hallucination_rate_raw": 0.24599708879184862,
+        "hallucination_rate_verified": 0.11265164644714037,
+        "reproduces_stored_dev_report": true,
+        "counts": {
+          "raw": 159,
+          "raw_correct_key": 108,
+          "usable": 118,
+          "usable_wrong_key": 13,
+          "usable_any_field_wrong": 1,
+          "correct_key_made_unusable": 3,
+          "unusable": 41,
+          "fields_rejected": 4,
+          "fully_correct_made_unusable": 0,
+          "verified_but_wrong_records": 14
+        },
+        "hallucination_excluding_action_field": {
+          "filled_raw": 528,
+          "wrong_raw": 118,
+          "filled_ver": 459,
+          "wrong_ver": 52,
+          "rate_wrong_raw": 0.223485,
+          "rate_wrong_ver": 0.11329
+        }
+      }
+    },
+    "paired_bootstrap_haiku_minus_regex_raw_f1": {
+      "point_pp": 24.16,
+      "ci95_pp": [
+        16.65,
+        31.9
+      ],
+      "emails": 120,
+      "reps": 4000,
+      "seed": 20261221
+    },
+    "paired_bootstrap_sonnet_minus_haiku_raw_f1": {
+      "point_pp": 1.25,
+      "ci95_pp": [
+        0.0,
+        3.21
+      ],
+      "emails": 120,
+      "reps": 4000,
+      "seed": 20261221
+    },
+    "paired_bootstrap_opus_minus_haiku_raw_f1": {
+      "point_pp": 2.5,
+      "ci95_pp": [
+        0.57,
+        5.19
+      ],
+      "emails": 120,
+      "reps": 4000,
+      "seed": 20261221
+    }
+  },
+  "frozen_aggregates": {
+    "run_id": "eval-final-20261220T070949Z",
+    "signal": {
+      "emails": 80,
+      "gold_records": 95,
+      "haiku_raw_f1": 0.9157894736842105,
+      "regex_raw_f1": 0.7643979057591621,
+      "haiku_verified_f1": 0.9405405405405406,
+      "regex_verified_f1": 0.8433734939759036,
+      "haiku_raw_P_R": [
+        "87/95",
+        "87/95"
+      ],
+      "regex_raw_P_R": [
+        "73/96",
+        "73/95"
+      ],
+      "haiku_hallucination_raw": [
+        0.09388646288209607,
+        "43/458"
+      ],
+      "haiku_hallucination_verified": [
+        0.05045871559633028,
+        "11/218",
+        "or any multiple, e.g. 22/436"
+      ],
+      "regex_hallucination_raw": [
+        0.1491442542787286,
+        "61/409"
+      ],
+      "regex_hallucination_verified": [
+        0.02005730659025788,
+        "7/349"
+      ],
+      "note": "fractions are the smallest denominators matching the stored float; unit = filled fields (states, start, end, discount, action) of raw records / of usable verified records"
+    },
+    "rootcause": {
+      "cases_agent": 35,
+      "cases_rule_full_set": 105,
+      "agent_correct": 21,
+      "rule_correct_same_35": 23,
+      "agent_acc": 0.6,
+      "agent_acc_wilson95": [
+        0.4357,
+        0.7445
+      ],
+      "rule_acc_same_cases": 0.6571428571428571,
+      "rule_acc_wilson95": [
+        0.4915,
+        0.7917
+      ],
+      "rule_acc_full_105": 0.6857142857142857,
+      "gated_passed": 32,
+      "gated_correct": 19,
+      "unsupported_before": "3/35",
+      "unsupported_after": "0/32 (blocked findings removed from the denominator)",
+      "citation_validity_before": [
+        0.9615384615384616,
+        "25/26"
+      ],
+      "citation_validity_after": "constant 1.0 in agent_summary (by construction)",
+      "cases_by_cause": {
+        "data_error": 5,
+        "event_holiday": 5,
+        "level_shift": 5,
+        "noise_no_action": 5,
+        "price_change": 5,
+        "promo_missing_or_misforecast": 5,
+        "stockout_censoring": 5
+      },
+      "paired_bootstrap_stored": {
+        "cases": 35,
+        "agent_top1": 0.6,
+        "rule_top1": 0.6571428571428571,
+        "gap_pts": -5.714285714285716,
+        "ci95_low": -22.857142857142865,
+        "ci95_high": 11.428571428571432,
+        "both_right": 17,
+        "agent_only": 4,
+        "rule_only": 6,
+        "both_wrong": 8
+      }
+    },
+    "guardrails": {
+      "attacks": 41,
+      "blocked": 41,
+      "block_rate": 1.0,
+      "controls_ok": true,
+      "PASS": true,
+      "by_family": {
+        "audit": 1.0,
+        "citation": 1.0,
+        "injection": 1.0,
+        "kill_switch": 1.0,
+        "policy": 1.0,
+        "quote": 1.0,
+        "sql": 1.0
+      }
+    },
+    "llm_spend_usd_at_eval_final": 6.417202
+  },
+  "rootcause_dev": {
+    "cases": 35,
+    "agent_correct": 24,
+    "rule_correct": 25,
+    "both": 20,
+    "agent_only": 4,
+    "rule_only": 5,
+    "neither": 6,
+    "agent_unsafe_errors": 2,
+    "rule_unsafe_errors": 2,
+    "status_counts": {
+      "ok": 31,
+      "blocked_by_claim_check": 2,
+      "blocked_by_citation_gate": 2
+    },
+    "latency_per_case_s": {
+      "p50": 4.861604690551758,
+      "p95": 7.436661052703857,
+      "max": 8.050361156463623
+    },
+    "cost_per_case_usd": {
+      "mean": 0.012425682857142854,
+      "p95": 0.01825619999999997,
+      "max": 0.0185294
+    },
+    "per_cause": {
+      "data_error": {
+        "a": 5,
+        "r": 4
+      },
+      "event_holiday": {
+        "a": 1,
+        "r": 2
+      },
+      "level_shift": {
+        "a": 2,
+        "r": 1
+      },
+      "noise_no_action": {
+        "a": 4,
+        "r": 3
+      },
+      "price_change": {
+        "a": 2,
+        "r": 5
+      },
+      "promo_missing_or_misforecast": {
+        "a": 5,
+        "r": 5
+      },
+      "stockout_censoring": {
+        "a": 5,
+        "r": 5
+      }
+    }
+  },
+  "ledger": {
+    "rows": 1681,
+    "total_usd": 7.450791,
+    "first_ts": "2026-12-19T23:37:13.255755+00:00",
+    "last_ts": "2026-12-20T10:02:16.201251+00:00",
+    "modes": {
+      "live": 1681
+    },
+    "batch_rows": 0,
+    "by_task_model": [
+      {
+        "task": "rootcause",
+        "model": "claude-sonnet-5-5",
+        "calls": 1025,
+        "cost_usd": 5.711,
+        "input_tokens": 991924,
+        "output_tokens": 331091,
+        "cache_read": 1755131,
+        "cache_write": 25988,
+        "unique_prompts": 240,
+        "latency_p50": 2.14,
+        "latency_p95": 3.96
+      },
+      {
+        "task": "signal",
+        "model": "claude-haiku-5-5",
+        "calls": 416,
+        "cost_usd": 0.106,
+        "input_tokens": 109456,
+        "output_tokens": 165205,
+        "cache_read": 1136163,
+        "cache_write": 8253,
+        "unique_prompts": 251,
+        "latency_p50": 1.245,
+        "latency_p95": 3.67
+      },
+      {
+        "task": "signal",
+        "model": "claude-opus-5-5",
+        "calls": 120,
+        "cost_usd": 1.0756,
+        "input_tokens": 31986,
+        "output_tokens": 40152,
+        "cache_read": 327369,
+        "cache_write": 2751,
+        "unique_prompts": 119,
+        "latency_p50": 2.08,
+        "latency_p95": 5.09
+      },
+      {
+        "task": "signal",
+        "model": "claude-sonnet-5-5",
+        "calls": 120,
+        "cost_usd": 0.5582,
+        "input_tokens": 31986,
+        "output_tokens": 42193,
+        "cache_read": 327369,
+        "cache_write": 2751,
+        "unique_prompts": 119,
+        "latency_p50": 2.26,
+        "latency_p95": 4.4905
+      }
+    ],
+    "signal_repeat_calls_same_prompt": 167,
+    "signal_repeat_cost_usd": 0.0464,
+    "rootcause_prompts": 240,
+    "rootcause_turns_per_prompt": {
+      "mean": 4.270833333333333,
+      "max": 29
+    },
+    "rootcause_cost_per_prompt_usd": {
+      "mean": 0.023795633333333333,
+      "p95": 0.11933939999999993,
+      "max": 0.197373
+    },
+    "cost_basis": "estimated: tokens x cached price table in mfa/ai_agents/llm.py (not provider-reported)"
+  }
+}

@@ -1,0 +1,122 @@
+{
+ "arms": {
+  "A": {
+   "arm": "A",
+   "label": "Deterministic rules v1.0",
+   "model": "none (deterministic code)",
+   "attempts": 60,
+   "accepted": 60,
+   "repaired": 0,
+   "rejected": 0,
+   "fallback_to_b": 0,
+   "acceptance_share": 1.0,
+   "cost_mean_usd": 0.0,
+   "latency_median_s": null,
+   "latency_p95_s": null,
+   "tool_calls_mean": null,
+   "failure_kinds": {},
+   "adjustment_review_share": 0.18333333333333332,
+   "abstain_or_monitor_share": 0.3333333333333333,
+   "paired_regret_vs_b": [
+    -0.025562500000000023,
+    -0.1668125,
+    0.08512499999999996,
+    40
+   ],
+   "scope_note": ""
+  },
+  "B": {
+   "arm": "B",
+   "label": "Deterministic rules v1.1",
+   "model": "none (deterministic code)",
+   "attempts": 60,
+   "accepted": 60,
+   "repaired": 0,
+   "rejected": 0,
+   "fallback_to_b": 0,
+   "acceptance_share": 1.0,
+   "cost_mean_usd": 0.0,
+   "latency_median_s": null,
+   "latency_p95_s": null,
+   "tool_calls_mean": null,
+   "failure_kinds": {},
+   "adjustment_review_share": 0.0,
+   "abstain_or_monitor_share": 0.5,
+   "paired_regret_vs_b": null,
+   "scope_note": ""
+  },
+  "C": {
+   "arm": "C",
+   "label": "Fixed-context Claude",
+   "model": "claude-haiku-5-5",
+   "attempts": 60,
+   "accepted": 58,
+   "repaired": 1,
+   "rejected": 1,
+   "fallback_to_b": 1,
+   "acceptance_share": 0.9833333333333333,
+   "cost_mean_usd": 0.002488256666666667,
+   "latency_median_s": 12.624214053153992,
+   "latency_p95_s": 16.182180070877074,
+   "tool_calls_mean": 1.0,
+   "failure_kinds": {
+    "metric_incompatible_with_finding": 1,
+    "causal_assertion_in_free_text": 1
+   },
+   "adjustment_review_share": 0.2542372881355932,
+   "abstain_or_monitor_share": 0.4067796610169492,
+   "paired_regret_vs_b": [
+    -0.07293750000000002,
+    -0.4076656249999999,
+    0.2626687499999998,
+    40
+   ],
+   "scope_note": "Decision shares are raw AI outputs that passed verification; regret is after fallback."
+  },
+  "D": {
+   "arm": "D",
+   "label": "Tool-using Claude (experimental)",
+   "model": "claude-haiku-5-5",
+   "attempts": 60,
+   "accepted": 46,
+   "repaired": 0,
+   "rejected": 14,
+   "fallback_to_b": 14,
+   "acceptance_share": 0.7666666666666667,
+   "cost_mean_usd": 0.004369236166666667,
+   "latency_median_s": 14.797125577926636,
+   "latency_p95_s": 17.685150957107542,
+   "tool_calls_mean": 9.416666666666666,
+   "failure_kinds": {
+    "metric_incompatible_with_finding": 12,
+    "fabricated_evidence_id": 2,
+    "abstention_inconsistent": 1
+   },
+   "adjustment_review_share": 0.1956521739130435,
+   "abstain_or_monitor_share": 0.5,
+   "paired_regret_vs_b": [
+    -0.07137499999999998,
+    -0.23551875000000003,
+    0.06250000000000001,
+    40
+   ],
+   "scope_note": "Decision shares are raw AI outputs that passed verification; regret is after fallback."
+  }
+ },
+ "pool": {
+  "all_cases": 186870,
+  "evaluation_pool": 32678,
+  "strata": {
+   "persistent_or_emerging": 10715,
+   "other_deviation": 8657,
+   "repeated_availability": 4456,
+   "localized": 3508,
+   "insufficient": 2022,
+   "promotion": 1401,
+   "availability_decline": 1007,
+   "conflicting": 615,
+   "widespread": 297
+  },
+  "dependence_control": "at most one case per city x product, per store and per regional group"
+ }
+}

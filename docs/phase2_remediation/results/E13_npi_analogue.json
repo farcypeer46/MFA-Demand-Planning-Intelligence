@@ -1,0 +1,23 @@
+{
+  "series": 20,
+  "cells": 1836,
+  "units": 62199.0,
+  "wape_npi_analogue": 0.4731043149567606,
+  "bias_npi_analogue": -0.2004968757198463,
+  "wape_champion": 0.4271100474262705,
+  "bias_champion": -0.2493273081317438,
+  "wape_naive": 0.4270165115194778,
+  "bias_naive": -0.15273557452692166,
+  "ci95_pp_champion_minus_npi_analogue": [
+    -16.020710246075932,
+    1.3731294955195026
+  ],
+  "bootstrap_undefined_draws_champion": 0,
+  "ci95_pp_naive_minus_npi_analogue": [
+    -14.80791386081668,
+    5.807129167990772
+  ],
+  "bootstrap_undefined_draws_naive": 0,
+  "adequate": false,
+  "status": "EXPLORATORY: sample below 30 series or 1,000 cells"
+}

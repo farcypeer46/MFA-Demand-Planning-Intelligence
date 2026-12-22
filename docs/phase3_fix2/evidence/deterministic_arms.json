@@ -1,0 +1,5570 @@
+[
+ {
+  "case_id": "FRN-S812-P740-W07",
+  "codes": [
+   "E2",
+   "E7",
+   "E11"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_additional_information",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "localized_movement",
+      "observed_pattern"
+     ],
+     [
+      "conflicting_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement, conflicting evidence. The evidence points in different directions; more information is needed before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_additional_information",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "localized_movement",
+      "observed_pattern"
+     ],
+     [
+      "conflicting_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement, conflicting evidence. The evidence points in different directions; more information is needed before acting.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "escalate_to_planning_manager",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ],
+     [
+      "store_wide_disruption",
+      "plausible_explanation"
+     ],
+     [
+      "conflicting_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement, store wide disruption, conflicting evidence. The evidence points in different directions and needs a planning manager decision.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "escalate_to_planning_manager",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ],
+     [
+      "store_wide_disruption",
+      "plausible_explanation"
+     ],
+     [
+      "conflicting_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement, store wide disruption, conflicting evidence. The evidence points in different directions and needs a planning manager decision.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S672-P129-W07",
+  "codes": [
+   "E1",
+   "E4",
+   "E5",
+   "E8",
+   "E11"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_additional_information",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "widespread_movement",
+      "observed_pattern"
+     ],
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ],
+     [
+      "conflicting_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, widespread movement, persistent forecast bias, conflicting evidence. The evidence points in different directions; more information is needed before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_additional_information",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "widespread_movement",
+      "observed_pattern"
+     ],
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ],
+     [
+      "conflicting_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, widespread movement, persistent forecast bias, conflicting evidence. The evidence points in different directions; more information is needed before acting.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "widespread"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_regional_demand_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "unconfirmed_hypothesis"
+     ],
+     [
+      "widespread_movement",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, widespread movement, persistent forecast bias. Most comparable stores moved the same way; the regional assumption should be reviewed.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_regional_demand_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "unconfirmed_hypothesis"
+     ],
+     [
+      "widespread_movement",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, widespread movement, persistent forecast bias. Most comparable stores moved the same way; the regional assumption should be reviewed.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "widespread"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S96-P200-W08",
+  "codes": [
+   "E1",
+   "E3",
+   "E5",
+   "E9",
+   "E11"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_additional_information",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "promotion_associated_movement",
+      "observed_pattern"
+     ],
+     [
+      "conflicting_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, promotion associated movement, conflicting evidence. The evidence points in different directions; more information is needed before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_additional_information",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "promotion_associated_movement",
+      "observed_pattern"
+     ],
+     [
+      "conflicting_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, promotion associated movement, conflicting evidence. The evidence points in different directions; more information is needed before acting.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_additional_information",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "promotion_associated_movement",
+      "plausible_explanation"
+     ],
+     [
+      "conflicting_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, possible sales censoring, promotion associated movement, conflicting evidence. The evidence points in different directions; more information is needed before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_additional_information",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "promotion_associated_movement",
+      "plausible_explanation"
+     ],
+     [
+      "conflicting_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, possible sales censoring, promotion associated movement, conflicting evidence. The evidence points in different directions; more information is needed before acting.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S490-P510-W07",
+  "codes": [
+   "E2",
+   "E4",
+   "E9",
+   "E12"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "observed_pattern"
+     ],
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ],
+     [
+      "insufficient_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement, persistent forecast bias, insufficient evidence. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "observed_pattern"
+     ],
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ],
+     [
+      "insufficient_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement, persistent forecast bias, insufficient evidence. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "insufficient"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "insufficient_evidence",
+      "observed_pattern"
+     ],
+     [
+      "promotion_associated_movement",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: insufficient evidence, promotion associated movement, persistent forecast bias. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "insufficient_evidence",
+      "observed_pattern"
+     ],
+     [
+      "promotion_associated_movement",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: insufficient evidence, promotion associated movement, persistent forecast bias. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "insufficient"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S22-P541-W07",
+  "codes": [
+   "E2",
+   "E9",
+   "E12"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "observed_pattern"
+     ],
+     [
+      "insufficient_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement, insufficient evidence. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "observed_pattern"
+     ],
+     [
+      "insufficient_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement, insufficient evidence. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "insufficient"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "insufficient_evidence",
+      "observed_pattern"
+     ],
+     [
+      "promotion_associated_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible sales censoring, insufficient evidence, promotion associated movement. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "availability_improvement",
+      "observed_pattern"
+     ],
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "insufficient_evidence",
+      "observed_pattern"
+     ],
+     [
+      "promotion_associated_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability improvement, possible sales censoring, insufficient evidence, promotion associated movement. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "insufficient"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S624-P244-W08",
+  "codes": [
+   "E1",
+   "E9",
+   "E10",
+   "E12"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "observed_pattern"
+     ],
+     [
+      "emerging_demand_change",
+      "observed_pattern"
+     ],
+     [
+      "insufficient_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement, emerging demand change, insufficient evidence. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "observed_pattern"
+     ],
+     [
+      "emerging_demand_change",
+      "observed_pattern"
+     ],
+     [
+      "insufficient_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement, emerging demand change, insufficient evidence. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "insufficient"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "insufficient_evidence",
+      "observed_pattern"
+     ],
+     [
+      "promotion_associated_movement",
+      "plausible_explanation"
+     ],
+     [
+      "emerging_demand_change",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, insufficient evidence, promotion associated movement, emerging demand change. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "insufficient_evidence",
+      "observed_pattern"
+     ],
+     [
+      "promotion_associated_movement",
+      "plausible_explanation"
+     ],
+     [
+      "emerging_demand_change",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, insufficient evidence, promotion associated movement, emerging demand change. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "insufficient"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S743-P386-W08",
+  "codes": [
+   "E1",
+   "E3",
+   "E5",
+   "E7"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "localized_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, localized movement. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "localized_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, localized movement. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_additional_information",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ],
+     [
+      "conflicting_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, localized movement, conflicting evidence. The evidence points in different directions; more information is needed before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_additional_information",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ],
+     [
+      "conflicting_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, localized movement, conflicting evidence. The evidence points in different directions; more information is needed before acting.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S431-P17-W08",
+  "codes": [
+   "E1",
+   "E3",
+   "E5"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "away_from_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S554-P129-W08",
+  "codes": [
+   "E1",
+   "E3",
+   "E4",
+   "E5"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, persistent forecast bias. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, persistent forecast bias. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "availability_deterioration",
+      "unconfirmed_hypothesis"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, persistent forecast bias. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "availability_deterioration",
+      "unconfirmed_hypothesis"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, persistent forecast bias. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S544-P670-W08",
+  "codes": [
+   "E6"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "recurring_availability_disruption",
+      "observed_pattern"
+     ],
+     [
+      "availability_improvement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: recurring availability disruption, availability improvement. Stockouts recur over recent weeks although availability improved in the exception week; supply should confirm stock before any demand change.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, availability deterioration. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "recurring_availability_disruption",
+      "observed_pattern"
+     ],
+     [
+      "availability_improvement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, recurring availability disruption, availability improvement. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "away_from_sales",
+     "next_week_revision": "away_from_sales",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S333-P835-W07",
+  "codes": [
+   "E6"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "recurring_availability_disruption",
+      "observed_pattern"
+     ],
+     [
+      "availability_improvement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: recurring availability disruption, availability improvement. Stockouts recur over recent weeks although availability improved in the exception week; supply should confirm stock before any demand change.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ],
+     [
+      "data_quality_concern",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, data quality concern. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "recurring_availability_disruption",
+      "observed_pattern"
+     ],
+     [
+      "availability_improvement",
+      "observed_pattern"
+     ],
+     [
+      "data_quality_concern",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: recurring availability disruption, availability improvement, data quality concern. Stockouts recur over recent weeks although availability improved in the exception week; supply should confirm stock before any demand change.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "away_from_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S305-P797-W07",
+  "codes": [
+   "E6"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "recurring_availability_disruption",
+      "observed_pattern"
+     ],
+     [
+      "availability_improvement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: recurring availability disruption, availability improvement. Stockouts recur over recent weeks although availability improved in the exception week; supply should confirm stock before any demand change.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "recurring_availability_disruption",
+      "observed_pattern"
+     ],
+     [
+      "availability_improvement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: recurring availability disruption, availability improvement. Stockouts recur over recent weeks although availability improved in the exception week; supply should confirm stock before any demand change.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "away_from_sales",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S42-P309-W08",
+  "codes": [
+   "E1",
+   "E3",
+   "E8"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_regional_demand_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "widespread_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: widespread movement. Most comparable stores moved the same way; the regional assumption should be reviewed.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_regional_demand_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "widespread_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: widespread movement. Most comparable stores moved the same way; the regional assumption should be reviewed.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "widespread"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_regional_demand_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "unconfirmed_hypothesis"
+     ],
+     [
+      "widespread_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, widespread movement. Most comparable stores moved the same way; the regional assumption should be reviewed.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_regional_demand_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "unconfirmed_hypothesis"
+     ],
+     [
+      "widespread_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, widespread movement. Most comparable stores moved the same way; the regional assumption should be reviewed.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "away_from_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "widespread"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S145-P556-W08",
+  "codes": [
+   "E1",
+   "E8"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_regional_demand_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "widespread_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: widespread movement. Most comparable stores moved the same way; the regional assumption should be reviewed.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_regional_demand_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "widespread_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: widespread movement. Most comparable stores moved the same way; the regional assumption should be reviewed.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "widespread"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_regional_demand_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "widespread_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, possible sales censoring, widespread movement. Most comparable stores moved the same way; the regional assumption should be reviewed.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_regional_demand_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "widespread_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, possible sales censoring, widespread movement. Most comparable stores moved the same way; the regional assumption should be reviewed.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "away_from_sales",
+     "next_week_revision": "away_from_sales",
+     "peer_pattern": "widespread"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S556-P6-W07",
+  "codes": [
+   "E2",
+   "E4",
+   "E8"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_regional_demand_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "widespread_movement",
+      "observed_pattern"
+     ],
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: widespread movement, persistent forecast bias. Most comparable stores moved the same way; the regional assumption should be reviewed.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_regional_demand_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "widespread_movement",
+      "observed_pattern"
+     ],
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: widespread movement, persistent forecast bias. Most comparable stores moved the same way; the regional assumption should be reviewed.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "widespread"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_regional_demand_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "widespread_movement",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: widespread movement, persistent forecast bias. Most comparable stores moved the same way; the regional assumption should be reviewed.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_regional_demand_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "widespread_movement",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: widespread movement, persistent forecast bias. Most comparable stores moved the same way; the regional assumption should be reviewed.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "widespread"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S432-P119-W07",
+  "codes": [
+   "E2",
+   "E7"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S108-P315-W08",
+  "codes": [
+   "E2",
+   "E3",
+   "E7"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_improvement",
+      "observed_pattern"
+     ],
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability improvement, localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "away_from_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S729-P188-W07",
+  "codes": [
+   "E1",
+   "E7"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "unconfirmed_hypothesis"
+     ],
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "unconfirmed_hypothesis"
+     ],
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "away_from_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S508-P473-W08",
+  "codes": [
+   "E1",
+   "E3",
+   "E9"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "away_from_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S391-P132-W08",
+  "codes": [
+   "E2",
+   "E3",
+   "E9"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_improvement",
+      "observed_pattern"
+     ],
+     [
+      "promotion_associated_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability improvement, promotion associated movement. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "away_from_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S90-P845-W07",
+  "codes": [
+   "E2",
+   "E9"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "promotion_associated_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible sales censoring, promotion associated movement. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "promotion_associated_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible sales censoring, promotion associated movement. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "unchanged",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S436-P127-W08",
+  "codes": [
+   "E4"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_upward_adjustment",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: persistent forecast bias. Sales stayed above forecast in a pattern that a planner should review before the next demand review.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_upward_adjustment",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: persistent forecast bias. Sales stayed above forecast in a pattern that a planner should review before the next demand review.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, persistent forecast bias. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, persistent forecast bias. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S365-P122-W08",
+  "codes": [
+   "E2",
+   "E4"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_upward_adjustment",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: persistent forecast bias. Sales stayed above forecast in a pattern that a planner should review before the next demand review.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_upward_adjustment",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: persistent forecast bias. Sales stayed above forecast in a pattern that a planner should review before the next demand review.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, persistent forecast bias. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, persistent forecast bias. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S68-P76-W07",
+  "codes": [
+   "E10"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_downward_adjustment",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "emerging_demand_change",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: emerging demand change. Sales stayed below forecast in a pattern that a planner should review before the next demand review.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_downward_adjustment",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "emerging_demand_change",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: emerging demand change. Sales stayed below forecast in a pattern that a planner should review before the next demand review.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "insufficient"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "insufficient_evidence",
+      "observed_pattern"
+     ],
+     [
+      "emerging_demand_change",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: insufficient evidence, emerging demand change. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "insufficient_evidence",
+      "observed_pattern"
+     ],
+     [
+      "emerging_demand_change",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: insufficient evidence, emerging demand change. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "insufficient"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S263-P201-W07",
+  "codes": [
+   "E5"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "data_quality_concern",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, possible sales censoring, data quality concern. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "data_quality_concern",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, possible sales censoring, data quality concern. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S166-P166-W08",
+  "codes": [
+   "E5"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S132-P489-W07",
+  "codes": [
+   "E5"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "forecast_revision_already_responding",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, possible sales censoring, forecast revision already responding. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "forecast_revision_already_responding",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, possible sales censoring, forecast revision already responding. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S344-P694-W08",
+  "codes": [
+   "E1",
+   "E7"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "away_from_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S632-P468-W07",
+  "codes": [
+   "E5"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "forecast_revision_already_responding",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, forecast revision already responding. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "forecast_revision_already_responding",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, forecast revision already responding. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S538-P190-W08",
+  "codes": [
+   "E1",
+   "E3"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [],
+    "rationale": "Findings considered: no explanatory finding. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [],
+    "rationale": "Findings considered: no explanatory finding. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [],
+    "rationale": "Findings considered: no explanatory finding. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [],
+    "rationale": "Findings considered: no explanatory finding. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "away_from_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S101-P70-W08",
+  "codes": [
+   "E2",
+   "E3",
+   "E9"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "away_from_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S62-P635-W08",
+  "codes": [
+   "E1"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [],
+    "rationale": "Findings considered: no explanatory finding. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [],
+    "rationale": "Findings considered: no explanatory finding. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "data_quality_concern",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, data quality concern. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "data_quality_concern",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, data quality concern. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S55-P379-W08",
+  "codes": [
+   "E4"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_upward_adjustment",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: persistent forecast bias. Sales stayed above forecast in a pattern that a planner should review before the next demand review.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_upward_adjustment",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: persistent forecast bias. Sales stayed above forecast in a pattern that a planner should review before the next demand review.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "widespread"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "forecast_revision_already_responding",
+      "plausible_explanation"
+     ],
+     [
+      "widespread_movement",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, possible sales censoring, forecast revision already responding, widespread movement, persistent forecast bias. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "forecast_revision_already_responding",
+      "plausible_explanation"
+     ],
+     [
+      "widespread_movement",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, possible sales censoring, forecast revision already responding, widespread movement, persistent forecast bias. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "widespread"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S124-P115-W08",
+  "codes": [
+   "E1",
+   "E3",
+   "E4",
+   "E5"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, persistent forecast bias. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, persistent forecast bias. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "availability_deterioration",
+      "unconfirmed_hypothesis"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, persistent forecast bias. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "availability_deterioration",
+      "unconfirmed_hypothesis"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, persistent forecast bias. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "away_from_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S647-P118-W08",
+  "codes": [
+   "E4"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_downward_adjustment",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: persistent forecast bias. Sales stayed below forecast in a pattern that a planner should review before the next demand review.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_downward_adjustment",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: persistent forecast bias. Sales stayed below forecast in a pattern that a planner should review before the next demand review.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "forecast_revision_already_responding",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, forecast revision already responding, persistent forecast bias. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "forecast_revision_already_responding",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, forecast revision already responding, persistent forecast bias. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S172-P41-W07",
+  "codes": [
+   "E4",
+   "E6"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ],
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, persistent forecast bias. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "recurring_availability_disruption",
+      "observed_pattern"
+     ],
+     [
+      "availability_improvement",
+      "observed_pattern"
+     ],
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: recurring availability disruption, availability improvement, persistent forecast bias. Stockouts recur over recent weeks although availability improved in the exception week; supply should confirm stock before any demand change.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ],
+     [
+      "forecast_revision_already_responding",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, forecast revision already responding, persistent forecast bias. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "recurring_availability_disruption",
+      "observed_pattern"
+     ],
+     [
+      "availability_improvement",
+      "observed_pattern"
+     ],
+     [
+      "forecast_revision_already_responding",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: recurring availability disruption, availability improvement, forecast revision already responding, persistent forecast bias. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S515-P343-W08",
+  "codes": [
+   "E2",
+   "E7"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "forecast_revision_already_responding",
+      "plausible_explanation"
+     ],
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, forecast revision already responding, localized movement. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "availability_improvement",
+      "observed_pattern"
+     ],
+     [
+      "forecast_revision_already_responding",
+      "plausible_explanation"
+     ],
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, availability improvement, forecast revision already responding, localized movement. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "away_from_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S609-P600-W08",
+  "codes": [
+   "E12"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "insufficient_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: insufficient evidence. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "insufficient_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: insufficient evidence. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "data_quality_concern",
+      "observed_pattern"
+     ],
+     [
+      "insufficient_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: possible sales censoring, data quality concern, insufficient evidence. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "data_quality_concern",
+      "observed_pattern"
+     ],
+     [
+      "insufficient_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: possible sales censoring, data quality concern, insufficient evidence. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S144-P250-W08",
+  "codes": [
+   "E5"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "availability_deterioration",
+      "unconfirmed_hypothesis"
+     ],
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, availability deterioration, possible sales censoring. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "availability_deterioration",
+      "unconfirmed_hypothesis"
+     ],
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, availability deterioration, possible sales censoring. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "away_from_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S336-P118-W08",
+  "codes": [
+   "E4"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_downward_adjustment",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: persistent forecast bias. Sales stayed below forecast in a pattern that a planner should review before the next demand review.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_downward_adjustment",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: persistent forecast bias. Sales stayed below forecast in a pattern that a planner should review before the next demand review.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "forecast_revision_already_responding",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, possible sales censoring, forecast revision already responding, persistent forecast bias. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "forecast_revision_already_responding",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, possible sales censoring, forecast revision already responding, persistent forecast bias. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S50-P802-W08",
+  "codes": [
+   "E5"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "availability_deterioration",
+      "unconfirmed_hypothesis"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, availability deterioration. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "availability_deterioration",
+      "unconfirmed_hypothesis"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, availability deterioration. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "away_from_sales",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S367-P300-W07",
+  "codes": [
+   "E5"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, possible sales censoring. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, possible sales censoring. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "away_from_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S753-P92-W07",
+  "codes": [
+   "E1",
+   "E5",
+   "E7"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "localized_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, localized movement. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "localized_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, localized movement. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_additional_information",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ],
+     [
+      "conflicting_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, possible sales censoring, localized movement, conflicting evidence. The evidence points in different directions; more information is needed before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_additional_information",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ],
+     [
+      "conflicting_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, possible sales censoring, localized movement, conflicting evidence. The evidence points in different directions; more information is needed before acting.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "away_from_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S475-P11-W08",
+  "codes": [
+   "E4"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_downward_adjustment",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: persistent forecast bias. Sales stayed below forecast in a pattern that a planner should review before the next demand review.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_downward_adjustment",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: persistent forecast bias. Sales stayed below forecast in a pattern that a planner should review before the next demand review.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "forecast_revision_already_responding",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, forecast revision already responding, persistent forecast bias. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "forecast_revision_already_responding",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, forecast revision already responding, persistent forecast bias. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S501-P768-W07",
+  "codes": [
+   "E1",
+   "E7",
+   "E9"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "observed_pattern"
+     ],
+     [
+      "promotion_associated_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement, promotion associated movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "observed_pattern"
+     ],
+     [
+      "promotion_associated_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement, promotion associated movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_additional_information",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ],
+     [
+      "promotion_associated_movement",
+      "plausible_explanation"
+     ],
+     [
+      "data_quality_concern",
+      "observed_pattern"
+     ],
+     [
+      "conflicting_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement, promotion associated movement, data quality concern, conflicting evidence. The evidence points in different directions; more information is needed before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_additional_information",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ],
+     [
+      "promotion_associated_movement",
+      "plausible_explanation"
+     ],
+     [
+      "data_quality_concern",
+      "observed_pattern"
+     ],
+     [
+      "conflicting_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement, promotion associated movement, data quality concern, conflicting evidence. The evidence points in different directions; more information is needed before acting.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "away_from_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S9-P525-W08",
+  "codes": [
+   "E2",
+   "E3",
+   "E12"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "insufficient_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: insufficient evidence. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "insufficient_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: insufficient evidence. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "insufficient"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "insufficient_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: insufficient evidence. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "insufficient_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: insufficient evidence. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "away_from_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "insufficient"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S722-P858-W08",
+  "codes": [
+   "E4"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_downward_adjustment",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: persistent forecast bias. Sales stayed below forecast in a pattern that a planner should review before the next demand review.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_downward_adjustment",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: persistent forecast bias. Sales stayed below forecast in a pattern that a planner should review before the next demand review.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "widespread"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "forecast_revision_already_responding",
+      "plausible_explanation"
+     ],
+     [
+      "widespread_movement",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, forecast revision already responding, widespread movement, persistent forecast bias. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "forecast_revision_already_responding",
+      "plausible_explanation"
+     ],
+     [
+      "widespread_movement",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, forecast revision already responding, widespread movement, persistent forecast bias. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "away_from_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "widespread"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S135-P136-W08",
+  "codes": [
+   "E2",
+   "E4"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_upward_adjustment",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: persistent forecast bias. Sales stayed above forecast in a pattern that a planner should review before the next demand review.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_upward_adjustment",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: persistent forecast bias. Sales stayed above forecast in a pattern that a planner should review before the next demand review.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, persistent forecast bias. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "availability_improvement",
+      "observed_pattern"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, availability improvement, persistent forecast bias. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S364-P200-W08",
+  "codes": [
+   "E1",
+   "E3",
+   "E7"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible sales censoring, localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible sales censoring, localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "away_from_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S340-P631-W08",
+  "codes": [
+   "E2",
+   "E3",
+   "E7"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible sales censoring, localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible sales censoring, localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "away_from_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S681-P796-W08",
+  "codes": [
+   "E1",
+   "E3",
+   "E4"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_downward_adjustment",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: persistent forecast bias. Sales stayed below forecast in a pattern that a planner should review before the next demand review.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_downward_adjustment",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: persistent forecast bias. Sales stayed below forecast in a pattern that a planner should review before the next demand review.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "availability_deterioration",
+      "unconfirmed_hypothesis"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, persistent forecast bias. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "availability_deterioration",
+      "unconfirmed_hypothesis"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration, persistent forecast bias. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S181-P99-W07",
+  "codes": [
+   "E1",
+   "E4",
+   "E9"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "observed_pattern"
+     ],
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement, persistent forecast bias. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "observed_pattern"
+     ],
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement, persistent forecast bias. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "forecast_revision_already_responding",
+      "plausible_explanation"
+     ],
+     [
+      "promotion_associated_movement",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: forecast revision already responding, promotion associated movement, persistent forecast bias. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "forecast_revision_already_responding",
+      "plausible_explanation"
+     ],
+     [
+      "promotion_associated_movement",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: forecast revision already responding, promotion associated movement, persistent forecast bias. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S53-P467-W08",
+  "codes": [
+   "E2",
+   "E4",
+   "E7"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "observed_pattern"
+     ],
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement, persistent forecast bias. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "observed_pattern"
+     ],
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement, persistent forecast bias. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ],
+     [
+      "data_quality_concern",
+      "observed_pattern"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, localized movement, data quality concern, persistent forecast bias. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ],
+     [
+      "data_quality_concern",
+      "observed_pattern"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible temporary fluctuation, localized movement, data quality concern, persistent forecast bias. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S825-P531-W07",
+  "codes": [
+   "E2",
+   "E4"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_upward_adjustment",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: persistent forecast bias. Sales stayed above forecast in a pattern that a planner should review before the next demand review.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_upward_adjustment",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: persistent forecast bias. Sales stayed above forecast in a pattern that a planner should review before the next demand review.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "data_quality_concern",
+      "observed_pattern"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible sales censoring, data quality concern, persistent forecast bias. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "data_quality_concern",
+      "observed_pattern"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible sales censoring, data quality concern, persistent forecast bias. The stockout pattern may be limiting recorded sales; supply should confirm stock before any demand change.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S763-P398-W07",
+  "codes": [
+   "E2"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [],
+    "rationale": "Findings considered: no explanatory finding. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [],
+    "rationale": "Findings considered: no explanatory finding. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "forecast_revision_already_responding",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible sales censoring, forecast revision already responding. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "retain_pending_evidence",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "forecast_revision_already_responding",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: possible sales censoring, forecast revision already responding. The movement does not yet justify a change; keep the current forecast and look again next week.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S505-P768-W07",
+  "codes": [
+   "E2",
+   "E7"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ],
+     [
+      "data_quality_concern",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: localized movement, data quality concern. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_improvement",
+      "observed_pattern"
+     ],
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ],
+     [
+      "data_quality_concern",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability improvement, localized movement, data quality concern. Comparable stores did not move the same way; the store should check local conditions.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "away_from_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S760-P731-W07",
+  "codes": [
+   "E6"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "recurring_availability_disruption",
+      "observed_pattern"
+     ],
+     [
+      "availability_improvement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: recurring availability disruption, availability improvement. Stockouts recur over recent weeks although availability improved in the exception week; supply should confirm stock before any demand change.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "recurring_availability_disruption",
+      "observed_pattern"
+     ],
+     [
+      "availability_improvement",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: recurring availability disruption, availability improvement. Stockouts recur over recent weeks although availability improved in the exception week; supply should confirm stock before any demand change.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S171-P666-W07",
+  "codes": [
+   "E5"
+  ],
+  "direction": "down",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability deterioration. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "stated_facts": {
+     "availability_direction": "worsened",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "localized"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S551-P21-W07",
+  "codes": [
+   "E2",
+   "E4",
+   "E9"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "observed_pattern"
+     ],
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement, persistent forecast bias. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "observed_pattern"
+     ],
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement, persistent forecast bias. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: promotion associated movement, persistent forecast bias. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_improvement",
+      "observed_pattern"
+     ],
+     [
+      "promotion_associated_movement",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "rationale": "Findings considered: availability improvement, promotion associated movement, persistent forecast bias. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "stated_facts": {
+     "availability_direction": "improved",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ },
+ {
+  "case_id": "FRN-S330-P580-W08",
+  "codes": [
+   "E2",
+   "E3"
+  ],
+  "direction": "up",
+  "A": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [],
+    "rationale": "Findings considered: no explanatory finding. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [],
+    "rationale": "Findings considered: no explanatory finding. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "not_checked",
+     "next_week_revision": "not_checked",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "B": {
+   "fix1": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [],
+    "rationale": "Findings considered: no explanatory finding. The evidence is thin; watch the next week before acting.",
+    "stated_facts": null
+   },
+   "fix2": {
+    "state": "accepted",
+    "failures": [],
+    "action": "monitor_next_period",
+    "evidence_sufficient": false,
+    "findings": [],
+    "rationale": "Findings considered: no explanatory finding. The evidence is thin; watch the next week before acting.",
+    "stated_facts": {
+     "availability_direction": "stable",
+     "exception_week_revision": "toward_sales",
+     "next_week_revision": "toward_sales",
+     "peer_pattern": "mixed"
+    }
+   }
+  },
+  "alternatives_visible": true
+ }
+]

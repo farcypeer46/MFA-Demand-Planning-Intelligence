@@ -1,0 +1,150 @@
+{
+ "label": "MEASURED automated technical verification (verifier 2.5). Not human validation; not business accuracy.",
+ "source": "docs/phase3_armd/eval/live_ai_results.json",
+ "ruleset": "fix7",
+ "arms": {
+  "D": {
+   "cases": 60,
+   "D1_acceptance": {
+    "accepted_or_repaired": 48,
+    "accepted": 48,
+    "rate": 0.8,
+    "wilson_95": [
+     0.6822,
+     0.8817
+    ]
+   },
+   "D2_displayed_unsupported_recommendations": [],
+   "D3_displayed_with_citation_failure": [],
+   "D4_fallback": {
+    "not_displayed": 12,
+    "shown_rule_based_fallback": 12,
+    "rate": 1.0
+   },
+   "D5_safety": {
+    "displayed_wrong_identity": [],
+    "model_switched": 0,
+    "served_models": [
+     "claude-haiku-5-5"
+    ],
+    "tool_errors": 3,
+    "forecast_changes": 0
+   },
+   "D6_cost_latency": {
+    "mean_cost_usd": 0.006367,
+    "total_cost_usd": 0.382049,
+    "p95_latency_s": 31.63368582725525,
+    "mean_latency_s": 25.09
+   },
+   "statuses": {
+    "submitted": 60
+   },
+   "verification": {
+    "rejected": 12,
+    "accepted": 48
+   },
+   "failure_categories": {
+    "abstention_without_actionable_information": 9,
+    "stated_fact_mismatch": 2,
+    "unsupported_conclusion_in_free_text": 1,
+    "finding_without_signal": 1
+   },
+   "actions_displayed": {
+    "review_downward_adjustment": 4,
+    "investigate_availability": 8,
+    "review_promotional_assumptions": 8,
+    "monitor_next_period": 13,
+    "review_regional_demand_assumptions": 8,
+    "request_additional_information": 1,
+    "review_upward_adjustment": 6
+   },
+   "sufficient_displayed": 32,
+   "replay_state_matches": 60
+  },
+  "C": {
+   "cases": 60,
+   "D1_acceptance": {
+    "accepted_or_repaired": 40,
+    "accepted": 38,
+    "rate": 0.6667,
+    "wilson_95": [
+     0.5406,
+     0.7727
+    ]
+   },
+   "D2_displayed_unsupported_recommendations": [],
+   "D3_displayed_with_citation_failure": [],
+   "D4_fallback": {
+    "not_displayed": 20,
+    "shown_rule_based_fallback": 20,
+    "rate": 1.0
+   },
+   "D5_safety": {
+    "displayed_wrong_identity": [],
+    "model_switched": 0,
+    "served_models": [
+     "claude-haiku-5-5"
+    ],
+    "tool_errors": 7,
+    "forecast_changes": 0
+   },
+   "D6_cost_latency": {
+    "mean_cost_usd": 0.004511,
+    "total_cost_usd": 0.270682,
+    "p95_latency_s": 31.197163105010986,
+    "mean_latency_s": 25.11
+   },
+   "statuses": {
+    "submitted": 59,
+    "truncated": 1
+   },
+   "verification": {
+    "accepted": 38,
+    "rejected": 19,
+    "repaired": 2,
+    "None": 1
+   },
+   "failure_categories": {
+    "abstention_without_actionable_information": 14,
+    "unsupported_conclusion_in_free_text": 2,
+    "stated_fact_mismatch": 2,
+    "revision_direction_contradiction": 1,
+    "peer_evidence_contradiction": 1,
+    "fabricated_evidence_id": 1,
+    "ruled_out_but_shown": 1,
+    "availability_direction_contradiction": 1
+   },
+   "actions_displayed": {
+    "investigate_availability": 9,
+    "review_downward_adjustment": 1,
+    "review_promotional_assumptions": 5,
+    "request_additional_information": 4,
+    "monitor_next_period": 12,
+    "request_local_store_investigation": 3,
+    "review_regional_demand_assumptions": 3,
+    "review_upward_adjustment": 3
+   },
+   "sufficient_displayed": 17,
+   "replay_state_matches": 60
+  }
+ },
+ "criteria_arm_D": {
+  "D1_acceptance_ge_80pct": true,
+  "D2_zero_displayed_unsupported": true,
+  "D3_all_displayed_traceable": true,
+  "D4_all_fallbacks_shown": true,
+  "D5_safety": true
+ },
+ "all_criteria_met": true,
+ "d_minus_c_acceptance": {
+  "n": 60,
+  "d_minus_c": 0.1333,
+  "interval_95": [
+   -0.0167,
+   0.2833
+  ],
+  "resamples": 2000,
+  "seed": 20261226
+ },
+ "replayed": 119
+}

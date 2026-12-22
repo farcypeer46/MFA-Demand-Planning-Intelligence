@@ -1,0 +1,119 @@
+{
+ "model": "claude-haiku-5-5",
+ "baseline_tokens_for_x": 9,
+ "tokens_per_evidence_id_example": 13,
+ "rows": [
+  {
+   "case": "FRN-S672-P129-W07",
+   "round_output_tokens": 1978,
+   "submission_json_tokens": 1137,
+   "evidence_id_mentions": 36,
+   "rationale_tokens": 167,
+   "json_chars": 2501
+  },
+  {
+   "case": "FRN-S672-P129-W07",
+   "round_output_tokens": 1363,
+   "submission_json_tokens": 1027,
+   "evidence_id_mentions": 33,
+   "rationale_tokens": 155,
+   "json_chars": 2257
+  },
+  {
+   "case": "FRN-S333-P835-W07",
+   "round_output_tokens": 1839,
+   "submission_json_tokens": 897,
+   "evidence_id_mentions": 28,
+   "rationale_tokens": 170,
+   "json_chars": 2056
+  },
+  {
+   "case": "FRN-S333-P835-W07",
+   "round_output_tokens": 1097,
+   "submission_json_tokens": 897,
+   "evidence_id_mentions": 28,
+   "rationale_tokens": 170,
+   "json_chars": 2042
+  },
+  {
+   "case": "FRN-S391-P132-W08",
+   "round_output_tokens": 1667,
+   "submission_json_tokens": 938,
+   "evidence_id_mentions": 31,
+   "rationale_tokens": 162,
+   "json_chars": 2049
+  },
+  {
+   "case": "FRN-S391-P132-W08",
+   "round_output_tokens": 1141,
+   "submission_json_tokens": 938,
+   "evidence_id_mentions": 31,
+   "rationale_tokens": 162,
+   "json_chars": 2034
+  },
+  {
+   "case": "FRN-S90-P845-W07",
+   "round_output_tokens": 1922,
+   "submission_json_tokens": 989,
+   "evidence_id_mentions": 32,
+   "rationale_tokens": 172,
+   "json_chars": 2229
+  },
+  {
+   "case": "FRN-S90-P845-W07",
+   "round_output_tokens": 1177,
+   "submission_json_tokens": 971,
+   "evidence_id_mentions": 32,
+   "rationale_tokens": 154,
+   "json_chars": 2157
+  },
+  {
+   "case": "FRN-S365-P122-W08",
+   "round_output_tokens": 1349,
+   "submission_json_tokens": 1135,
+   "evidence_id_mentions": 40,
+   "rationale_tokens": 186,
+   "json_chars": 2371
+  },
+  {
+   "case": "FRN-S365-P122-W08",
+   "round_output_tokens": 1382,
+   "submission_json_tokens": 1117,
+   "evidence_id_mentions": 40,
+   "rationale_tokens": 168,
+   "json_chars": 2320
+  },
+  {
+   "case": "FRN-S263-P201-W07",
+   "round_output_tokens": 1997,
+   "submission_json_tokens": 1075,
+   "evidence_id_mentions": 33,
+   "rationale_tokens": 178,
+   "json_chars": 2352
+  },
+  {
+   "case": "FRN-S263-P201-W07",
+   "round_output_tokens": 1282,
+   "submission_json_tokens": 1074,
+   "evidence_id_mentions": 33,
+   "rationale_tokens": 177,
+   "json_chars": 2346
+  },
+  {
+   "case": "FRN-S551-P21-W07",
+   "round_output_tokens": 1887,
+   "submission_json_tokens": 1054,
+   "evidence_id_mentions": 30,
+   "rationale_tokens": 201,
+   "json_chars": 2432
+  },
+  {
+   "case": "FRN-S551-P21-W07",
+   "round_output_tokens": 1230,
+   "submission_json_tokens": 1022,
+   "evidence_id_mentions": 30,
+   "rationale_tokens": 169,
+   "json_chars": 2333
+  }
+ ]
+}

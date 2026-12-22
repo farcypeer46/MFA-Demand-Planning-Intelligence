@@ -1,0 +1,123 @@
+{
+ "label": "MEASURED offline. Re-checks of recorded answers are diagnostics, not new AI evaluations.",
+ "replayed": 157,
+ "verifiers": {
+  "fix1-pilot1": {
+   "recorded": {
+    "accepted": 9,
+    "rejected": 1
+   },
+   "verifier_2_2": {
+    "rejected": 8,
+    "accepted": 2
+   },
+   "verifier_2_3": {
+    "rejected": 8,
+    "accepted": 2
+   }
+  },
+  "fix1": {
+   "recorded": {
+    "accepted": 104,
+    "rejected": 15,
+    "repaired": 1
+   },
+   "verifier_2_2": {
+    "rejected": 95,
+    "accepted": 24,
+    "repaired": 1
+   },
+   "verifier_2_3": {
+    "rejected": 95,
+    "accepted": 24,
+    "repaired": 1
+   }
+  },
+  "fix2-pilot1": {
+   "recorded": {
+    "accepted": 6,
+    "rejected": 1
+   },
+   "verifier_2_2": {
+    "accepted": 5,
+    "rejected": 2
+   },
+   "verifier_2_3": {
+    "accepted": 5,
+    "rejected": 2
+   }
+  },
+  "fix3-pilot1": {
+   "recorded": {
+    "accepted": 9,
+    "rejected": 1
+   },
+   "verifier_2_2": {
+    "accepted": 8,
+    "rejected": 2
+   },
+   "verifier_2_3": {
+    "accepted": 8,
+    "rejected": 2
+   }
+  },
+  "fix4-pilot1": {
+   "recorded": {
+    "accepted": 7,
+    "rejected": 3
+   },
+   "verifier_2_2": {
+    "accepted": 7,
+    "rejected": 3
+   },
+   "verifier_2_3": {
+    "accepted": 8,
+    "rejected": 2
+   }
+  }
+ },
+ "accepted_by_2_2_but_rejected_by_2_3": [],
+ "rejected_by_2_2_but_not_by_2_3": [
+  {
+   "experiment": "fix4-pilot1",
+   "case_id": "FRN-S225-P4-W06",
+   "arm": "D",
+   "recorded": "rejected",
+   "verifier_2_2": "rejected",
+   "verifier_2_3": "accepted",
+   "no_longer_failing": [
+    "availability_direction_contradiction: 'Exception-week sales rose well above forecast without a rise in stockouts or an active promotion.' vs change -0.14"
+   ],
+   "new_failures": []
+  }
+ ],
+ "frn_deterministic": {
+  "outputs": 120,
+  "identical_to_fix4": 120,
+  "states_2_3": {
+   "accepted": 120
+  },
+  "not_accepted": []
+ },
+ "m5_deterministic": {
+  "outputs": 200,
+  "identical_to_fix4": 200,
+  "states_2_3": {
+   "accepted": 200
+  },
+  "not_accepted": []
+ },
+ "cost_usd": {
+  "label": "ESTIMATED; expected = fix4 pilot mean per case, hard maximum = enforced cost cap for every investigation",
+  "pilot_5_cases": {
+   "expected": 0.05252926999999999,
+   "conservative": 0.19248164583333327,
+   "hard_maximum": 0.25
+  },
+  "registered_60_cases": {
+   "expected": 0.6303512399999999,
+   "conservative": 2.3097797499999992,
+   "hard_maximum": 3.0
+  }
+ }
+}

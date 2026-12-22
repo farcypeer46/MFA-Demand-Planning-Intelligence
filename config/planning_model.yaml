@@ -1,0 +1,14 @@
+# IBP-style planning data model (pattern P1). Names are IBP-style, not SAP technical key-figure names.
+planning_level: [item_id, state_id, wm_yr_wk]
+time_profile: {base: week, aggregates: [month, quarter]}
+key_figures:
+  actuals: {unit: units, source: M5 POS, level: planning_level}
+  unconstrained_demand: {unit: units, source: computed (stockout imputation), level: planning_level}
+  fcst: {unit: units, source: statistical champion, level: planning_level}
+  fcst_p10: {unit: units, source: computed, level: planning_level}
+  fcst_p90: {unit: units, source: computed, level: planning_level}
+  promo_uplift: {unit: units, source: signal-adjusted minus statistical, level: planning_level}
+  consensus_demand: {unit: units, source: statistical + approved changes, level: planning_level}
+  planned_price: {unit: USD, source: M5 sell_prices (state mean), level: planning_level}
+disaggregation:
+  month_to_week: proportional to trailing 52-week history

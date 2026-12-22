@@ -1,0 +1,3 @@
+# Data-package build dependency (scripts/build_data_package.py only; the app never opens a workbook).
+-r requirements.txt
+openpyxl==3.1.5

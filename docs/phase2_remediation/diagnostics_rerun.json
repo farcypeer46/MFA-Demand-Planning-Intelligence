@@ -1,0 +1,129 @@
+{
+  "label": "SYNTHETIC diagnostics re-run (Phase 2 remediation, Checkpoint J)",
+  "original": "docs/phase2_audit/synthetic_diagnostics.json (9 FAIL rows; unchanged)",
+  "summary": {
+    "PASS": 9,
+    "FAIL": 0,
+    "SUPERSEDED": 1
+  },
+  "results": [
+    {
+      "id": "D1",
+      "check": "MAE / RMSE / interval width / interval score / RMSSE-MASE available and correct on the hand example",
+      "expected": {
+        "mae": 17.5,
+        "rmse": 21.79449471770337,
+        "winkler_sum": 370,
+        "mean_width": 30.0,
+        "scaled_errors": true
+      },
+      "observed": {
+        "mae": 17.5,
+        "rmse": 21.794495,
+        "winkler_sum": 370.0,
+        "mean_width": 30.0,
+        "scaled_errors": true
+      },
+      "result": "PASS",
+      "note": "sMAPE is not a registered metric (v2.3 4.1 / v2.4 14.10) and is not implemented"
+    },
+    {
+      "id": "D2",
+      "check": "statistical inference ratio: carried-forward last price vs reference price",
+      "expected": "Track A carries no target-week price covariate (v2.4 14.4, ADR-022)",
+      "observed": {
+        "known_ratio_in_FEATURES_A": false,
+        "known_ratio_only_in_scenario_model": true
+      },
+      "result": "SUPERSEDED",
+      "note": "the original conflict (carried-forward vs reference price at I0) no longer arises: the Track A models have no target-week price feature; the price at the origin enters only as cur_ratio (observed at T)"
+    },
+    {
+      "id": "D6",
+      "check": "initial inventory",
+      "expected": "explicit, documented, model-independent opening state, valued in the ledger",
+      "observed": {
+        "opening_matches_formula": true,
+        "documented_in_module_docstring": true,
+        "opening_value_usd_SIMULATED": 8005.38,
+        "cohort_series": 12
+      },
+      "result": "PASS",
+      "note": "opening = (L + R) x mean POS of history_weeks before the start x multiplier (A40); identical for every model"
+    },
+    {
+      "id": "D7",
+      "check": "inventory sigma at decision origin T must not use any error unrealized at T (fallback included)",
+      "expected": 0.0,
+      "observed": 0.0,
+      "result": "PASS",
+      "note": "rolling_sigma replaced by matured_sigma (P2-06): T' + L <= T; fallback from POS up to T"
+    },
+    {
+      "id": "D7",
+      "check": "control: a matured error does move sigma (the check is not vacuous)",
+      "expected": "> 0",
+      "observed": 66.578545,
+      "result": "PASS",
+      "note": "12 cohort series outside the fallback at step 3"
+    },
+    {
+      "id": "D8",
+      "check": "dev-week scoring target (as the remediated backtest computes it: estimate as of the dev end) unaffected by post-dev-end zeros",
+      "expected": [
+        14.0,
+        14.0,
+        14.0
+      ],
+      "observed": [
+        14.0,
+        14.0,
+        14.0
+      ],
+      "result": "PASS",
+      "note": "primary target is now observed POS (ADR-021); the secondary estimate uses the dev-end vintage (P2-03)"
+    },
+    {
+      "id": "D8",
+      "check": "not-yet-flagged run at the dev end: later zeros add no imputation to a dev week (dev-end vintage)",
+      "expected": 0.0,
+      "observed": 0.0,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D9",
+      "check": "post-dev-end perturbation: scored dev targets unchanged (POS primary and dev-end estimate)",
+      "expected": {
+        "pos": 0,
+        "estimate": 0
+      },
+      "observed": {
+        "pos": 0,
+        "estimate": 0
+      },
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D9",
+      "check": "final_offsets (initial calibration for the test window and the planning cycle) unchanged",
+      "expected": "identical",
+      "observed": {
+        "lgbm": true,
+        "champion": true
+      },
+      "result": "PASS",
+      "note": "final offsets use matured cells only, c = dev end (P2-01)"
+    },
+    {
+      "id": "D9",
+      "check": "planning cycle at the dev end: P10/P90 unchanged by post-dev-end actuals",
+      "expected": 0.0,
+      "observed": 0.0,
+      "result": "PASS",
+      "note": ""
+    }
+  ],
+  "code_revision": "72665b7 (mfa/ and tests/ clean; only documentation uncommitted)"
+}

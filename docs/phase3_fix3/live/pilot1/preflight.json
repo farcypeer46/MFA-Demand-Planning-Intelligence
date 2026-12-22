@@ -1,0 +1,28 @@
+{
+  "experiment_id": "fix3-pilot1",
+  "model": "claude-haiku-5-5",
+  "accepted": true,
+  "arms": {
+    "C": {
+      "accepted": true,
+      "stop_reason": "max_tokens",
+      "served": [
+        "claude-haiku-5-5"
+      ],
+      "prompt_version": "v4",
+      "prompt_hash": "1eca89df8fb9a10d",
+      "cost_usd": 0.0004311
+    },
+    "D": {
+      "accepted": true,
+      "stop_reason": "max_tokens",
+      "served": [
+        "claude-haiku-5-5"
+      ],
+      "prompt_version": "v4",
+      "prompt_hash": "181ea3b48c4cb166",
+      "cost_usd": 0.0006553
+    }
+  },
+  "cost_usd": 0.0010860000000008085
+}

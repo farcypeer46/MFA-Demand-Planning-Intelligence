@@ -1,0 +1,208 @@
+"""Phase 4 integration package from recorded AI answers (no API call). Writes docs/phase3_fix5/integration/*.json.
+
+- demo_investigations.json: development demonstrations with tool trace, evidence, card and answers to planner questions.
+  Case choice is illustrative; it is not evidence of overall performance.
+- pilot_current_verification.json: the fix1 pilot answers under verifier 2.3, in the format Phase 4 already reads.
+
+Run from the repository root: PYTHONPATH=. python docs/phase3_fix5/scripts/build_integration_package.py
+"""
+
+from __future__ import annotations
+
+import hashlib
+import json
+from pathlib import Path
+from typing import Any
+
+from mfa.investigation import history as h
+from mfa.investigation import runner as rn
+from mfa.investigation.assessments import assess
+from mfa.investigation.cards import _duration_line, _line, _status_lines, format_record, render_markdown
+from mfa.investigation.evidence import MISSING_INFO_LABELS
+from mfa.investigation.rulesets import VERIFIER_VERSIONS
+from mfa.investigation.settings import default_settings
+from mfa.investigation.tools import frn_open
+from mfa.model_validation.eval_investigation import _case
+
+OUT = Path("docs/phase3_fix5/integration")
+FIX1 = Path("docs/phase3_remediation/fix1/pilot1/live_ai_progress.jsonl")
+P4, P5 = (Path(f"docs/phase3_{x}/live_ai_progress.jsonl") for x in ("fix4/live/pilot1", "fix5/live/pilot2"))
+DEMOS = [
+    (
+        P5,
+        "FRN-S428-P441-W06",
+        "D",
+        "Sales halved in the week a promotion ended; the agent asks for promotion facts first",
+    ),
+    (
+        P4,
+        "FRN-S671-P834-W05",
+        "D",
+        "Sales fell while stockouts got worse; the agent checks supply, not demand",
+    ),
+    (
+        P4,
+        "FRN-S236-P422-W06",
+        "D",
+        "Sales rose with a promotion; the agent has the promotion plan checked first",
+    ),
+    (P5, "FRN-S409-P789-W05", "D", "Too little to compare with; the agent abstains and monitors"),
+    (
+        P4,
+        "FRN-S738-P112-W06",
+        "D",
+        "REJECTED: the agent ruled out a promotion that had just ended; the rule-based result is shown",
+    ),
+]
+
+
+def rows(path: Path) -> list[dict[str, Any]]:
+    return [json.loads(x) for x in path.read_text().splitlines()]
+
+
+def lines(reg: Any, ids: list[str]) -> list[dict[str, str]]:
+    return [{"evidence_id": i, "text": format_record(reg.records[i])} for i in ids if i in reg.records]
+
+
+def questions(reg: Any, case: Any, sub: Any, card: Any, s: Any) -> list[dict[str, Any]]:
+    """Answers to the planner's follow-up questions. Built by code from the checked answer and evidence, not by a model."""
+    a = assess(reg.records.values(), case, s.exceptions)
+    avail, _, revisions = _status_lines(reg, a)
+    duration = _duration_line(reg, a)
+    censored = a.availability.status == "worsened" and case.direction == "down"
+    could = {
+        True: "Possibly. Availability got worse as sales fell, so recorded sales may understate demand.",
+        False: "Not by a clear worsening: availability did not get clearly worse as sales fell.",
+    }[censored]
+    if case.direction == "up":
+        could = "Sales rose. " + (
+            "Availability improved, so part of the rise may be recovered supply."
+            if a.availability.status == "improved"
+            else "There is no clear improvement in availability that could go with the rise."
+        )
+    if a.availability.status in ("not_checked", "insufficient"):
+        could = "Not known: availability was not checked or has too little data."
+    found = [
+        {
+            "finding": f.finding,
+            "assessment": f.assessment,
+            "for": lines(reg, f.supporting_evidence),
+            "against": lines(reg, f.contradicting_evidence),
+        }
+        for f in sub.findings
+    ]
+    out = [
+        {"hypothesis": r.hypothesis, "evidence_against": lines(reg, r.evidence_against)}
+        for r in sub.ruled_out
+    ]
+    text = lambda x: [] if x is None else [x.text]  # noqa: E731
+    return [
+        {"question": "Why did actual sales deviate from the forecast?", "answer": "No cause is proven. Findings and open hypotheses:",
+         "items": [f"{f['finding']} ({f['assessment']})".replace("_", " ") for f in found]},
+        {"question": "What supports this explanation?", "items": [{k: f[k] for k in ("finding", "for")} for f in found]},
+        {"question": "What evidence contradicts it?",
+         "items": [{k: f[k] for k in ("finding", "against")} for f in found if f["against"]], "ruled_out": out},
+        {"question": "Could availability explain the deviation?", "answer": could, "items": [*text(avail), *text(duration)]},
+        {"question": "Has the forecast already been adjusted?", "items": [x.text for x in revisions] or ["not checked"]},
+        {"question": "What information is missing?", "items": [MISSING_INFO_LABELS[m] for m in sub.missing_information]
+         or ["The agent named no missing information."]},
+        {"question": "What should the planner investigate next?", "answer": card.recommended_next_step,
+         "owner": card.suggested_business_owner, "approval_required": card.approval_required,
+         "changes_if": card.conditions_that_change_it},
+    ]  # fmt: skip
+
+
+def main() -> None:
+    s = default_settings()
+    con, cases = frn_open(s), rn.load_frn_cases(s)
+    manifest = json.loads(Path("docs/phase3_remediation/sampling_manifest.json").read_text())
+    protected = {x["case_id"] for k in ("human_sample", "live_ai_sample") for x in manifest[k]}
+    demos = []
+    for path, cid, arm, title in DEMOS:
+        assert cid not in protected, cid
+        row = next(r for r in rows(path) if (r["case_id"], r["arm"]) == (cid, arm))
+        case = _case(cases, cid)
+        rep = h.recheck_recorded(con, s, case, row)  # raises if the recording does not reproduce
+        sub, reg = rep.historical.submission, h.current_evidence(con, s, rep.historical)
+        assert sub is not None
+        ok = rep.currently_verified
+        shown = rep.display_card
+        final = sub if ok else rn.run_deterministic(con, s, case, "B").submission
+        assert final is not None
+        demos.append(
+            {
+                "case_id": cid,
+                "title": title,
+                "dataset": "FRN (development case; normalized units, no $)",
+                "product": case.product,
+                "location": case.location,
+                "period": f"{case.period_start}..{case.period_end}",
+                "exception_codes": case.exception_codes,
+                "source": "genuine recorded AI investigation",
+                "recording": str(path),
+                "arm": arm,
+                "model": row["model_requested"],
+                "prompt_version": row["prompt_version"],
+                "ruleset": row["ruleset"],
+                "verifier_when_recorded": VERIFIER_VERSIONS[row["ruleset"]],
+                "verification_when_recorded": row["verification"],
+                "verifier_now": VERIFIER_VERSIONS[s.ruleset],
+                "verification_now": rep.current.state,
+                "failures_now": [f"{f.kind}: {f.detail}" for f in rep.current.failures],
+                "decision_source": "ai" if ok else "arm_B_fallback",
+                "tool_trace": [
+                    {
+                        "tool": x.get("tool"),
+                        "status": x.get("status"),
+                        "records": len(x.get("evidence_ids") or []),
+                    }
+                    for x in row["steps"]
+                ],
+                "ai_answer": sub.model_dump(),
+                "cost_usd": row["cost_usd"],
+                "latency_s": row["latency_s"],
+                "recommended_action": final.recommended_action,
+                "evidence_sufficient": final.evidence_sufficient,
+                "card": shown.model_dump(),
+                "card_markdown": render_markdown(shown, final.rationale),
+                "follow_up": questions(reg, case, final, shown, s) if ok else [],
+                "evidence": [
+                    {"evidence_id": i, "text": _line(reg, "", [i]).text}
+                    for i in dict.fromkeys(
+                        i for f in sub.findings for i in (*f.supporting_evidence, *f.contradicting_evidence)
+                    )
+                    if i in reg.records
+                ],
+            }
+        )
+    OUT.mkdir(parents=True, exist_ok=True)
+    label = "Development demonstrations chosen for illustration. Not evidence of overall performance; Gate 4 is FIX."
+    (OUT / "demo_investigations.json").write_text(
+        json.dumps({"package_version": "fix5-1", "label": label, "investigations": demos}, indent=1) + "\n"
+    )
+    answers = []
+    for row in rows(FIX1):
+        rep = h.recheck_recorded(con, s, _case(cases, row["case_id"]), row)
+        raw = row["raw_submissions"][-1]
+        answers.append(
+            {
+                "case_id": row["case_id"],
+                "arm": row["arm"],
+                "answer_sha256": hashlib.sha256(json.dumps(raw, sort_keys=True).encode()).hexdigest(),
+                "original": row["verification"],
+                "current": rep.current.state,
+                "failures": [f"{f.kind}: {f.detail}" for f in rep.current.failures],
+            }
+        )
+    doc = {
+        "what": "Recorded Claude answers of the fix1 development pilot, checked again offline with verifier 2.3.",
+        "ruleset_version": s.ruleset,
+        "verifier_version": VERIFIER_VERSIONS[s.ruleset],
+        "source": "docs/phase3_fix5/scripts/build_integration_package.py",
+        "answers": answers,
+    }
+    (OUT / "pilot_current_verification.json").write_text(json.dumps(doc, indent=1) + "\n")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,182 @@
+{
+  "checks": [
+    {
+      "name": "complete_grid",
+      "rule": "Every item x state has a row for every week",
+      "found": "1,339,572 rows = 4,836 series x 277 weeks",
+      "passed": true
+    },
+    {
+      "name": "unique_keys",
+      "rule": "No duplicate item x state x week rows",
+      "found": "0 duplicates",
+      "passed": true
+    },
+    {
+      "name": "no_missing_units",
+      "rule": "Sold and repaired units are never missing",
+      "found": "0 missing",
+      "passed": true
+    },
+    {
+      "name": "valid_units",
+      "rule": "Units sold are whole numbers and never negative",
+      "found": "0 bad values",
+      "passed": true
+    },
+    {
+      "name": "weeks_continuous",
+      "rule": "Weeks run without gaps and every week has calendar data",
+      "found": "0 missing weeks, 0 weeks without calendar",
+      "passed": true
+    },
+    {
+      "name": "price_consistent",
+      "rule": "A price exists exactly when the item is on sale, and is always positive",
+      "found": "0 mismatches, 0 non-positive prices",
+      "passed": true
+    },
+    {
+      "name": "no_sales_without_price",
+      "rule": "No units sold in a week without a price",
+      "found": "0 rows",
+      "passed": true
+    },
+    {
+      "name": "no_sales_before_launch",
+      "rule": "No units sold before an item's first sale week",
+      "found": "0 rows",
+      "passed": true
+    },
+    {
+      "name": "repair_only_adds",
+      "rule": "Stockout repair only adds demand, never removes sales",
+      "found": "0 rows below units sold",
+      "passed": true
+    },
+    {
+      "name": "npi_flag_consistent",
+      "rule": "New-item flag = fewer than 26 weeks since first sale",
+      "found": "0 mismatches",
+      "passed": true
+    },
+    {
+      "name": "promo_is_price_cut",
+      "rule": "Every promotion week is also a price-cut week",
+      "found": "0 rows",
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "history": {
+    "first_week": "2011-01-29",
+    "last_week": "2016-02-13",
+    "weeks": 264,
+    "frozen_weeks_excluded": 13,
+    "items": 1612,
+    "states": 3
+  },
+  "zeros": {
+    "share_all_rows": 0.2748,
+    "share_not_on_sale": 0.192,
+    "share_on_sale": 0.1024
+  },
+  "demand_patterns_last_52_weeks": {
+    "smooth": 4142,
+    "erratic": 158,
+    "intermittent": 466,
+    "lumpy": 70
+  },
+  "units_per_week_by_year": {
+    "2012": {
+      "sold": 65254.0,
+      "repaired": 68156.0
+    },
+    "2013": {
+      "sold": 79544.0,
+      "repaired": 83450.0
+    },
+    "2014": {
+      "sold": 78613.0,
+      "repaired": 81995.0
+    },
+    "2015": {
+      "sold": 91839.0,
+      "repaired": 94995.0
+    }
+  },
+  "seasonality_index_by_month": {
+    "HOBBIES": {
+      "1": 0.933,
+      "2": 1.004,
+      "3": 0.998,
+      "4": 1.006,
+      "5": 1.032,
+      "6": 1.039,
+      "7": 0.997,
+      "8": 0.981,
+      "9": 0.967,
+      "10": 1.044,
+      "11": 1.014,
+      "12": 0.985
+    },
+    "HOUSEHOLD": {
+      "1": 0.868,
+      "2": 0.992,
+      "3": 0.985,
+      "4": 0.963,
+      "5": 0.968,
+      "6": 1.016,
+      "7": 1.035,
+      "8": 1.11,
+      "9": 1.094,
+      "10": 1.045,
+      "11": 0.987,
+      "12": 0.936
+    }
+  },
+  "unit_share_by_category_state": {
+    "HOBBIES CA": 0.148,
+    "HOBBIES TX": 0.077,
+    "HOBBIES WI": 0.073,
+    "HOUSEHOLD CA": 0.312,
+    "HOUSEHOLD TX": 0.211,
+    "HOUSEHOLD WI": 0.178
+  },
+  "price_cuts": {
+    "share_of_on_sale_weeks": 0.0137,
+    "median_series_lift": 0.927,
+    "series_with_flagged_and_other_weeks": 1987,
+    "share_flagged_weeks_price_not_lower_than_prior_week": 0.6908
+  },
+  "promo": {
+    "share_of_on_sale_weeks": 0.0047,
+    "median_series_lift": 0.916,
+    "series_with_flagged_and_other_weeks": 1414,
+    "share_flagged_weeks_price_not_lower_than_prior_week": 0.4157
+  },
+  "event_week_vs_neighbors": {
+    "sporting": 1.025,
+    "cultural": 0.997,
+    "national": 0.987,
+    "religious": 1.001,
+    "christmas": 0.901
+  },
+  "snap_4plus_days_vs_fewer": {
+    "CA": 1.022,
+    "TX": 1.005,
+    "WI": 1.01
+  },
+  "stockout_repaired_share": {
+    "HOBBIES CA": 0.0438,
+    "HOBBIES TX": 0.057,
+    "HOBBIES WI": 0.0485,
+    "HOUSEHOLD CA": 0.0367,
+    "HOUSEHOLD TX": 0.0358,
+    "HOUSEHOLD WI": 0.0389
+  },
+  "new_items": {
+    "series_launching_after_week_1": 2760,
+    "series_total": 4836
+  }
+}

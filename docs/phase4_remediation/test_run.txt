@@ -1,0 +1,14 @@
+Full suite, 7 parallel parts, 2026-12-21, code at 9965304 plus documentation edits
+plan0: 56 passed, 3 warnings in 217.39s (0:03:37)
+plan1: 56 passed, 1 skipped, 3 warnings in 220.52s (0:03:40)
+plan2: 57 passed, 3 warnings in 239.44s (0:03:59)
+plan3: 1 failed, 55 passed, 1 skipped, 3 warnings in 356.80s (0:05:56)
+unit: 355 passed, 1 warning in 187.08s (0:03:07)
+integ: 9 passed, 61 warnings in 81.58s (0:01:21)
+inv: 68 passed in 20.36s
+The one failure (plan3) was an expected message text in test_12b: the changed cell was refused, with a clearer message. Test text updated, then: 5 passed, 44 deselected, 3 warnings in 24.70s
+eval regression: 1 passed, 19 deselected in 1.32s
+mypy: Success: no issues found in 131 source files
+ruff check and format: clean
+coverage: overall 90%, governance controls + metrics 96%, planning_outputs without legacy 94%
+audit chains A and B: intact

@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you refer to this software, please cite it using these metadata."
+type: software
+version: "1.0.0-rc.1"
+title: "Monthly Forecast Assistant (MFA): Demand Planning Intelligence"
+abstract: >-
+  A demand planning workflow that forecasts weekly retail demand at item x region level, ranks forecast exceptions
+  by dollar exposure, investigates each exception with cited and deterministically verified evidence, and routes
+  every proposed forecast change to a named planner for approval.
+authors:
+  - given-names: Salman
+    family-names: Farcy
+    affiliation: "University of Maryland, College Park"
+repository-code: "https://github.com/farcypeer46/MFA-Demand-Planning-Intelligence"
+keywords:
+  - demand planning
+  - demand forecasting
+  - forecast exception management
+  - LightGBM
+  - LLM verification
+  - M5
+references:
+  - type: article
+    title: "M5 accuracy competition: Results, findings, and conclusions"
+    authors:
+      - family-names: Makridakis
+        given-names: Spyros
+      - family-names: Spiliotis
+        given-names: Evangelos
+      - family-names: Assimakopoulos
+        given-names: Vassilios
+    journal: "International Journal of Forecasting"
+    volume: 38
+    issue: 4
+    start: 1346
+    end: 1364
+    year: 2022
+  - type: dataset
+    title: "FreshRetailNet-50K"
+    authors:
+      - name: "Dingdong-Inc"
+    url: "https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K"
+    license: CC-BY-4.0
+    notes: "Wang et al. (2025), arXiv:2505.16319"

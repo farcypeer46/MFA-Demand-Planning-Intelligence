@@ -1,0 +1,42 @@
+# Read-only demonstration server. Run locally with --server.address localhost to keep it private;
+# a managed host sets its own address and port. Font: the operating system's UI font stack:
+# no font, script or telemetry request leaves the machine.
+[server]
+headless = true
+runOnSave = false
+enableStaticServing = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+showErrorDetails = "none"
+showSidebarNavigation = false
+
+[runner]
+magicEnabled = false
+
+[logger]
+level = "warning"
+
+[theme]
+base = "light"
+primaryColor = "#2E6B5B"
+backgroundColor = "#F5F7F8"
+secondaryBackgroundColor = "#EEF2F3"
+textColor = "#22282B"
+linkColor = "#2E6B5B"
+font = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+headingFont = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+codeFont = "monospace"
+baseFontSize = 14
+baseRadius = "medium"
+borderColor = "#E1E6E8"
+showWidgetBorder = true
+chartCategoricalColors = ["#1B8A69", "#C9762F", "#4C63B6"]
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F7F8"
+borderColor = "#E1E6E8"

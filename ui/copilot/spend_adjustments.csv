@@ -1,0 +1,3 @@
+ts_utc,task,model,input_tokens,output_tokens,cost_usd,mode,note
+2026-12-22T05:57Z,copilot_schema_diagnosis_interpret,claude-haiku-5-5,1392,181,0.000230,live,"Direct SDK call outside the Copilot wrapper while diagnosing 'Schema is too complex'; tokens from the API response usage, cost from the project price table; time approximate (between 05:56:02Z and 05:58:35Z)"
+2026-12-22T05:57Z,copilot_schema_diagnosis_explain,claude-haiku-5-5,896,333,0.000256,live,"Direct SDK call outside the Copilot wrapper while diagnosing 'Schema is too complex'; tokens from the API response usage, cost from the project price table; time approximate"

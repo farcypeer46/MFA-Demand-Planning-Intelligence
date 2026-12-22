@@ -1,0 +1,71 @@
+Phase 3 fix7 regression run, 2026-12-22, branch phase3-fix7 at 331f336 (clean tree)
+Interpreter: the project's pinned Python 3.11 environment, unchanged; no dependency installed.
+Environment: ANTHROPIC_API_KEY and MFA_ROOT unset; live calls not authorized in config/investigation.yaml. Serial run.
+
+pytest --cov=mfa                          976 passed, 0 failed, 0 skipped, 65 warnings (1117 s)
+coverage                                  91% overall (gate 75%); governance_controls 93-100%, demand_forecasting/metrics.py 96% (gate 90%)
+tests/investigation + tests/planning      612 passed (after the 331f336 fix)
+ruff check / ruff format --check / mypy   pass on mfa and tests
+Expected-failure (xfail) tests from 24737ba are now active regression tests; no test was skipped or relaxed.
+
+--- coverage and summary (tail of the run) ---
+mfa/model_validation/__init__.py                      0      0   100%
+mfa/model_validation/email_gen.py                   176      1    99%
+mfa/model_validation/eval_adjustments.py             47      3    94%
+mfa/model_validation/eval_forecast.py               146      2    99%
+mfa/model_validation/eval_guardrails.py             168      4    98%
+mfa/model_validation/eval_hygiene.py                125      8    94%
+mfa/model_validation/eval_investigation.py          372      6    98%
+mfa/model_validation/eval_promo_intake.py           108      1    99%
+mfa/model_validation/eval_real_announcements.py      96     96     0%
+mfa/model_validation/eval_robustness.py              57      2    96%
+mfa/model_validation/eval_rootcause.py               58      9    84%
+mfa/model_validation/eval_signal.py                 100      3    97%
+mfa/model_validation/feed_gen.py                    136      6    96%
+mfa/model_validation/inject.py                       94     16    83%
+mfa/model_validation/origin_safety_real.py          160      8    95%
+mfa/model_validation/phase2_dev.py                  194     15    92%
+mfa/model_validation/phase2_eval.py                 299      5    98%
+mfa/model_validation/regex_baseline.py               30      0   100%
+mfa/model_validation/run_all.py                     293     41    86%
+mfa/model_validation/stockout_masking.py            476     14    97%
+mfa/model_validation/usefulness.py                   75     27    64%
+mfa/pipeline.py                                     176     15    91%
+mfa/planner_menu.py                                  95      8    92%
+mfa/planning_outputs/__init__.py                      0      0   100%
+mfa/planning_outputs/actions.py                      37      0   100%
+mfa/planning_outputs/analytics.py                   209     20    90%
+mfa/planning_outputs/approvals.py                   474     23    95%
+mfa/planning_outputs/benchmark_workbook.py           39      0   100%
+mfa/planning_outputs/commands.py                    114     12    89%
+mfa/planning_outputs/consistency.py                  52      9    83%
+mfa/planning_outputs/cycle.py                       395     33    92%
+mfa/planning_outputs/evidence_run.py                262     24    91%
+mfa/planning_outputs/feasibility.py                  42      0   100%
+mfa/planning_outputs/finance.py                      24      0   100%
+mfa/planning_outputs/investigation_checks.py         91      4    96%
+mfa/planning_outputs/investigations.py              386     18    95%
+mfa/planning_outputs/legacy/__init__.py               0      0   100%
+mfa/planning_outputs/legacy/approvals_v1.py          75      5    93%
+mfa/planning_outputs/legacy/consensus.py             82     38    54%
+mfa/planning_outputs/legacy/cycle_views.py          208    163    22%
+mfa/planning_outputs/legacy/excel_export.py         195     42    78%
+mfa/planning_outputs/legacy/fixtures.py              51     51     0%
+mfa/planning_outputs/legacy/scorecards.py            81      8    90%
+mfa/planning_outputs/plan_state.py                  261     17    93%
+mfa/planning_outputs/plan_views.py                  166      8    95%
+mfa/planning_outputs/planning_store.py              149      8    95%
+mfa/planning_outputs/powerbi.py                      83      3    96%
+mfa/planning_outputs/render.py                       23      0   100%
+mfa/planning_outputs/reviews.py                      51      5    90%
+mfa/planning_outputs/sop_onepager.py                162      4    98%
+mfa/planning_outputs/state_check.py                  60      4    93%
+mfa/planning_outputs/ui_export.py                   399     48    88%
+mfa/planning_outputs/workbook.py                    456      2    99%
+mfa/promo_intake.py                                 249     26    90%
+mfa/promo_reconciliation.py                         105      1    99%
+mfa/run.py                                          177     26    85%
+mfa/store.py                                        181      7    96%
+mfa/table_hash.py                                    67      3    96%
+TOTAL                                             17318   1584    91%
+976 passed, 65 warnings in 1117.43s (0:18:37)

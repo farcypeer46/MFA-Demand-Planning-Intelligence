@@ -1,0 +1,426 @@
+# Business-rule acceptance matrix, Phase 4 (ADR-039). Checked by tests/planning/test_business_rule_matrix.py: every
+# configured value must equal the configuration in force, every file and every named test must exist.
+# class: A registered analytical rule | B configurable business policy | C data limitation | D operational control
+#        E demonstration-only assumption | F unvalidated business hypothesis
+# No threshold here was agreed with a planning organization. "Origin: placeholder" means an analyst chose it.
+rules:
+- id: BR-01
+  name: One-way miss alert
+  class: [A, F]
+  objective: Find product-regions whose forecast keeps missing in the same direction
+  decision: Whether to ask Sales or the account team why sales differ from the forecast
+  inputs: Weekly sales and the forecast made one week before, last 13 known weeks
+  evidence: Tracking signal and bias, shown with direction and size
+  assumptions: A run of same-side misses points to something the forecast does not know
+  calculation: "|sum(sales - forecast)| / mean(|sales - forecast|) > limit"
+  config: {settings.monitoring.tracking_signal_alert: 4.0, settings.monitoring.current_weeks: 13}
+  threshold_origin: Textbook convention for the tracking signal; not calibrated here
+  eligibility: Every product-region with at least one known miss
+  missing_data: Unknown weeks are skipped in sales and forecast alike
+  contradictory: A stockout alert on the same item puts the availability check first
+  expected: State the direction and the size; ask why; change the forecast only for a reason that can be named
+  prohibited: "'Normal variation', 'no change needed', or an automatic change"
+  approval: None for the alert; any change follows BR-08 to BR-14
+  audit: Stored with the cycle
+  implementation: mfa/planning_outputs/analytics.py
+  tests: [test_s12, test_s13, test_s47]
+  limitations: Flags 41% of series, about as many as random signs would (40%); in the next four weeks the direction repeats in 49.5% of cases. It is a screening signal, not a prediction
+- id: BR-02
+  name: High recent error alert
+  class: [B, F]
+  objective: Find product-regions with a large recent miss on relevant volume
+  decision: Which items to look at
+  inputs: Sales and forecasts of the last 13 weeks
+  evidence: Recent WAPE and volume
+  assumptions: Recent large errors tend to continue
+  calculation: WAPE > limit and units >= minimum
+  config: {settings.cycle.high_error_wape: 0.5, settings.cycle.high_error_min_units: 20}
+  threshold_origin: Placeholder
+  eligibility: Items with the minimum volume
+  missing_data: Items without sales have no WAPE and are not flagged
+  contradictory: Shown beside the other alerts
+  expected: Check the item; look for a nameable cause
+  prohibited: Flag tiny volumes for a large percentage
+  approval: None for the alert
+  audit: Stored with the cycle
+  implementation: mfa/planning_outputs/analytics.py
+  tests: [test_s14, test_s16]
+  limitations: Useful in the exploratory check (next WAPE 48.7% against 24.8% without a flag); not registered as a test
+- id: BR-03
+  name: Season pace alert
+  class: [B, C]
+  objective: See early that a season runs above or below plan
+  decision: Whether to revisit the season assumption
+  inputs: Season-to-date sales and forecasts
+  evidence: Sales divided by forecast since the season began
+  assumptions: A fiscal quarter stands for a season
+  calculation: ratio < low or > high, after the minimum number of weeks
+  config: {settings.pace.low: 0.85, settings.pace.high: 1.15, settings.pace.min_season_weeks: 4}
+  threshold_origin: Placeholder
+  eligibility: At least four known weeks of the season
+  missing_data: Not evaluated; the workbook says so
+  contradictory: Shown beside the other alerts
+  expected: Ask whether the season assumption still holds
+  prohibited: Report "no pace problem" when the alert could not be evaluated
+  approval: None for the alert
+  audit: Result of the rule check stored with the cycle
+  implementation: mfa/planning_outputs/feasibility.py
+  tests: [test_impossible_rules_stop_the_cycle_and_limits_are_stated]
+  limitations: Not evaluable in the current cycle (the season is too young). Elsewhere it flags 1,273 to 2,280 series
+- id: BR-04
+  name: Estimated stockout alert
+  class: [A, C]
+  objective: Avoid reading empty shelves as low demand
+  decision: Check stock before touching the forecast
+  inputs: Zero-sales runs of stores that sell the item often
+  evidence: Estimated empty-shelf store-days, 8 weeks
+  assumptions: A long zero run in a fast seller means an empty shelf (ADR-016)
+  calculation: suspected store-days >= minimum
+  config: {settings.cycle.stockout_min_days: 1}
+  threshold_origin: Detection rule registered in ADR-016; the one-day minimum is a placeholder
+  eligibility: Store-days with a price in a complete week
+  missing_data: No inventory record exists in M5; always called an estimate
+  contradictory: With a one-way miss, availability is checked first
+  expected: Check shelves and stock with replenishment
+  prohibited: A lost-sales amount; a forecast cut because of low sales
+  approval: None for the alert
+  audit: Stored with the cycle
+  implementation: mfa/planning_outputs/actions.py
+  tests: [test_s02, test_s47]
+  limitations: One store-day in ten stores is enough, so half of all series are flagged
+- id: BR-05
+  name: Review list and priority
+  class: [B, F]
+  objective: Put the largest dollar uncertainty first
+  decision: What to look at with limited time
+  inputs: P10, P90, draft plan, reference price, forecast weeks 1 to 4
+  evidence: Upside and downside exposure; rank and its reason are printed
+  assumptions: A wide range on an expensive or fast item deserves attention
+  calculation: sum of (P90 - draft) x price and (draft - P10) x price, each floored at zero; largest 50
+  config: {settings.cycle.exceptions_top_n: 50, settings.cycle.exposure_weeks: 4}
+  threshold_origin: Placeholder; list length is a capacity assumption
+  eligibility: Flagged items; items without a price are always listed
+  missing_data: No price means no dollar rank, never $0
+  contradictory: Range reliability is printed when one side failed often (BR-06)
+  expected: Review from the top; the number of items not shown is always stated
+  prohibited: Any claim of saved time or of an optimal order
+  approval: None
+  audit: Rank and inputs stored with the cycle
+  implementation: mfa/planning_outputs/analytics.py
+  tests: [test_s15, test_s50, test_totals_reconcile_across_every_output]
+  limitations: Exploratory check only; past error, sales value and exposure find similar shares of the later miss
+- id: BR-06
+  name: Range reliability note
+  class: [E]
+  objective: Warn when the low or high case of an item has failed often
+  decision: How far to trust the exposure of an item
+  inputs: Sales and the P10-P90 range of every known backtest week (47 in the current cycle)
+  evidence: Share of weeks above and below the range, each side alone
+  assumptions: 10% is expected on each side
+  calculation: share on one side > limit
+  config: {settings.cycle.range_miss_alert: 0.2}
+  threshold_origin: Analyst choice, twice the expected share (A57)
+  eligibility: Items with known weeks
+  missing_data: No note
+  contradictory: The note stands beside the dollar figure
+  expected: Treat the affected side as probably understated
+  prohibited: Change the range or the model
+  approval: None
+  audit: Shares stored with the cycle
+  implementation: mfa/planning_outputs/plan_views.py
+  tests: [test_range_note_names_the_failing_side]
+  limitations: With 47 overlapping weeks the share is itself uncertain
+- id: BR-07
+  name: Suspected data error
+  class: [A, B]
+  objective: Stop one wrong week from moving the plan
+  decision: Confirm or correct the data
+  inputs: Weekly sales against their usual level
+  evidence: The anomalous week
+  assumptions: A cap on the ratio separates errors from events
+  calculation: rule-table cause data_error; proposal = 13-week median level
+  config: {settings.cycle.exceptions_top_n: 50}
+  threshold_origin: ADR-009 and the rule table
+  eligibility: A number is proposed only for items on the review list
+  missing_data: No proposal
+  contradictory: A promotion proposal on the same cell comes first
+  expected: Suspected errors outside the list are counted and named, for a data check
+  prohibited: Say that each of them needs a forecast change
+  approval: As BR-08 to BR-14
+  audit: Proposal record
+  implementation: mfa/planning_outputs/plan_views.py
+  tests: [test_suspected_data_errors_outside_the_list_are_stated]
+  limitations: No suspected error was confirmed by a data owner
+- id: BR-08
+  name: Automatic change to the draft
+  class: [B]
+  objective: Keep trivial changes away from people
+  decision: None needed; visible and reversible
+  inputs: Old and new value, reference price
+  evidence: Percent and dollar size of the change
+  assumptions: Small changes are harmless
+  calculation: (percent <= limit and dollars <= limit) or dollars < floor
+  config: {policy.tiers.tier0_max_pct: 0.05, policy.tiers.tier0_max_usd: 500, policy.tiers.tier0_materiality_floor_usd: 25}
+  threshold_origin: Placeholder; needs an approved business policy
+  eligibility: No conflict, not in the locked weeks, known price, not typed by a person
+  missing_data: Without a price never automatic
+  contradictory: A percent above 5% passes when the change is under $25; above 25% never
+  expected: Draft only, logged, reversible
+  prohibited: Publication without a named person
+  approval: None for the draft; release by a named person
+  audit: Proposal record with route and reason
+  implementation: mfa/governance_controls/policy.py
+  tests: [test_automatic_change_touches_the_draft_only, test_s50]
+  limitations: Dollar floor decides for low-value items, so an automatic change can be up to 25% of a small forecast
+- id: BR-09
+  name: Planner approval
+  class: [B]
+  objective: A person decides on medium changes
+  decision: Approve, edit or reject
+  inputs: The proposal and its evidence
+  evidence: Old and new value, range, reason
+  assumptions: Limits match planner authority
+  calculation: up to 25% and up to $5,000, above BR-08
+  config: {policy.tiers.tier1_max_pct: 0.25, policy.tiers.tier1_max_usd: 5000}
+  threshold_origin: Placeholder
+  eligibility: Draft plan, current revision
+  missing_data: No price goes to the planner at least
+  contradictory: One change, one decision; two rows are refused
+  expected: Decision with name, role and, where needed, reason
+  prohibited: Generic names; silent overwrite
+  approval: Demand planner
+  audit: Decision record in the hash chain
+  implementation: mfa/planning_outputs/approvals.py
+  tests: [test_s29, test_s31, test_s32, test_s33, test_s49]
+  limitations: Names are self-declared (A55)
+- id: BR-10
+  name: Manager approval
+  class: [B]
+  objective: Two people see large or risky changes
+  decision: Approve, edit or reject
+  inputs: As BR-09
+  evidence: As BR-09, plus a written explanation
+  assumptions: Limits match manager authority
+  calculation: above 25%, above $5,000, zero baseline, locked week, conflict, or a large event
+  config: {policy.tiers.tier1_max_pct: 0.25, policy.tiers.tier1_max_usd: 5000, policy.tiers.tier2_max_skus: 20}
+  threshold_origin: Placeholder
+  eligibility: Role Planning manager
+  missing_data: A zero baseline has no percentage and goes to the manager
+  contradictory: The highest level that applies wins
+  expected: Publication waits for the decision
+  prohibited: Override by acknowledging open work
+  approval: Planning manager
+  audit: Decision record
+  implementation: mfa/governance_controls/policy.py
+  tests: [test_s17, test_s34, test_s38]
+  limitations: The large-event rule counts approval groups; without promotion records it cannot fire
+- id: BR-11
+  name: Locked weeks
+  class: [B]
+  objective: Protect weeks that supply already acts on
+  decision: Manager only
+  inputs: Weeks ahead of the as-of week
+  evidence: Policy reason on the proposal
+  assumptions: Two weeks of supply lead
+  calculation: weeks ahead <= limit; under the floor held
+  config: {policy.tiers.frozen_horizon_weeks: 2, policy.tiers.frozen_hold_below_usd: 25}
+  threshold_origin: Placeholder
+  eligibility: Every change
+  missing_data: No price means not held; the manager decides
+  contradictory: Any other manager reason ends the hold
+  expected: Small changes logged and not applied
+  prohibited: Automatic change
+  approval: Planning manager
+  audit: Status held or decision record
+  implementation: mfa/governance_controls/policy.py
+  tests: [test_routes_of_every_kind_of_change]
+  limitations: No real lead time is known
+- id: BR-12
+  name: Conflicting records
+  class: [B]
+  objective: A person settles contradicting sources
+  decision: Which record is right
+  inputs: Retailer calendar and account-team message
+  evidence: Both records
+  assumptions: Conflicts are rare and matter above the floor
+  calculation: conflict and dollars >= limit goes to the manager
+  config: {policy.tiers.conflict_escalate_above_usd: 25}
+  threshold_origin: Reviewer decision 3, 2026-12-21
+  eligibility: Track B only (SYNTHETIC records)
+  missing_data: No price goes to the manager
+  contradictory: Is the rule itself
+  expected: Never automatic
+  prohibited: Choosing one source silently
+  approval: Planner under the floor, manager above
+  audit: Proposal and decision records
+  implementation: mfa/governance_controls/policy.py
+  tests: [test_routes_of_every_kind_of_change]
+  limitations: No real conflict was seen
+- id: BR-13
+  name: Automatic change cap
+  class: [B]
+  objective: Bound the total of unseen changes
+  decision: Planner takes over beyond the cap
+  inputs: Running total of automatic dollars
+  evidence: Policy reason
+  assumptions: Total size matters even if each change is small
+  calculation: running total + change > cap
+  config: {policy.cycle_auto_apply_cap_usd: 10000}
+  threshold_origin: Placeholder
+  eligibility: Automatic changes, smallest first
+  missing_data: Not applicable
+  contradictory: Not applicable
+  expected: The rest goes to the planner
+  prohibited: Dependence on row order
+  approval: Planner beyond the cap
+  audit: Proposal record
+  implementation: mfa/governance_controls/policy.py
+  tests: [test_cap_does_not_depend_on_the_listing_order]
+  limitations: Not reached in the current cycles
+- id: BR-14
+  name: Manual adjustment
+  class: [B, D]
+  objective: Let a planner bring in what the data does not know
+  decision: New value for one product, region and week
+  inputs: Product, region, week, value, reason code, explanation
+  evidence: The written explanation
+  assumptions: The person knows more than the data
+  calculation: Percent and dollars recomputed from stored values, then BR-09 to BR-11
+  config: {policy.approvals.max_new_adjustments: 25, policy.approvals.justification_min_chars: 10}
+  threshold_origin: Prototype choice
+  eligibility: Forecast weeks of the current draft
+  missing_data: Any empty field is refused
+  contradictory: Refused together with "Reviewed - no change" for the same item
+  expected: Statistical forecast stays; draft carries the change after approval
+  prohibited: Negative values, text, unknown items, a cell with an open proposal
+  approval: By size
+  audit: Proposal, decision and exception review
+  implementation: mfa/planning_outputs/approvals.py
+  tests: [test_s29, test_s30, test_journey_b_adjustment_to_publication_and_undo]
+  limitations: The quality of the reason is not judged
+- id: BR-15
+  name: Exception review
+  class: [B, D]
+  objective: Know what was looked at and what was decided, also when nothing changes
+  decision: No change, information needed, escalate, or back to pending
+  inputs: The person's choice and reason
+  evidence: Reason, name, role, time, revision
+  assumptions: A looked-at item without a record is an unreviewed item
+  calculation: Allowed steps between five states; only the manager closes an escalation
+  config: {policy.approvals.justification_min_chars: 10}
+  threshold_origin: Prototype choice
+  eligibility: Items on the current review list, draft plan
+  missing_data: Missing name or reason is refused
+  contradictory: No change is refused while a proposal for the item waits
+  expected: Status in the workbook, summary, state file and UI export
+  prohibited: A review that changes the forecast; overwriting an earlier review
+  approval: Planner; manager for escalations
+  audit: One hash-chained record per review
+  implementation: mfa/planning_outputs/reviews.py
+  tests: [test_s35, test_s36, test_s48, test_only_the_manager_closes_an_escalated_exception, test_journey_a_review_without_change_to_publication]
+  limitations: No planner has used it yet
+- id: BR-16
+  name: Publication with open work
+  class: [D]
+  objective: Nobody publishes unfinished work by accident
+  decision: Publish now or finish first
+  inputs: Counts of reviews, information requests, escalations and proposals
+  evidence: The counts are printed and stored with the plan
+  assumptions: No policy says that every exception must be reviewed
+  calculation: Any open item needs an explicit acknowledgement; an open manager item always blocks
+  config: {}
+  threshold_origin: Not applicable
+  eligibility: Track A draft that passes its integrity checks
+  missing_data: Not applicable
+  contradictory: Counts must equal the release record
+  expected: "PUBLISH WITH OPEN WORK typed in the menu"
+  prohibited: Publishing Track B; publishing over an open manager item
+  approval: Named planner or manager
+  audit: Release record with all counts and open exception ids
+  implementation: mfa/planning_outputs/plan_state.py
+  tests: [test_s37, test_s38, test_s40, test_s41]
+  limitations: Whether unreviewed items should block is a human decision
+- id: BR-17
+  name: Peer comparison
+  class: [A, C]
+  objective: Tell a local movement from a shared one
+  decision: Whom to ask, one location or the region
+  inputs: The same item in comparable stores or states, same week
+  evidence: Number of peers and how they moved
+  assumptions: Peers face similar conditions
+  calculation: At least three stores in FreshRetailNet; two other regions in M5, as limited support only
+  config: {investigation.exceptions.peer_min: 3, investigation.m5.peer_min_regions: 2, investigation.exceptions.widespread_min_stores: 5}
+  threshold_origin: Registered per dataset (M5 amendment in docs/phase3_fix3); owner Phase 3
+  eligibility: FreshRetailNet stores; M5 products listed and priced in both other states that week
+  missing_data: Shown as unavailable, never as "the forecast is right"
+  contradictory: Mixed peers support neither statement
+  expected: No local or shared statement without peers
+  prohibited: Lowering the global minimum; inventing peers
+  approval: None; advice only
+  audit: Rule check stored with the cycle
+  implementation: mfa/planning_outputs/feasibility.py
+  tests: [test_s07, test_s08, test_s09, test_s10]
+  limitations: Two regions never justify a conclusion on their own
+- id: BR-18
+  name: Recorded AI answers
+  class: [A, D]
+  objective: Never show an answer that fails the rules in force
+  decision: Show the recording or the rule-based result
+  inputs: Recorded answer, original and current verification
+  evidence: Both results, rule versions and reasons
+  assumptions: A stricter verifier supersedes an older one for display
+  calculation: Shown as AI only if accepted by both
+  config: {}
+  threshold_origin: Not applicable
+  eligibility: Five development cases; no M5 AI answer exists
+  missing_data: The label says "not checked under the current rules"; acceptance is never assumed
+  contradictory: Current rejection shows the rule-based result with the reason
+  expected: 2 of 10 pilot answers shown as AI (verifier 2.2)
+  prohibited: Relabeling the old outcome; using registered evaluation cases
+  approval: None; advice only
+  audit: Recordings unchanged; answer text matched by hash
+  implementation: mfa/planning_outputs/investigations.py
+  tests: [test_s27, test_s28, test_s43, test_recorded_ai_outputs_reproduce_and_the_rejected_one_falls_back]
+  limitations: Passing verification is not decision accuracy
+- id: BR-19
+  name: Dollar figures
+  class: [A, C, E]
+  objective: Show size in money without inventing a cost or loss
+  decision: Order of review
+  inputs: Units and the highest retail price of the last 8 weeks
+  evidence: Price basis printed in every output
+  assumptions: Retail price stands for value (A52)
+  calculation: units x price
+  config: {settings.cycle.exposure_weeks: 4}
+  threshold_origin: A52
+  eligibility: M5 only; FreshRetailNet has no money
+  missing_data: Empty, counted, never $0
+  contradictory: Not applicable
+  expected: Called retail sell-out value proxy
+  prohibited: Lost revenue, savings, margin, excess inventory
+  approval: None
+  audit: Recomputed by verify_cycle.py
+  implementation: mfa/planning_outputs/finance.py
+  tests: [test_s50, test_totals_reconcile_across_every_output]
+  limitations: Not the value at the manufacturer's price
+- id: BR-20
+  name: Track separation
+  class: [D, E]
+  objective: Keep synthetic promotion records out of the plan
+  decision: None
+  inputs: Track of the cycle and of the file
+  evidence: Banner, file name, database
+  assumptions: Not applicable
+  calculation: Separate database per track
+  config: {settings.cycle.track_b_as_of_week_idx: 256}
+  threshold_origin: ADR-019
+  eligibility: Track B is a demonstration scenario
+  missing_data: Not applicable
+  contradictory: A file of the other track is refused
+  expected: Track B can be reviewed, never published
+  prohibited: A synthetic number in Track A, the UI or a headline
+  approval: As BR-09 and BR-10 inside the scenario
+  audit: Own audit chain
+  implementation: mfa/planning_outputs/plan_state.py
+  tests: [test_s42]
+  limitations: Records are SYNTHETIC

@@ -1,0 +1,181 @@
+seed: 42
+paths:
+  raw: data/raw
+  processed: data/processed
+  duckdb: data/processed/mfa.duckdb
+  runs: runs
+  reports: reports
+  signals: data/signals
+  eval: data/eval
+  dev_duckdb: data/processed/mfa_dev.duckdb   # ADR-020: development-only database (sales/prices to week_idx 264)
+  planning_duckdb: data/processed/mfa_planning.duckdb   # ADR-037: operational planning state; one file per track
+m5:
+  competition: m5-forecasting-accuracy
+  files: [sales_train_evaluation.csv, calendar.csv, sell_prices.csv]
+hygiene:
+  price_outlier_multiple: 3.0
+false_zero:                           # causal stockout status with known-from days (ADR-016)
+  min_run_days: 7
+  trailing_days: 28
+  min_history_days: 14                # eligible days needed before a run (historical rule: trailing_days // 2)
+  min_positive_days: 1                # at least one sale in the window (historical rule: lambda > 0)
+  p_threshold: 0.01
+  max_run_days: 28                    # longer improbable zero runs = extended zero-sales period (hypothesis, A24)
+  method: poisson                     # production detector: poisson (benchmark) | occurrence; set by eval plan v2.2 3b rule 1
+  velocity_strata: [0.25, 0.50, 1.00, 2.00]   # trailing-28 mean units per eligible day; 5 strata
+  # 2026-12-20, eval plan v2.2 3b rules applied (run stockout-masking-20261221T025756211776Z-461748, SYNTHETIC masks,
+  # dev only): rule 1 keeps poisson (occurrence recall -2.96 pp > 2.0 pp limit); rule 2 withholds imputation in
+  # lt_0.25 (precision 20.5%) and 0.25_0.50 (precision 54.1%): suspected stockouts there keep observed POS.
+  impute_strata: [0.50_1.00, 1.00_2.00, ge_2.00]
+trading_calendar:                     # open / closed / unknown trading days (ADR-016); excluded days never form stockout runs
+  closed_month_days: ["12-25"]        # ASSUMED closed: chain-wide 11-20 units each Dec 25 vs ~30,000 on Dec 24 and 26
+  unknown_store_days:                 # store-wide sales < 10% of the surrounding 29-day median; cause not observable in M5
+    - {store_id: TX_2, date: "2015-03-24"}
+    - {store_id: WI_1, date: "2011-02-02"}
+stockout_eval:                        # matched masking experiment, eval plan v2.2 section 3b (development data only)
+  seed: 42
+  masks_per_stratum: 400
+  min_length: 7
+  max_length: 28
+  max_draws: 1000000
+  weekday_window_days: 56
+  history_days: 28                    # eligible days before the mask start (stratum = their mean units per day)
+  min_slice_masks: 30                 # breakdown cells reported only with at least this many masks
+  length_bins: [7, 14, 22, 29]        # mask length bins 7-13, 14-21, 22-28
+  rule1_max_drop_pp: 2.0              # rule 1: occurrence replaces Poisson if recall and precision each drop <= 2.0 pp
+  rule2_min_precision: 0.80           # rule 2: impute in a stratum only if incremental precision >= 0.80,
+  rule2_min_run_recall: 0.50          #         run recall >= 0.50
+  rule2_max_wape: 0.90                #         and imputation WAPE <= 90% (no correction = 100%)
+reconciliation:                       # independent SQL reconciliation (ADR-015); expected totals from the Phase 1 audit
+  expected_m5:                        # baseline, 2026-12-20, M5 HOBBIES + HOUSEHOLD; checked only for the M5 adapter
+    items: 1612
+    item_stores: 16120
+    series_item_state: 4836
+    weeks: 277
+    item_state_week_rows: 1339572
+    units_complete_weeks: 20968456.0
+    units_excluded_partial_weeks: 36290.0
+promo:
+  discount_threshold: 0.90            # promo if price < 0.90 x max of prior N weeks
+  lookback_weeks: 8
+promo_feed:                           # retailer promo calendar and reconciliation (ADR-010)
+  temporary_return_weeks: 2           # a price cut is a temporary reduction (the kind a retailer plans and shares) if the
+  temporary_return_share: 0.95        # price returns to >= 95% of the pre-cut reference within 2 weeks; else a markdown
+  match_window_weeks: 2               # an email and a calendar row are the same promo if their starts are <= 2 weeks apart
+  discount_tolerance_pp: 1.0          # same promo, discount differs by more than this: the email changes the calendar
+  synthetic:                          # SYNTHETIC: how the demo calendar is generated from REAL M5 price cuts
+    seed: 44
+    publish_lead_weeks: 8             # calendar rows are published 8 weeks before the promo starts
+    moved_share: 0.25                 # of promos an account-team email covers: the calendar still shows dates 1 week off
+    missing_share: 0.25               # ... the calendar does not list it yet (late addition)
+    stale_discount_share: 0.5         # discount revisions: the calendar still shows the draft discount
+    defect_rate: 0.01                 # planted calendar defects: unknown retailer item, end before start, bad price, duplicate
+segmentation:
+  adi_cutoff: 1.32
+  cv2_cutoff: 0.49
+  abc_cutoffs: [0.80, 0.95]
+  xyz_cutoffs: [0.5, 1.0]
+  npi_weeks: 26
+  window_weeks: 52
+backtest:
+  test_weeks: 13
+  dev_blocks: 4
+  warmup_blocks: 2
+  block_weeks: 8
+  train_origin_lookback_weeks: 104
+  train_origin_step: 2
+  registered_weeks: 277               # ADR-020: positions are fixed; dev inputs end at 277 - 13 = week_idx 264
+forecast:
+  min_history_weeks: 8
+  planner_proxy:
+    growth_window_weeks: 13
+    growth_clip: [0.5, 2.0]
+    promo_uplift: 0.30
+  # Signal-adjusted forecast = statistical champion x calibrated promo lift (A25, 2026-12-19).
+  # Lift = actual / statistical forecast on past *realized* signal weeks (origin-safe), shrunk toward 1
+  # and capped by a guard band inside the Tier 1 change range.
+  signal_lift:
+    lookback_weeks: 52
+    shrink_cells: 200
+    clip: [0.85, 1.15]
+  lgbm:
+    num_leaves: 63
+    learning_rate: 0.05
+    n_estimators: 400
+    min_data_in_leaf: 100
+    feature_fraction: 0.8
+    bagging_fraction: 0.8
+    bagging_freq: 1
+    tweedie_variance_power: 1.2
+  quantiles: [0.1, 0.9]
+  history_input: pos                  # eval plan v2.4 14.3 / A46: every Track A model reads observed POS history
+  selection:                          # forward champion selection, eval plan v2.4 14.6 (registered before results)
+    candidates: [naive, snaive, ma8, ets, croston, tsb, lgbm]
+    min_cells: 500                    # a segment needs >= 500 matured cells and >= 1,000 POS units, else the
+    min_units: 1000                   # portfolio-level choice applies
+  calibration:
+    min_rows_per_horizon: 200         # fewer matured rows for a horizon: pool all horizons (eval plan v2.4 14.7)
+  npi_analogue:                       # eval plan v2.4 14.9 (exploratory unless adequate)
+    min_analogues: 10
+    shrink_weeks: 4
+    scale_clip: [0.2, 5.0]
+    min_series_adequate: 30
+    min_cells_adequate: 1000
+  track_b_scenario_model: true        # ADR-022: isolated promotion-aware model for Track B ML rows
+monitoring:
+  psi_bins: 10
+  psi_watch: 0.10
+  psi_alert: 0.25
+  tracking_signal_alert: 4.0
+  current_weeks: 13
+  reference_weeks: 52
+pace:
+  low: 0.85
+  high: 1.15
+  min_season_weeks: 4
+cycle:                                # planning cycle (ADR-037). It reads verified forecasts; it never trains a model
+  as_of: dev_end                      # latest verified development origin (its 8 forecast weeks start the week after)
+  track_b_as_of_week_idx: 256         # Track B scenario origin: SYNTHETIC records for later weeks come from frozen prices
+  rootcause_max_items: 20             # legacy Root-Cause Agent evaluation only (ADR-028)
+  exceptions_top_n: 50                # surfaced exceptions; the rest are counted and stored as deferred
+  exposure_weeks: 4                   # exception ranking: exposure over forecast weeks 1-4
+  high_error_wape: 0.5                # flag: recent lag-1 WAPE above this ...
+  high_error_min_units: 20            # ... on at least this many units
+  stockout_min_days: 1                # flag: suspected empty-shelf store-days in the last 8 weeks
+  range_miss_alert: 0.20              # say so when sales fell outside one end of the range this often (10% expected; A-list)
+  incident_gap_weeks: 8               # flagged again within this many weeks of last seen: same incident (reopened)
+  severity_bands: [0.3, 0.5]          # investigation label: |sales vs forecast| >= 30% medium, >= 50% high (display)
+  quantity_decimals: 2                # planning precision: forecasts enter the planning database in 0.01 units
+  price_decimals: 4
+  method_version: v2.4                # forecasting method the cycle accepts as evidence
+evaluation:                           # eval plan v2.4 14.6 and 14.10-14.12 (registered before results)
+  small_sample_rows: 50
+  small_sample_units: 100
+  high_revenue_share: 0.10            # A44
+  bootstrap_draws: 1000
+  bootstrap_seed: 42
+  block_length: 8                     # origins per circular moving block (= forecast horizon)
+  family_size: 5                      # confirmatory comparisons (Bonferroni)
+  segment_tolerance_pts: 2.0          # challenger rule: no applicable segment worse by > 2 WAPE points
+  min_blocks_won: 3                   # >= 3 of 4 dev blocks
+  applicable_segment_rows: 50
+  applicable_segment_units: 100
+  bias_target: 0.05                   # reported target abs(bias) <= 5%
+  coverage_target: 0.80               # reported target 80% +/- 5 pp
+  coverage_tolerance: 0.05
+  stockout_sensitivity_days: [21, 28, 42]
+llm:
+  budget_usd: 20.0
+  hard_stop_usd: 18.0
+  ask_above_usd: 2.0
+  models:
+    signal: claude-haiku-5-5
+    rootcause: claude-sonnet-5-5
+    email_generator: claude-opus-5-5
+  effort:
+    signal: low
+    rootcause: medium
+  prompt_versions:
+    signal: v1
+    rootcause: v2  # v2 2026-12-20: claim text numbers must be supported (guardrail 4)
+  timeout_s: 60

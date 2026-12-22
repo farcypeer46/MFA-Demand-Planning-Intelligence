@@ -1,0 +1,20 @@
+--- a/mfa/planning_outputs/investigations.py
++++ b/mfa/planning_outputs/investigations.py
+@@ -305,12 +305,17 @@
+     ("peer count", "comparable locations"),
+     ("peer median ratio", "comparable locations versus their own average"),
+     ("peer share held", "comparable locations not moving"),
++    ("full day stockout days window", "days out of stock in all trading hours, whole period shown"),
+     ("full day stockout days", "days out of stock in all trading hours"),
++    ("partial day stockout days", "days out of stock in some trading hours"),
++    ("availability days observed", "days with a complete stock record"),
+     ("peer share same direction", "comparable locations moving the same way"),
+     ("store share same direction", "other products in the store moving the same way"),
+     ("discount depth mean", "average discount depth"),
+     ("discount depth change", "change in discount depth"),
+     ("activity share change", "change in days on promotion"),
++    ("activity share", "share of days on promotion"),
++    ("promo field disagreement days", "days on which the promotion fields disagree"),
+     ("scenario forecast", "next-week forecast"),
+ )
+ 

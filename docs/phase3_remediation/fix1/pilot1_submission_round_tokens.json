@@ -1,0 +1,125 @@
+{
+ "model": "claude-haiku-5-5",
+ "rows": [
+  {
+   "case_id": "FRN-S781-P151-W05",
+   "arm": "C",
+   "block_types": [
+    "thinking",
+    "tool_use"
+   ],
+   "output_tokens": 2701,
+   "visible_submission_tokens": 733,
+   "visible_text_chars": 0,
+   "non_submission_output_tokens": 1968
+  },
+  {
+   "case_id": "FRN-S781-P151-W05",
+   "arm": "D",
+   "block_types": [
+    "thinking",
+    "tool_use"
+   ],
+   "output_tokens": 2132,
+   "visible_submission_tokens": 722,
+   "visible_text_chars": 0,
+   "non_submission_output_tokens": 1410
+  },
+  {
+   "case_id": "FRN-S704-P23-W07",
+   "arm": "C",
+   "block_types": [
+    "thinking",
+    "tool_use"
+   ],
+   "output_tokens": 3362,
+   "visible_submission_tokens": 769,
+   "visible_text_chars": 0,
+   "non_submission_output_tokens": 2593
+  },
+  {
+   "case_id": "FRN-S704-P23-W07",
+   "arm": "D",
+   "block_types": [
+    "thinking",
+    "tool_use"
+   ],
+   "output_tokens": 2151,
+   "visible_submission_tokens": 769,
+   "visible_text_chars": 0,
+   "non_submission_output_tokens": 1382
+  },
+  {
+   "case_id": "FRN-S771-P860-W09",
+   "arm": "C",
+   "block_types": [
+    "thinking",
+    "tool_use"
+   ],
+   "output_tokens": 2743,
+   "visible_submission_tokens": 732,
+   "visible_text_chars": 0,
+   "non_submission_output_tokens": 2011
+  },
+  {
+   "case_id": "FRN-S771-P860-W09",
+   "arm": "D",
+   "block_types": [
+    "thinking",
+    "tool_use"
+   ],
+   "output_tokens": 1219,
+   "visible_submission_tokens": 736,
+   "visible_text_chars": 0,
+   "non_submission_output_tokens": 483
+  },
+  {
+   "case_id": "FRN-S406-P677-W05",
+   "arm": "C",
+   "block_types": [
+    "thinking",
+    "tool_use"
+   ],
+   "output_tokens": 2831,
+   "visible_submission_tokens": 740,
+   "visible_text_chars": 0,
+   "non_submission_output_tokens": 2091
+  },
+  {
+   "case_id": "FRN-S406-P677-W05",
+   "arm": "D",
+   "block_types": [
+    "thinking",
+    "tool_use"
+   ],
+   "output_tokens": 1614,
+   "visible_submission_tokens": 742,
+   "visible_text_chars": 0,
+   "non_submission_output_tokens": 872
+  },
+  {
+   "case_id": "FRN-S140-P345-W09",
+   "arm": "C",
+   "block_types": [
+    "thinking",
+    "tool_use"
+   ],
+   "output_tokens": 3398,
+   "visible_submission_tokens": 841,
+   "visible_text_chars": 0,
+   "non_submission_output_tokens": 2557
+  },
+  {
+   "case_id": "FRN-S140-P345-W09",
+   "arm": "D",
+   "block_types": [
+    "thinking",
+    "tool_use"
+   ],
+   "output_tokens": 1821,
+   "visible_submission_tokens": 817,
+   "visible_text_chars": 0,
+   "non_submission_output_tokens": 1004
+  }
+ ]
+}

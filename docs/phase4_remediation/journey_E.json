@@ -1,0 +1,16 @@
+{
+ "journey": "E",
+ "label": "SCRIPTED TEST INPUT on a copy; not planner use",
+ "recorded_answer": "INV-D-FRN-S771-P860-W09",
+ "shown_as": "Recorded AI output REJECTED by verification; rule-based fallback shown",
+ "reasons": [
+  "fabricated_evidence_id: ev_promo_none",
+  "unsupported_conclusion_in_free_text: 'lost sales' stated without qualification"
+ ],
+ "shown_recommendation_is_the_rule_result": true,
+ "frn_rows_in_plan": 0,
+ "planner_review": [
+  "escalated"
+ ],
+ "ok": true
+}

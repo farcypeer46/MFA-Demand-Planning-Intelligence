@@ -1,0 +1,6 @@
+step,cells
+potential cells (32 origins x series x 8 horizons),1238016
+target after the development cutoff,135408
+target <= cutoff,1102608
+"... not eligible (not on sale, or before launch)",100
+"scored cohort (eligible, target <= cutoff)",1102508

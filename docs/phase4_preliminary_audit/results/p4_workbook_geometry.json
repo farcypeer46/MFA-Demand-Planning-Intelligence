@@ -1,0 +1,203 @@
+{
+  "revision": "67cd9e9",
+  "method": "static analysis of mfa/planning_outputs/excel_export.py; no workbook generated or rendered",
+  "sheet": "Approvals",
+  "note_row": 1,
+  "header_row": 2,
+  "first_data_row": 3,
+  "freeze_panes_cell": "A3",
+  "frozen_rows": [
+    1,
+    2
+  ],
+  "frozen_columns": [],
+  "total_columns": 20,
+  "columns": [
+    {
+      "position": 1,
+      "column": "A",
+      "name": "change_id",
+      "role": "key",
+      "dropdown_validation": false,
+      "explicit_width": null
+    },
+    {
+      "position": 2,
+      "column": "B",
+      "name": "item_id",
+      "role": "key",
+      "dropdown_validation": false,
+      "explicit_width": null
+    },
+    {
+      "position": 3,
+      "column": "C",
+      "name": "state_id",
+      "role": "key",
+      "dropdown_validation": false,
+      "explicit_width": null
+    },
+    {
+      "position": 4,
+      "column": "D",
+      "name": "week_start",
+      "role": "key",
+      "dropdown_validation": false,
+      "explicit_width": null
+    },
+    {
+      "position": 5,
+      "column": "E",
+      "name": "current_fcst",
+      "role": "read-only context",
+      "dropdown_validation": false,
+      "explicit_width": null
+    },
+    {
+      "position": 6,
+      "column": "F",
+      "name": "proposed_fcst",
+      "role": "read-only context",
+      "dropdown_validation": false,
+      "explicit_width": null
+    },
+    {
+      "position": 7,
+      "column": "G",
+      "name": "change_usd",
+      "role": "read-only context",
+      "dropdown_validation": false,
+      "explicit_width": null
+    },
+    {
+      "position": 8,
+      "column": "H",
+      "name": "tier",
+      "role": "read-only context",
+      "dropdown_validation": false,
+      "explicit_width": null
+    },
+    {
+      "position": 9,
+      "column": "I",
+      "name": "policy_reason",
+      "role": "read-only context",
+      "dropdown_validation": false,
+      "explicit_width": 34
+    },
+    {
+      "position": 10,
+      "column": "J",
+      "name": "cause",
+      "role": "read-only context",
+      "dropdown_validation": false,
+      "explicit_width": null
+    },
+    {
+      "position": 11,
+      "column": "K",
+      "name": "why_change",
+      "role": "read-only context",
+      "dropdown_validation": false,
+      "explicit_width": 46
+    },
+    {
+      "position": 12,
+      "column": "L",
+      "name": "source_email",
+      "role": "read-only context",
+      "dropdown_validation": false,
+      "explicit_width": null
+    },
+    {
+      "position": 13,
+      "column": "M",
+      "name": "email_says",
+      "role": "read-only context",
+      "dropdown_validation": false,
+      "explicit_width": 38
+    },
+    {
+      "position": 14,
+      "column": "N",
+      "name": "recommended_action",
+      "role": "read-only context",
+      "dropdown_validation": false,
+      "explicit_width": 36
+    },
+    {
+      "position": 15,
+      "column": "O",
+      "name": "decision",
+      "role": "planner input",
+      "dropdown_validation": true,
+      "explicit_width": null
+    },
+    {
+      "position": 16,
+      "column": "P",
+      "name": "edited_value",
+      "role": "planner input",
+      "dropdown_validation": false,
+      "explicit_width": null
+    },
+    {
+      "position": 17,
+      "column": "Q",
+      "name": "reason_code",
+      "role": "planner input",
+      "dropdown_validation": true,
+      "explicit_width": null
+    },
+    {
+      "position": 18,
+      "column": "R",
+      "name": "approver",
+      "role": "planner input",
+      "dropdown_validation": false,
+      "explicit_width": null
+    },
+    {
+      "position": 19,
+      "column": "S",
+      "name": "source",
+      "role": "read-only context",
+      "dropdown_validation": false,
+      "explicit_width": null
+    },
+    {
+      "position": 20,
+      "column": "T",
+      "name": "week_idx",
+      "role": "read-only context",
+      "dropdown_validation": false,
+      "explicit_width": null
+    }
+  ],
+  "first_planner_input_column": {
+    "name": "decision",
+    "column": "O",
+    "position": 15,
+    "read_only_columns_to_its_left": 14
+  },
+  "identity_columns_scroll_out_of_view": true,
+  "identity_reason": "freeze_panes is A3: rows 1-2 are frozen but no column is. The planner must scroll right past 14 columns to reach 'decision' (column O), at which point change_id / item_id / state_id (columns A-C) are off screen.",
+  "controls_absent": [
+    "worksheet protection / locked cells",
+    "workbook structure protection",
+    "AutoFilter on any sheet",
+    "conditional formatting rules (only static PatternFill written at build time)",
+    "numeric constraint on edited_value",
+    "required-value constraint on reason_code and approver",
+    "duplicate-row protection"
+  ],
+  "source_checks": {
+    "approval_columns_match_source": true,
+    "header_row_match_source": true,
+    "freeze_panes_rows_only": true,
+    "no_sheet_protection": true,
+    "no_autofilter": true,
+    "no_conditional_formatting": true,
+    "edited_value_has_validation": true
+  }
+}

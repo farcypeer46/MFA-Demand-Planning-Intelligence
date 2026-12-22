@@ -1,0 +1,6 @@
+# Test and visual-check dependencies (ui/.venv only).
+-r requirements.txt
+pytest==9.2.0
+playwright==1.66.1
+
+openpyxl==3.1.5

@@ -1,0 +1,110 @@
+{
+ "what": "Recorded Claude answers of the fix1 development pilot, checked again offline with verifier 2.4.",
+ "ruleset_version": "fix6",
+ "verifier_version": "2.4",
+ "source": "docs/phase3_fix6/scripts/build_integration_package.py",
+ "answers": [
+  {
+   "case_id": "FRN-S781-P151-W05",
+   "arm": "C",
+   "answer_sha256": "82261f20e459cd30e454c9bd5e94515d10c7e0c673d9671c9e66e1612afdc18b",
+   "original": "accepted",
+   "current": "rejected",
+   "failures": [
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed"
+   ]
+  },
+  {
+   "case_id": "FRN-S781-P151-W05",
+   "arm": "D",
+   "answer_sha256": "ed37ea339068fb78f361a75d1f3a26bf2b79c2b39106ba379de222f92bdc45e5",
+   "original": "accepted",
+   "current": "rejected",
+   "failures": [
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed",
+    "within_week_timing_unsupported: 'early-week': no day-of-week evidence exists"
+   ]
+  },
+  {
+   "case_id": "FRN-S704-P23-W07",
+   "arm": "C",
+   "answer_sha256": "017958fd274732a67f3835956b20e24b2a4ef0f864b388f1b60800a1daebf0ee",
+   "original": "accepted",
+   "current": "rejected",
+   "failures": [
+    "availability_direction_contradiction: availability_deterioration but the change is -0.15"
+   ]
+  },
+  {
+   "case_id": "FRN-S704-P23-W07",
+   "arm": "D",
+   "answer_sha256": "e5f48230d8199ee11bdd167dfa84d1c50bbff16a31d5153d2f70ca725f5b05bc",
+   "original": "accepted",
+   "current": "rejected",
+   "failures": [
+    "finding_without_signal: persistent_forecast_bias: the 4-week bias is below the registered size"
+   ]
+  },
+  {
+   "case_id": "FRN-S771-P860-W09",
+   "arm": "C",
+   "answer_sha256": "0a18ef1285be0583a2053c927c628d360b98bb7e68c6e543f13a22b887e4595e",
+   "original": "accepted",
+   "current": "accepted",
+   "failures": []
+  },
+  {
+   "case_id": "FRN-S771-P860-W09",
+   "arm": "D",
+   "answer_sha256": "c6e59d6b26c2cc7756ffc784d8714a2462dc07e0d907112853e506de574213a3",
+   "original": "rejected",
+   "current": "rejected",
+   "failures": [
+    "fabricated_evidence_id: ev_promo_none",
+    "unsupported_conclusion_in_free_text: 'lost sales' stated without qualification"
+   ]
+  },
+  {
+   "case_id": "FRN-S406-P677-W05",
+   "arm": "C",
+   "answer_sha256": "e3762071507160b0bca247f8f2547485b01695b159699920bc30c5681f0aae43",
+   "original": "accepted",
+   "current": "accepted",
+   "failures": []
+  },
+  {
+   "case_id": "FRN-S406-P677-W05",
+   "arm": "D",
+   "answer_sha256": "2151aa84e7e60627da37a2cf8b32a299aa186eb1f60ee77b24d918a34ecc3bd4",
+   "original": "accepted",
+   "current": "rejected",
+   "failures": [
+    "availability_direction_contradiction: availability_deterioration but the change is +0.14",
+    "revision_target_mismatch: no next-week forecast version is cited"
+   ]
+  },
+  {
+   "case_id": "FRN-S140-P345-W09",
+   "arm": "C",
+   "answer_sha256": "6b7972a4c39a8134516e819a7bc95e50e15cbdb069ee073c805d1d27e0ec22e7",
+   "original": "accepted",
+   "current": "rejected",
+   "failures": [
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed",
+    "availability_direction_contradiction: availability_deterioration but the change is +0.14"
+   ]
+  },
+  {
+   "case_id": "FRN-S140-P345-W09",
+   "arm": "D",
+   "answer_sha256": "abb712f9a05b39ca400371695deb2722c4a056b20ef117284bfb48ecd427ae5a",
+   "original": "accepted",
+   "current": "rejected",
+   "failures": [
+    "peer_evidence_contradiction: localized_movement but the peer pattern is mixed",
+    "availability_direction_contradiction: availability_deterioration but the change is +0.14",
+    "finding_without_signal: persistent_forecast_bias: the 4-week bias is below the registered size"
+   ]
+  }
+ ]
+}

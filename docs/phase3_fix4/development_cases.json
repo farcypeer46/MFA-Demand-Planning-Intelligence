@@ -1,0 +1,52 @@
+{
+ "seed": 20261223,
+ "weeks": [
+  4,
+  6
+ ],
+ "pool": 40185,
+ "fix4-pilot1": [
+  {
+   "stratum": "availability_decline",
+   "case_id": "FRN-S671-P834-W05"
+  },
+  {
+   "stratum": "promotion",
+   "case_id": "FRN-S236-P422-W06"
+  },
+  {
+   "stratum": "widespread",
+   "case_id": "FRN-S225-P4-W06"
+  },
+  {
+   "stratum": "persistent_or_emerging",
+   "case_id": "FRN-S786-P541-W05"
+  },
+  {
+   "stratum": "conflicting",
+   "case_id": "FRN-S738-P112-W06"
+  }
+ ],
+ "fix4-pilot2": [
+  {
+   "stratum": "repeated_availability",
+   "case_id": "FRN-S667-P441-W06"
+  },
+  {
+   "stratum": "localized",
+   "case_id": "FRN-S87-P704-W06"
+  },
+  {
+   "stratum": "other_deviation",
+   "case_id": "FRN-S787-P310-W04"
+  },
+  {
+   "stratum": "insufficient",
+   "case_id": "FRN-S409-P789-W05"
+  },
+  {
+   "stratum": "promotion",
+   "case_id": "FRN-S428-P441-W06"
+  }
+ ]
+}

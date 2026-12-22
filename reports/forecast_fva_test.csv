@@ -1,0 +1,11 @@
+step,from,to,fva_wape_pts
+statistical champion vs seasonal naive,snaive,champion,14.727605064156288
++ signals (verified promo emails),champion,champion_signal,0.015540766482913249
+"+ signals, ML-learned uplift (rejected, A25; for comparison)",champion,champion_signal_ml,0.023205782658253238
+champion_signal vs naive,naive,champion_signal,5.0688195829060065
+champion_signal vs snaive,snaive,champion_signal,14.7431458306392
+champion_signal vs ma8,ma8,champion_signal,2.1330344601711433
+champion_signal vs ets,ets,champion_signal,1.0335466023591866
+champion_signal vs croston,croston,champion_signal,1.5278185453400899
+champion_signal vs tsb,tsb,champion_signal,1.9747876018024884
+champion_signal vs planner_proxy,planner_proxy,champion_signal,18.316629056420204

@@ -1,0 +1,72 @@
+{
+ "eligible_series_weeks": 393106,
+ "eligible_series": 49995,
+ "decline_exceptions": 44628,
+ "decline_rate": 0.11352663149379556,
+ "cases_among_declines": {
+  "C1_stockout_associated": 12597,
+  "C2_persistent_healthy_availability": {
+   "count": 2342,
+   "denominator_declines_w4_10": 40457
+  },
+  "C3_localized_vs_peers": {
+   "count": 7153,
+   "denominator_declines_with_ge3_peers": 42412
+  },
+  "C4a_widespread_product_city": {
+   "count": 19418,
+   "denominator_declines_with_ge5_stores": 41832
+  },
+  "C4b_store_wide": {
+   "count": 165,
+   "denominator_declines_store_ge20_series": 43070
+  },
+  "promo_ended_cue": 6229,
+  "C7_conflicting_ge2_cues": 9640,
+  "unexplained_no_cue": 16305,
+  "denominator_all_declines": 44628
+ },
+ "store_weeks_C4b": 3,
+ "store_weeks_with_any_decline": 7020,
+ "C5_promo": {
+  "promo_start_weeks": 29262,
+  "starts_with_lift_ge_1_30": 15059,
+  "promo_end_weeks": 18753,
+  "ends_with_decline_le_0_70": 6229,
+  "median_ratio_start": 1.3125,
+  "median_ratio_end": 0.8194070080862534,
+  "median_ratio_no_change": 1.0115702479338844,
+  "denominator_eligible_series_weeks": 393106
+ },
+ "C6_recurring": {
+  "series_with_material_stockout_in_ge6_of_12_weeks": 40632,
+  "denominator_series": 50000,
+  "distribution_weeks_with_material_stockout": {
+   "0": 2,
+   "1": 21,
+   "2": 277,
+   "3": 898,
+   "4": 2593,
+   "5": 5577,
+   "6": 8369,
+   "7": 9362,
+   "8": 8401,
+   "9": 6407,
+   "10": 4118,
+   "11": 2614,
+   "12": 1361
+  },
+  "material_stockout_days_share": 0.1753888888888889
+ },
+ "stockout_shape": {
+  "days_any_oos_6_21": 1992006,
+  "first_oos_before_12": 630203,
+  "first_oos_12_or_later": 1361803,
+  "single_block_running_to_close_sellout_shape": 1721315
+ },
+ "C1_day_level": {
+  "material_stockout_days_with_healthy_reference": 324778,
+  "median_sales_vs_healthy_same_weekday": 0.75,
+  "share_below_0_5": 0.3587619851098289
+ }
+}

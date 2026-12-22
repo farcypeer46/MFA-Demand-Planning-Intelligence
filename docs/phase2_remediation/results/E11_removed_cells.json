@@ -1,0 +1,5 @@
+{
+  "rows": 255345,
+  "units": 3101017.0,
+  "rule": "target week with any flagged stockout day as known at the dev end"
+}

@@ -1,0 +1,8 @@
+.....                                                                    [100%]
+=============================== warnings summary ===============================
+tests/unit/test_origin_safety.py::test_os3_planned_promotions_only_from_known_from_including_revisions_and_cancels
+  <repository-root>/tests/unit/test_origin_safety.py:223: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+    r2, p2 = build_known(arr, pd.concat([early, revision_at_cutoff, later]), [T], H)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+77 passed, 1 warning in 63.07s (0:01:03)

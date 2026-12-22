@@ -1,0 +1,387 @@
+{
+ "metrics": [
+  {
+   "metric": "upside_exposure_usd",
+   "unit": "USD",
+   "definition": "Sum over the exposure weeks of max(P90 - draft plan, 0) x price",
+   "valuation_basis": "Retail sell-out value proxy. Regular reference price: highest weekly average observed selling price in the 8 weeks up to the as-of week (retail price paid by shoppers; not a manufacturer price, cost or margin).",
+   "limitations": "Exposure = how far demand could plausibly land from the plan (P10-P90 range), valued at the reference price. It is not a realized loss, lost revenue or excess inventory. Each week's range is separate, so a sum over items or weeks is a ranking measure, not an 80% range for the total."
+  },
+  {
+   "metric": "downside_exposure_usd",
+   "unit": "USD",
+   "definition": "Sum over the exposure weeks of max(draft plan - P10, 0) x price",
+   "valuation_basis": "Retail sell-out value proxy. Regular reference price: highest weekly average observed selling price in the 8 weeks up to the as-of week (retail price paid by shoppers; not a manufacturer price, cost or margin).",
+   "limitations": "Exposure = how far demand could plausibly land from the plan (P10-P90 range), valued at the reference price. It is not a realized loss, lost revenue or excess inventory. Each week's range is separate, so a sum over items or weeks is a ranking measure, not an 80% range for the total."
+  },
+  {
+   "metric": "exposure_usd",
+   "unit": "USD",
+   "definition": "Upside + downside against the current draft",
+   "valuation_basis": "Retail sell-out value proxy. Regular reference price: highest weekly average observed selling price in the 8 weeks up to the as-of week (retail price paid by shoppers; not a manufacturer price, cost or margin).",
+   "limitations": "Exposure = how far demand could plausibly land from the plan (P10-P90 range), valued at the reference price. It is not a realized loss, lost revenue or excess inventory. Each week's range is separate, so a sum over items or weeks is a ranking measure, not an 80% range for the total."
+  },
+  {
+   "metric": "ranking_exposure_usd",
+   "unit": "USD",
+   "definition": "Exposure when the cycle was made; it fixes the rank",
+   "valuation_basis": "Retail sell-out value proxy. Regular reference price: highest weekly average observed selling price in the 8 weeks up to the as-of week (retail price paid by shoppers; not a manufacturer price, cost or margin).",
+   "limitations": "Not updated by later decisions, so the list order never moves within a cycle."
+  },
+  {
+   "metric": "deviation_units",
+   "unit": "units",
+   "definition": "Actual - forecast, last known week, forecast made one week earlier",
+   "valuation_basis": null,
+   "limitations": null
+  },
+  {
+   "metric": "deviation_pct",
+   "unit": "percent",
+   "definition": "100 x (actual - forecast) / forecast",
+   "valuation_basis": null,
+   "limitations": "Empty for a zero forecast."
+  },
+  {
+   "metric": "wape_pct",
+   "unit": "percent",
+   "definition": "100 x sum of absolute misses / sum of sales",
+   "valuation_basis": null,
+   "limitations": "Development backtest, not unseen weeks."
+  },
+  {
+   "metric": "bias_pct",
+   "unit": "percent",
+   "definition": "100 x sum of (forecast - sales) / sum of sales. Positive = forecast too high",
+   "valuation_basis": null,
+   "limitations": null
+  },
+  {
+   "metric": "coverage_pct",
+   "unit": "percent",
+   "definition": "Share of sales inside the P10-P90 range. Target 80",
+   "valuation_basis": null,
+   "limitations": "An average. Large sellers can be worse: see exposure_limitation."
+  },
+  {
+   "metric": "change_usd",
+   "unit": "USD",
+   "definition": "Absolute change in units x price",
+   "valuation_basis": "Retail sell-out value proxy. Regular reference price: highest weekly average observed selling price in the 8 weeks up to the as-of week (retail price paid by shoppers; not a manufacturer price, cost or margin).",
+   "limitations": "Empty without a price."
+  },
+  {
+   "metric": "frn_sales",
+   "unit": "normalized index",
+   "definition": "FreshRetailNet sales are normalized",
+   "valuation_basis": null,
+   "limitations": "Not units and never valued in dollars."
+  }
+ ],
+ "evidence": [
+  {
+   "metric": "weekly sales",
+   "unit": "normalized_units|units",
+   "definition": "Observed weekly sales"
+  },
+  {
+   "metric": "baseline weekly sales",
+   "unit": "normalized_units|units",
+   "definition": "Mean weekly sales of the 4 prior weeks"
+  },
+  {
+   "metric": "sales ratio to baseline",
+   "unit": "ratio",
+   "definition": "Week sales / 4-week baseline"
+  },
+  {
+   "metric": "sales change vs prior week",
+   "unit": "ratio",
+   "definition": "Week sales / prior week"
+  },
+  {
+   "metric": "first decline week",
+   "unit": "week_index",
+   "definition": "First week of the window with ratio <= 0.70"
+  },
+  {
+   "metric": "forecast lag1",
+   "unit": "normalized_units|units",
+   "definition": "Latest eligible forecast"
+  },
+  {
+   "metric": "forecast lag2",
+   "unit": "normalized_units|units",
+   "definition": "Previous version, same target"
+  },
+  {
+   "metric": "forecast error",
+   "unit": "normalized_units|units",
+   "definition": "Actual - forecast"
+  },
+  {
+   "metric": "forecast pct error",
+   "unit": "ratio",
+   "definition": "(Actual - forecast) / forecast"
+  },
+  {
+   "metric": "forecast bias 4wk",
+   "unit": "ratio",
+   "definition": "sum(F - A) / sum(A), 4 weeks"
+  },
+  {
+   "metric": "forecast bias 4wk units",
+   "unit": "normalized_units|units",
+   "definition": "sum(F - A), 4 weeks: the bias in units (fix7; same weeks as the ratio, never capped)"
+  },
+  {
+   "metric": "noise band abs pct error",
+   "unit": "ratio",
+   "definition": "90th percentile of prior lag-1 absolute % errors"
+  },
+  {
+   "metric": "forecast revision pct",
+   "unit": "ratio",
+   "definition": "(latest - previous) / previous for the same target week"
+  },
+  {
+   "metric": "forecast revision abs",
+   "unit": "normalized_units|units",
+   "definition": "Latest - previous forecast for the same target week"
+  },
+  {
+   "metric": "forecast revision gap change",
+   "unit": "normalized_units|units",
+   "definition": "Change in the distance between forecast and exception-week sales after the revision (negative = the forecast moved toward sales, positive = away)"
+  },
+  {
+   "metric": "forecast interval width",
+   "unit": "units",
+   "definition": "P90 - P10 (M5)"
+  },
+  {
+   "metric": "uncertainty exposure usd",
+   "unit": "usd",
+   "definition": "Forecast uncertainty exposure (P90 - P10) x price, h1-4 (M5; exposure)"
+  },
+  {
+   "metric": "oos share",
+   "unit": "share_of_trading_hours|share_of_store_days",
+   "definition": "Out-of-stock share"
+  },
+  {
+   "metric": "oos share baseline",
+   "unit": "share_of_trading_hours|share_of_store_days",
+   "definition": "Mean out-of-stock share, 4 prior weeks"
+  },
+  {
+   "metric": "oos share change",
+   "unit": "share_points",
+   "definition": "Out-of-stock share, exception week minus the mean of the 4 prior weeks (positive = availability worsened, negative = improved)"
+  },
+  {
+   "metric": "material stockout days",
+   "unit": "days",
+   "definition": "Days out of stock for at least 8 of the 16 trading hours"
+  },
+  {
+   "metric": "late stockout days",
+   "unit": "days",
+   "definition": "Days whose first out-of-stock hour was at or after 12:00. Hour of the day only: it does not say which days of the week"
+  },
+  {
+   "metric": "early stockout days",
+   "unit": "days",
+   "definition": "Days whose first out-of-stock hour was before 12:00. Hour of the day only: it does not say which days of the week"
+  },
+  {
+   "metric": "sellout shape days",
+   "unit": "days",
+   "definition": "Days on which the product went out of stock and stayed out until closing time (hour of the day only)"
+  },
+  {
+   "metric": "full day stockout days",
+   "unit": "days",
+   "definition": "Exception-week days out of stock in ALL 16 trading hours"
+  },
+  {
+   "metric": "partial day stockout days",
+   "unit": "days",
+   "definition": "Exception-week days out of stock in some trading hours but not all (not a full-day stockout)"
+  },
+  {
+   "metric": "full day stockout days window",
+   "unit": "days",
+   "definition": "Days out of stock in ALL 16 trading hours, over the whole window shown"
+  },
+  {
+   "metric": "availability days observed",
+   "unit": "days",
+   "definition": "Exception-week days with a complete hourly record. A day without one is unknown, not a stockout"
+  },
+  {
+   "metric": "max consecutive oos hours",
+   "unit": "hours",
+   "definition": "Longest out-of-stock run"
+  },
+  {
+   "metric": "weeks with material stockout",
+   "unit": "weeks",
+   "definition": "Weeks of the window with at least one material stockout day (recurrence, not direction)"
+  },
+  {
+   "metric": "first availability drop week",
+   "unit": "week_index",
+   "definition": "First week with oos change >= 0.15"
+  },
+  {
+   "metric": "estimated stockout store days",
+   "unit": "store_days",
+   "definition": "M5 suspected-stockout store-days (ESTIMATE, ADR-016)"
+  },
+  {
+   "metric": "peer count",
+   "unit": "count",
+   "definition": "Eligible peer locations"
+  },
+  {
+   "metric": "peer median ratio",
+   "unit": "ratio",
+   "definition": "Median of peer sales / their own forecast"
+  },
+  {
+   "metric": "peer ratio iqr",
+   "unit": "ratio",
+   "definition": "Interquartile range of peer ratios"
+  },
+  {
+   "metric": "peer share same direction",
+   "unit": "share",
+   "definition": "Peers moving >= 30% same way"
+  },
+  {
+   "metric": "peer share held",
+   "unit": "share",
+   "definition": "Peer regions that moved less than 10% the same way (M5 only)"
+  },
+  {
+   "metric": "peer share oos rise",
+   "unit": "share",
+   "definition": "Peers with oos change >= 0.15"
+  },
+  {
+   "metric": "store series count",
+   "unit": "count",
+   "definition": "Eligible series in the store-week"
+  },
+  {
+   "metric": "store share same direction",
+   "unit": "share",
+   "definition": "Store series moving same way"
+  },
+  {
+   "metric": "store median ratio",
+   "unit": "ratio",
+   "definition": "Median ratio across the store"
+  },
+  {
+   "metric": "store oos share",
+   "unit": "share_of_trading_hours|share_of_store_days",
+   "definition": "Store availability"
+  },
+  {
+   "metric": "category series count",
+   "unit": "count",
+   "definition": "Related products (same store, category)"
+  },
+  {
+   "metric": "category median ratio",
+   "unit": "ratio",
+   "definition": "Median ratio of related products"
+  },
+  {
+   "metric": "category share opposite direction",
+   "unit": "share",
+   "definition": "Related products moving >= 30% the other way (not confirmed substitution)"
+  },
+  {
+   "metric": "discount depth mean",
+   "unit": "share",
+   "definition": "Mean valid discount depth"
+  },
+  {
+   "metric": "discount depth change",
+   "unit": "share_points",
+   "definition": "Depth - baseline depth"
+  },
+  {
+   "metric": "activity share",
+   "unit": "share_of_days",
+   "definition": "Days with the activity flag"
+  },
+  {
+   "metric": "activity share change",
+   "unit": "share_points",
+   "definition": "Activity share - baseline"
+  },
+  {
+   "metric": "anomalous discount days",
+   "unit": "days",
+   "definition": "discount = 0.0 or > 1.0"
+  },
+  {
+   "metric": "promo field disagreement days",
+   "unit": "days",
+   "definition": "Discount and activity disagree"
+  },
+  {
+   "metric": "price cut weeks",
+   "unit": "weeks",
+   "definition": "M5 observed price-cut weeks (origin-safe)"
+  },
+  {
+   "metric": "holiday days",
+   "unit": "days",
+   "definition": "Holiday-flag days (weekends + public holidays)"
+  },
+  {
+   "metric": "holiday days baseline",
+   "unit": "days",
+   "definition": "Mean holiday days, 4 prior weeks"
+  },
+  {
+   "metric": "event days",
+   "unit": "days",
+   "definition": "M5 calendar event days"
+  },
+  {
+   "metric": "scenario forecast",
+   "unit": "normalized_units|units",
+   "definition": "Alternative forecast"
+  },
+  {
+   "metric": "scenario difference vs retain",
+   "unit": "normalized_units|units",
+   "definition": "Alternative - retained forecast"
+  },
+  {
+   "metric": "baseline weeks available",
+   "unit": "weeks",
+   "definition": "Complete baseline weeks"
+  }
+ ],
+ "review_status": {
+  "pending_review": "Pending review",
+  "reviewed_no_change": "Reviewed - no change",
+  "information_requested": "Further information required",
+  "adjustment_proposed": "Adjustment proposed",
+  "escalated": "Escalated",
+  "not_applicable": "Not part of the plan"
+ },
+ "exception_class": [
+  "1 Statistical signal only",
+  "2 Material, no cause found",
+  "3 Material, with a specific check",
+  "4 Change waiting for approval"
+ ]
+}

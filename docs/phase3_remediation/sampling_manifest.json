@@ -1,0 +1,394 @@
+{
+  "label": "Phase 3 investigation sampling manifest (eval plan v2.5 section 15.4); written before any arm is scored",
+  "dataset": "FRN",
+  "seed": 20261222,
+  "frn_train_sha256": "6706832db892bbae4969c19d87e07975d2543d2ba7d7d4756360654785de5a3d",
+  "frn_benchmark_database_sha256": "8fac700b5748b492e24aba6905f0c9280bf90b3cdf5f04d285d1ca23db8c2304",
+  "code_commit": "98723a33eab8721af3683f5be9c1816758fe7e9a",
+  "pool_counts": {
+    "all_cases": 186870,
+    "debug_weeks_4_6_after_grouping": 40194,
+    "evaluation_weeks_7_8_after_grouping_and_exclusion": 32678,
+    "reserved_weeks_9_10_after_grouping_and_exclusion": 37618
+  },
+  "evaluation_pool_strata": {
+    "persistent_or_emerging": 10715,
+    "other_deviation": 8657,
+    "repeated_availability": 4456,
+    "localized": 3508,
+    "insufficient": 2022,
+    "promotion": 1401,
+    "availability_decline": 1007,
+    "conflicting": 615,
+    "widespread": 297
+  },
+  "development_demonstration_series": [
+    "FRN-S781-P151",
+    "FRN-S704-P23",
+    "FRN-S406-P677",
+    "FRN-S140-P345",
+    "FRN-S771-P860"
+  ],
+  "human_sample": [
+    {
+      "case_id": "FRN-S812-P740-W07",
+      "stratum": "conflicting"
+    },
+    {
+      "case_id": "FRN-S672-P129-W07",
+      "stratum": "conflicting"
+    },
+    {
+      "case_id": "FRN-S96-P200-W08",
+      "stratum": "conflicting"
+    },
+    {
+      "case_id": "FRN-S490-P510-W07",
+      "stratum": "insufficient"
+    },
+    {
+      "case_id": "FRN-S22-P541-W07",
+      "stratum": "insufficient"
+    },
+    {
+      "case_id": "FRN-S624-P244-W08",
+      "stratum": "insufficient"
+    },
+    {
+      "case_id": "FRN-S743-P386-W08",
+      "stratum": "availability_decline"
+    },
+    {
+      "case_id": "FRN-S431-P17-W08",
+      "stratum": "availability_decline"
+    },
+    {
+      "case_id": "FRN-S554-P129-W08",
+      "stratum": "availability_decline"
+    },
+    {
+      "case_id": "FRN-S544-P670-W08",
+      "stratum": "repeated_availability"
+    },
+    {
+      "case_id": "FRN-S333-P835-W07",
+      "stratum": "repeated_availability"
+    },
+    {
+      "case_id": "FRN-S305-P797-W07",
+      "stratum": "repeated_availability"
+    },
+    {
+      "case_id": "FRN-S42-P309-W08",
+      "stratum": "widespread"
+    },
+    {
+      "case_id": "FRN-S145-P556-W08",
+      "stratum": "widespread"
+    },
+    {
+      "case_id": "FRN-S556-P6-W07",
+      "stratum": "widespread"
+    },
+    {
+      "case_id": "FRN-S432-P119-W07",
+      "stratum": "localized"
+    },
+    {
+      "case_id": "FRN-S108-P315-W08",
+      "stratum": "localized"
+    },
+    {
+      "case_id": "FRN-S729-P188-W07",
+      "stratum": "localized"
+    },
+    {
+      "case_id": "FRN-S508-P473-W08",
+      "stratum": "promotion"
+    },
+    {
+      "case_id": "FRN-S391-P132-W08",
+      "stratum": "promotion"
+    },
+    {
+      "case_id": "FRN-S90-P845-W07",
+      "stratum": "promotion"
+    },
+    {
+      "case_id": "FRN-S436-P127-W08",
+      "stratum": "persistent_or_emerging"
+    },
+    {
+      "case_id": "FRN-S365-P122-W08",
+      "stratum": "persistent_or_emerging"
+    },
+    {
+      "case_id": "FRN-S68-P76-W07",
+      "stratum": "persistent_or_emerging"
+    },
+    {
+      "case_id": "FRN-S263-P201-W07",
+      "stratum": "other_deviation"
+    },
+    {
+      "case_id": "FRN-S166-P166-W08",
+      "stratum": "other_deviation"
+    },
+    {
+      "case_id": "FRN-S132-P489-W07",
+      "stratum": "other_deviation"
+    }
+  ],
+  "human_sample_size": 27,
+  "human_shortfall_by_stratum": {},
+  "live_ai_sample": [
+    {
+      "case_id": "FRN-S812-P740-W07",
+      "stratum": "conflicting"
+    },
+    {
+      "case_id": "FRN-S672-P129-W07",
+      "stratum": "conflicting"
+    },
+    {
+      "case_id": "FRN-S96-P200-W08",
+      "stratum": "conflicting"
+    },
+    {
+      "case_id": "FRN-S490-P510-W07",
+      "stratum": "insufficient"
+    },
+    {
+      "case_id": "FRN-S22-P541-W07",
+      "stratum": "insufficient"
+    },
+    {
+      "case_id": "FRN-S624-P244-W08",
+      "stratum": "insufficient"
+    },
+    {
+      "case_id": "FRN-S743-P386-W08",
+      "stratum": "availability_decline"
+    },
+    {
+      "case_id": "FRN-S431-P17-W08",
+      "stratum": "availability_decline"
+    },
+    {
+      "case_id": "FRN-S554-P129-W08",
+      "stratum": "availability_decline"
+    },
+    {
+      "case_id": "FRN-S544-P670-W08",
+      "stratum": "repeated_availability"
+    },
+    {
+      "case_id": "FRN-S333-P835-W07",
+      "stratum": "repeated_availability"
+    },
+    {
+      "case_id": "FRN-S305-P797-W07",
+      "stratum": "repeated_availability"
+    },
+    {
+      "case_id": "FRN-S42-P309-W08",
+      "stratum": "widespread"
+    },
+    {
+      "case_id": "FRN-S145-P556-W08",
+      "stratum": "widespread"
+    },
+    {
+      "case_id": "FRN-S556-P6-W07",
+      "stratum": "widespread"
+    },
+    {
+      "case_id": "FRN-S432-P119-W07",
+      "stratum": "localized"
+    },
+    {
+      "case_id": "FRN-S108-P315-W08",
+      "stratum": "localized"
+    },
+    {
+      "case_id": "FRN-S729-P188-W07",
+      "stratum": "localized"
+    },
+    {
+      "case_id": "FRN-S508-P473-W08",
+      "stratum": "promotion"
+    },
+    {
+      "case_id": "FRN-S391-P132-W08",
+      "stratum": "promotion"
+    },
+    {
+      "case_id": "FRN-S90-P845-W07",
+      "stratum": "promotion"
+    },
+    {
+      "case_id": "FRN-S436-P127-W08",
+      "stratum": "persistent_or_emerging"
+    },
+    {
+      "case_id": "FRN-S365-P122-W08",
+      "stratum": "persistent_or_emerging"
+    },
+    {
+      "case_id": "FRN-S68-P76-W07",
+      "stratum": "persistent_or_emerging"
+    },
+    {
+      "case_id": "FRN-S263-P201-W07",
+      "stratum": "other_deviation"
+    },
+    {
+      "case_id": "FRN-S166-P166-W08",
+      "stratum": "other_deviation"
+    },
+    {
+      "case_id": "FRN-S132-P489-W07",
+      "stratum": "other_deviation"
+    },
+    {
+      "case_id": "FRN-S344-P694-W08",
+      "stratum": "localized"
+    },
+    {
+      "case_id": "FRN-S632-P468-W07",
+      "stratum": "other_deviation"
+    },
+    {
+      "case_id": "FRN-S538-P190-W08",
+      "stratum": "other_deviation"
+    },
+    {
+      "case_id": "FRN-S101-P70-W08",
+      "stratum": "promotion"
+    },
+    {
+      "case_id": "FRN-S62-P635-W08",
+      "stratum": "other_deviation"
+    },
+    {
+      "case_id": "FRN-S55-P379-W08",
+      "stratum": "persistent_or_emerging"
+    },
+    {
+      "case_id": "FRN-S124-P115-W08",
+      "stratum": "availability_decline"
+    },
+    {
+      "case_id": "FRN-S647-P118-W08",
+      "stratum": "persistent_or_emerging"
+    },
+    {
+      "case_id": "FRN-S172-P41-W07",
+      "stratum": "repeated_availability"
+    },
+    {
+      "case_id": "FRN-S515-P343-W08",
+      "stratum": "localized"
+    },
+    {
+      "case_id": "FRN-S609-P600-W08",
+      "stratum": "insufficient"
+    },
+    {
+      "case_id": "FRN-S144-P250-W08",
+      "stratum": "other_deviation"
+    },
+    {
+      "case_id": "FRN-S336-P118-W08",
+      "stratum": "persistent_or_emerging"
+    },
+    {
+      "case_id": "FRN-S50-P802-W08",
+      "stratum": "other_deviation"
+    },
+    {
+      "case_id": "FRN-S367-P300-W07",
+      "stratum": "other_deviation"
+    },
+    {
+      "case_id": "FRN-S753-P92-W07",
+      "stratum": "availability_decline"
+    },
+    {
+      "case_id": "FRN-S475-P11-W08",
+      "stratum": "persistent_or_emerging"
+    },
+    {
+      "case_id": "FRN-S501-P768-W07",
+      "stratum": "localized"
+    },
+    {
+      "case_id": "FRN-S9-P525-W08",
+      "stratum": "insufficient"
+    },
+    {
+      "case_id": "FRN-S722-P858-W08",
+      "stratum": "persistent_or_emerging"
+    },
+    {
+      "case_id": "FRN-S135-P136-W08",
+      "stratum": "persistent_or_emerging"
+    },
+    {
+      "case_id": "FRN-S364-P200-W08",
+      "stratum": "localized"
+    },
+    {
+      "case_id": "FRN-S340-P631-W08",
+      "stratum": "localized"
+    },
+    {
+      "case_id": "FRN-S681-P796-W08",
+      "stratum": "persistent_or_emerging"
+    },
+    {
+      "case_id": "FRN-S181-P99-W07",
+      "stratum": "promotion"
+    },
+    {
+      "case_id": "FRN-S53-P467-W08",
+      "stratum": "localized"
+    },
+    {
+      "case_id": "FRN-S825-P531-W07",
+      "stratum": "persistent_or_emerging"
+    },
+    {
+      "case_id": "FRN-S763-P398-W07",
+      "stratum": "other_deviation"
+    },
+    {
+      "case_id": "FRN-S505-P768-W07",
+      "stratum": "localized"
+    },
+    {
+      "case_id": "FRN-S760-P731-W07",
+      "stratum": "repeated_availability"
+    },
+    {
+      "case_id": "FRN-S171-P666-W07",
+      "stratum": "other_deviation"
+    },
+    {
+      "case_id": "FRN-S551-P21-W07",
+      "stratum": "promotion"
+    },
+    {
+      "case_id": "FRN-S330-P580-W08",
+      "stratum": "other_deviation"
+    }
+  ],
+  "live_ai_sample_size": 60,
+  "reserved_final": "weeks 9-10; never opened case by case in Phase 3; counts only",
+  "dependence_control": "at most one case per city x product, per store and per regional group",
+  "working_tree_dirty_paths": [
+    ".claude/",
+    "tests/fixtures/fake_anthropic.py",
+    "tests/fixtures/synth_frn.py"
+  ]
+}

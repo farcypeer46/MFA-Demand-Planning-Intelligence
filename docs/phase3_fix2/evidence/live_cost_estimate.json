@@ -1,0 +1,24 @@
+{
+ "label": "ESTIMATED from recorded fix1 cost and dry-run input size",
+ "model": "claude-haiku-5-5",
+ "C": {
+  "fix1_recorded_mean_usd": 0.002488256666666667,
+  "fix2_to_fix1_dry_run_ratio": 1.1787023846528943,
+  "fix2_expected_mean_usd": 0.0029329140666284623,
+  "fix2_conservative_mean_usd": 0.0080650625,
+  "fix1_recorded_mean_latency_s": 12.973867424329121
+ },
+ "D": {
+  "fix1_recorded_mean_usd": 0.004369236166666666,
+  "fix2_to_fix1_dry_run_ratio": 1.1368947907670583,
+  "fix2_expected_mean_usd": 0.004967361837514363,
+  "fix2_conservative_mean_usd": 0.05088324166666667,
+  "fix1_recorded_mean_latency_s": 14.555861826737722
+ },
+ "total_usd": {
+  "registered": 0.47401655424856953,
+  "pilot": 0.03950137952071413,
+  "conservative": 3.831639770833333
+ },
+ "fix1_registered_wall_minutes": 27.63146533333333
+}

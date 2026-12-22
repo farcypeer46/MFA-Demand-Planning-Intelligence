@@ -1,0 +1,212 @@
+{
+  "records_created": 4,
+  "no_record_store_wide": 8,
+  "start_right_where_recorded": "4 of 4",
+  "end_right_where_recorded": "4 of 4",
+  "end_dates_held_back": 0,
+  "label": "REAL TEXT: public retailer announcements (excerpts <= 125 characters, URL kept)",
+  "label_status": "drafted by Claude Code from the excerpt text; owner check pending",
+  "announcements": 12,
+  "accuracy": {
+    "start_date": 0.3333333333333333,
+    "end_date": 0.45454545454545453,
+    "discount": 1.0,
+    "item_none": 1.0
+  },
+  "counts": {
+    "start_date": "4 of 12",
+    "end_date": "5 of 11",
+    "discount": "12 of 12",
+    "item_none": "12 of 12"
+  },
+  "fields_filled_raw": 13,
+  "fields_without_verbatim_quote_raw": 0,
+  "unquoted_rate_raw": 0.0,
+  "fields_kept_after_checks": 13,
+  "per_announcement": [
+    {
+      "id": "R01",
+      "retailer": "Walmart",
+      "events": 0,
+      "start_date": null,
+      "end_date": null,
+      "discount": null,
+      "item": null,
+      "labels": {
+        "start_date": "2025-11-14",
+        "end_date": null,
+        "up_to": 60,
+        "item_id": null
+      }
+    },
+    {
+      "id": "R02",
+      "retailer": "Walmart",
+      "events": 0,
+      "start_date": null,
+      "end_date": null,
+      "discount": null,
+      "item": null,
+      "labels": {
+        "start_date": "2026-11-12",
+        "end_date": "2026-12-02",
+        "up_to": null,
+        "item_id": null
+      }
+    },
+    {
+      "id": "R03",
+      "retailer": "The Home Depot",
+      "events": 0,
+      "start_date": null,
+      "end_date": null,
+      "discount": null,
+      "item": null,
+      "labels": {
+        "start_date": "2024-04-04",
+        "end_date": "2024-04-28",
+        "up_to": null,
+        "item_id": null
+      }
+    },
+    {
+      "id": "R04",
+      "retailer": "The Home Depot",
+      "events": 0,
+      "start_date": null,
+      "end_date": null,
+      "discount": null,
+      "item": null,
+      "labels": {
+        "start_date": "2025-04-03",
+        "end_date": "2025-04-16",
+        "up_to": null,
+        "item_id": null
+      }
+    },
+    {
+      "id": "R05",
+      "retailer": "Target",
+      "events": 0,
+      "start_date": null,
+      "end_date": null,
+      "discount": null,
+      "item": null,
+      "labels": {
+        "start_date": "2025-03-23",
+        "end_date": "2025-03-29",
+        "up_to": 40,
+        "item_id": null
+      }
+    },
+    {
+      "id": "R06",
+      "retailer": "Target",
+      "events": 0,
+      "start_date": null,
+      "end_date": null,
+      "discount": null,
+      "item": null,
+      "labels": {
+        "start_date": "2024-07-07",
+        "end_date": "2024-07-13",
+        "up_to": null,
+        "item_id": null
+      }
+    },
+    {
+      "id": "R07",
+      "retailer": "Target",
+      "events": 1,
+      "start_date": "2024-10-06",
+      "end_date": "2024-10-12",
+      "discount": null,
+      "item": null,
+      "held_back": {},
+      "labels": {
+        "start_date": "2024-10-06",
+        "end_date": "2024-10-12",
+        "up_to": 50,
+        "item_id": null
+      }
+    },
+    {
+      "id": "R08",
+      "retailer": "Target",
+      "events": 1,
+      "start_date": "2026-03-25",
+      "end_date": "2026-03-27",
+      "discount": 50.0,
+      "item": null,
+      "held_back": {},
+      "labels": {
+        "start_date": "2026-03-25",
+        "end_date": "2026-03-27",
+        "up_to": 50,
+        "item_id": null
+      }
+    },
+    {
+      "id": "R09",
+      "retailer": "Lowe's",
+      "events": 0,
+      "start_date": null,
+      "end_date": null,
+      "discount": null,
+      "item": null,
+      "labels": {
+        "start_date": "2023-03-30",
+        "end_date": "2023-04-26",
+        "up_to": null,
+        "item_id": null
+      }
+    },
+    {
+      "id": "R10",
+      "retailer": "Target",
+      "events": 1,
+      "start_date": "2023-10-01",
+      "end_date": "2023-10-07",
+      "discount": null,
+      "item": null,
+      "held_back": {},
+      "labels": {
+        "start_date": "2023-10-01",
+        "end_date": "2023-10-07",
+        "up_to": 40,
+        "item_id": null
+      }
+    },
+    {
+      "id": "R11",
+      "retailer": "Walmart",
+      "events": 0,
+      "start_date": null,
+      "end_date": null,
+      "discount": null,
+      "item": null,
+      "labels": {
+        "start_date": "2025-11-25",
+        "end_date": "skip",
+        "up_to": null,
+        "item_id": null
+      }
+    },
+    {
+      "id": "R12",
+      "retailer": "The Home Depot",
+      "events": 1,
+      "start_date": "2011-03-17",
+      "end_date": "2011-03-20",
+      "discount": null,
+      "item": null,
+      "held_back": {},
+      "labels": {
+        "start_date": "2011-03-17",
+        "end_date": "2011-03-20",
+        "up_to": null,
+        "item_id": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+ "journey": "A",
+ "label": "SCRIPTED TEST INPUT on a copy; not planner use",
+ "exceptions": 50,
+ "reviewed": 3,
+ "warning": "Not published. Unfinished work: 47 of 50 exceptions not reviewed. To publish anyway, confirm it: Planner Menu, or `mfa release ... --acknowledge-open`",
+ "published": [
+  "Published as PLAN-2016-02-c3bbb5-v1.",
+  "WARNING: published with unfinished work, confirmed by you: 47 of 50 exceptions not reviewed.",
+  "  Exceptions flagged: 3,819"
+ ],
+ "audit": {
+  "approver": "Test Planner-One",
+  "open_work_acknowledged": true,
+  "summary": {
+   "eligible_exceptions": 3819,
+   "selected_exceptions": 50,
+   "reviewed_no_change": 3,
+   "adjustment_proposed": 0,
+   "not_reviewed": 47,
+   "information_requested": 0,
+   "escalated": 0,
+   "pending_planner_approvals": 0,
+   "pending_manager_approvals": 0,
+   "rejected_adjustments": 0,
+   "accepted_manual_adjustments": 0,
+   "accepted_system_proposals": 0,
+   "automatic_adjustments": 0,
+   "consensus_revision": 2
+  }
+ },
+ "ok": true
+}

@@ -1,0 +1,85 @@
+# Monthly Forecast Assistant (MFA) continuous integration.
+# Offline only: no secrets, no paid API calls, no private datasets. Tests that need the local FreshRetailNet
+# database or local release-run outputs skip themselves and are reported as skipped.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    name: Backend (lint, types, tests, coverage, eval regression)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - run: uv python install 3.11
+      - run: uv sync --all-extras --frozen
+      - name: Lockfile is current
+        run: uv lock --check
+      - name: Lint and format
+        run: uv run ruff check mfa tests && uv run ruff format --check mfa tests
+      - name: Strict type check
+        run: uv run mypy mfa
+      - name: Tests (SYNTHETIC data, recorded LLM fixtures)
+        run: uv run pytest --cov=mfa --cov-report=term-missing -rs
+      - name: Coverage floors (75% overall; 90% governance controls and metrics)
+        run: make coverage-gates
+      - name: Eval regression gate (recorded development inbox, no API call)
+        run: make eval-regression
+      - name: Audit chain check on fixtures
+        run: uv run python -m mfa.cli audit-verify tests/fixtures/audit_ok.jsonl
+
+  smoke:
+    name: End-to-end smoke run (SYNTHETIC data)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - run: uv python install 3.11
+      - run: uv sync --all-extras --frozen
+      - name: Whole pipeline on SYNTHETIC data (no download, no API)
+        run: make demo-synthetic
+
+  ui:
+    name: Planning workspace (UI tests)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: ui
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv venv .venv --python 3.11
+      - run: uv pip install --python .venv/bin/python -r requirements-dev.txt
+      - name: UI tests (no network, no browser)
+        run: .venv/bin/python -m pytest -q
+
+  docs:
+    name: Documentation links
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Relative links and anchors resolve
+        run: python -I scripts/check_links.py README.md CONTRIBUTING.md SECURITY.md docs/ARCHITECTURE.md docs/MODEL_CARD.md docs/DEMO_GUIDE.md docs/DATA_DISTRIBUTION.md docs/DEPLOYMENT.md docs/README.md

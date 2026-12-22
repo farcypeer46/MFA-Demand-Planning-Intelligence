@@ -1,0 +1,43 @@
+{
+  "run_id": "backtest-dev-20261221T002719Z",
+  "window": "dev",
+  "champion_choice": {
+    "erratic": "lgbm",
+    "intermittent": "lgbm",
+    "lumpy": "lgbm",
+    "npi": "naive",
+    "smooth": "lgbm"
+  },
+  "pass_bars": {
+    "champion_wape": 0.24473184220108377,
+    "snaive_wape": 0.42696716709804766,
+    "planner_proxy_wape": 0.4296718102659298,
+    "beats_snaive": true,
+    "beats_planner_proxy": true,
+    "blocks_won_vs_snaive": 4,
+    "blocks": 4,
+    "stable": true,
+    "coverage_p10_p90": 0.7991135756000517,
+    "coverage_in_target": true,
+    "champion_bias": -0.025433821688868177,
+    "PASS": true,
+    "champion_wape_vs_raw_units": 0.27182741999259674
+  },
+  "scored_rows": 1061117,
+  "series": 4836,
+  "signals_used": 2205,
+  "feature_importance_top": {
+    "m4": 741707755.9759674,
+    "lag0": 259608875.11519432,
+    "m8": 82951773.5848465,
+    "m52": 44551739.15510559,
+    "m26": 21018776.80659485,
+    "m13": 11843122.734958649,
+    "ly_win": 10628484.287126541,
+    "lag1": 10233978.77925682,
+    "known_ratio": 6212897.087308884,
+    "log_ref_price": 5065574.239929199,
+    "zero13": 3535740.7231197357,
+    "woy_t": 3387502.9402656555
+  }
+}

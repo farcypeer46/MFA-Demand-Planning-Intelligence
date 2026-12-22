@@ -1,0 +1,4287 @@
+[
+ {
+  "experiment": "fix1-pilot1",
+  "case_id": "FRN-S781-P151-W05",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1-pilot1",
+  "case_id": "FRN-S781-P151-W05",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed",
+   "within_week_timing_unsupported: 'early-week': no day-of-week evidence exists"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "data_quality_concern",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1-pilot1",
+  "case_id": "FRN-S704-P23-W07",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is -0.15"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "review_downward_adjustment",
+  "findings": [
+   [
+    "emerging_demand_change",
+    "observed_pattern"
+   ],
+   [
+    "widespread_movement",
+    "plausible_explanation"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1-pilot1",
+  "case_id": "FRN-S704-P23-W07",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "down",
+  "action": "review_downward_adjustment",
+  "findings": [
+   [
+    "widespread_movement",
+    "plausible_explanation"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "emerging_demand_change",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1-pilot1",
+  "case_id": "FRN-S771-P860-W09",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "widespread_movement",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1-pilot1",
+  "case_id": "FRN-S771-P860-W09",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "rejected",
+  "current_state": "rejected",
+  "current_failures": [
+   "fabricated_evidence_id: ev_promo_none",
+   "unsupported_conclusion_in_free_text: 'lost sales' stated without qualification"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "plausible_explanation"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "widespread_movement",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1-pilot1",
+  "case_id": "FRN-S406-P677-W05",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "down",
+  "action": "request_local_store_investigation",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1-pilot1",
+  "case_id": "FRN-S406-P677-W05",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is +0.14",
+   "revision_target_mismatch: no next-week forecast version is cited"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1-pilot1",
+  "case_id": "FRN-S140-P345-W09",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed",
+   "availability_direction_contradiction: availability_deterioration but the change is +0.14"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "request_local_store_investigation",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "availability_deterioration",
+    "plausible_explanation"
+   ],
+   [
+    "promotion_associated_movement",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1-pilot1",
+  "case_id": "FRN-S140-P345-W09",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed",
+   "availability_direction_contradiction: availability_deterioration but the change is +0.14"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "availability_deterioration",
+    "plausible_explanation"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "promotion_associated_movement",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S812-P740-W07",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "up",
+  "action": "request_local_store_investigation",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "emerging_demand_change",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S812-P740-W07",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "up",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "store_wide_disruption",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S672-P129-W07",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is widespread",
+   "unsupported_conclusion_in_free_text: 'rather than lower demand' stated without qualification"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S672-P129-W07",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "rejected",
+  "current_state": "rejected",
+  "current_failures": [
+   "metric_incompatible_with_finding: localized_movement",
+   "metric_incompatible_with_finding: forecast_revision_already_responding",
+   "peer_evidence_contradiction: localized_movement but the peer pattern is widespread",
+   "within_week_timing_unsupported: 'early in the week': no day-of-week evidence exists"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S96-P200-W08",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S96-P200-W08",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "plausible_explanation"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S490-P510-W07",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "up",
+  "action": "review_upward_adjustment",
+  "findings": [
+   [
+    "emerging_demand_change",
+    "observed_pattern"
+   ],
+   [
+    "promotion_associated_movement",
+    "plausible_explanation"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S490-P510-W07",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "rejected",
+  "current_state": "rejected",
+  "current_failures": [
+   "metric_incompatible_with_finding: localized_movement",
+   "peer_evidence_contradiction: localized_movement but the peer pattern is insufficient",
+   "revision_target_mismatch: no next-week forecast version is cited",
+   "zero_claim_contradicted: 'no stockout' but the highest value is 0.009"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "request_additional_information",
+  "findings": [
+   [
+    "promotion_associated_movement",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S22-P541-W07",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "up",
+  "action": "request_additional_information",
+  "findings": [
+   [
+    "promotion_associated_movement",
+    "plausible_explanation"
+   ],
+   [
+    "emerging_demand_change",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S22-P541-W07",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "revision_target_mismatch: no next-week forecast version is cited",
+   "unsupported_conclusion_in_free_text: 'availability does not explain' is not supported by the evidence"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "review_promotional_assumptions",
+  "findings": [
+   [
+    "promotion_associated_movement",
+    "plausible_explanation"
+   ],
+   [
+    "possible_sales_censoring",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S624-P244-W08",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is -0.13",
+   "omitted_counter_evidence: a promotion change in the same direction is not cited",
+   "zero_claim_contradicted: 'stockout hours were zero' but the highest value is 0.036"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "review_downward_adjustment",
+  "findings": [
+   [
+    "emerging_demand_change",
+    "plausible_explanation"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S624-P244-W08",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "rejected",
+  "current_state": "rejected",
+  "current_failures": [
+   "metric_incompatible_with_finding: localized_movement",
+   "peer_evidence_contradiction: localized_movement but the peer pattern is insufficient",
+   "availability_direction_contradiction: availability_deterioration but the change is -0.13"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "request_additional_information",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "promotion_associated_movement",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S743-P386-W08",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S743-P386-W08",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "rejected",
+  "current_state": "rejected",
+  "current_failures": [
+   "metric_incompatible_with_finding: possible_sales_censoring"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S431-P17-W08",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S431-P17-W08",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S554-P129-W08",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S554-P129-W08",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed",
+   "within_week_timing_unsupported: 'early in the week': no day-of-week evidence exists"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "plausible_explanation"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S544-P670-W08",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "revision_direction_contradiction: the next-week revision is away_from_sales"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "possible_temporary_fluctuation",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S544-P670-W08",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is -0.24"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "localized_movement",
+    "plausible_explanation"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "plausible_explanation"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S333-P835-W07",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "up",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "localized_movement",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "data_quality_concern",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S333-P835-W07",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed",
+   "revision_direction_contradiction: 'the forecast was not revised.' vs next week revision +0.62"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "review_upward_adjustment",
+  "findings": [
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "data_quality_concern",
+    "observed_pattern"
+   ],
+   [
+    "persistent_forecast_bias",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S305-P797-W07",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "revision_direction_contradiction: the next-week revision is away_from_sales",
+   "revision_direction_contradiction: 'the forecast already moved toward the latest level.' but the next week revision is away_from_sales"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S305-P797-W07",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "revision_direction_contradiction: the next-week revision is away_from_sales"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "promotion_associated_movement",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S42-P309-W08",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is +0.08",
+   "peer_evidence_contradiction: localized_movement but the peer pattern is widespread"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "request_additional_information",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S42-P309-W08",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "widespread_movement",
+    "plausible_explanation"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S145-P556-W08",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "unsupported_conclusion_in_free_text: 'promotion-driven' stated without qualification",
+   "within_week_timing_unsupported: 'Late-week': no day-of-week evidence exists"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "review_downward_adjustment",
+  "findings": [
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "plausible_explanation"
+   ],
+   [
+    "possible_sales_censoring",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S145-P556-W08",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is widespread",
+   "within_week_timing_unsupported: 'late in the week': no day-of-week evidence exists"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S556-P6-W07",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "up",
+  "action": "review_upward_adjustment",
+  "findings": [
+   [
+    "emerging_demand_change",
+    "plausible_explanation"
+   ],
+   [
+    "widespread_movement",
+    "observed_pattern"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S556-P6-W07",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "rejected",
+  "current_state": "rejected",
+  "current_failures": [
+   "metric_incompatible_with_finding: forecast_revision_already_responding",
+   "availability_direction_contradiction: availability_deterioration but the change is -0.08"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "review_upward_adjustment",
+  "findings": [
+   [
+    "widespread_movement",
+    "plausible_explanation"
+   ],
+   [
+    "emerging_demand_change",
+    "plausible_explanation"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "promotion_associated_movement",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S432-P119-W07",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "up",
+  "action": "request_local_store_investigation",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S432-P119-W07",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "rejected",
+  "current_state": "rejected",
+  "current_failures": [
+   "fabricated_evidence_id: ev_008e00789360ad"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "review_upward_adjustment",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "emerging_demand_change",
+    "plausible_explanation"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S108-P315-W08",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "up",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S108-P315-W08",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "up",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S729-P188-W07",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is +0.08"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "plausible_explanation"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "conflicting_evidence",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S729-P188-W07",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is +0.08"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "plausible_explanation"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "persistent_forecast_bias",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S508-P473-W08",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "down",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "emerging_demand_change",
+    "plausible_explanation"
+   ],
+   [
+    "promotion_associated_movement",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S508-P473-W08",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is -0.01"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "promotion_associated_movement",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "conflicting_evidence",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S391-P132-W08",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "request_additional_information",
+  "findings": [
+   [
+    "promotion_associated_movement",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S391-P132-W08",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed",
+   "revision_direction_contradiction: the next-week revision is not_checked"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "review_promotional_assumptions",
+  "findings": [
+   [
+    "promotion_associated_movement",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S90-P845-W07",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "request_additional_information",
+  "findings": [
+   [
+    "promotion_associated_movement",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S90-P845-W07",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "review_promotional_assumptions",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "promotion_associated_movement",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S436-P127-W08",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "review_upward_adjustment",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S436-P127-W08",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "rejected",
+  "current_state": "rejected",
+  "current_failures": [
+   "metric_incompatible_with_finding: availability_deterioration",
+   "revision_target_mismatch: no next-week forecast version is cited",
+   "availability_direction_contradiction: availability_deterioration but the change is -0.14"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "possible_temporary_fluctuation",
+    "plausible_explanation"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "plausible_explanation"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S365-P122-W08",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed",
+   "unsupported_conclusion_in_free_text: 'availability does not explain' is not supported by the evidence"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "review_upward_adjustment",
+  "findings": [
+   [
+    "emerging_demand_change",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S365-P122-W08",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "review_upward_adjustment",
+  "findings": [
+   [
+    "emerging_demand_change",
+    "plausible_explanation"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "localized_movement",
+    "plausible_explanation"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S68-P76-W07",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is -0.04"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "emerging_demand_change",
+    "plausible_explanation"
+   ],
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S68-P76-W07",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is -0.04",
+   "peer_evidence_contradiction: localized_movement but the peer pattern is insufficient"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "possible_temporary_fluctuation",
+    "observed_pattern"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "localized_movement",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "plausible_explanation"
+   ],
+   [
+    "persistent_forecast_bias",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S263-P201-W07",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "within_week_timing_unsupported: 'late in the latest week': no day-of-week evidence exists"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "data_quality_concern",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S263-P201-W07",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "rejected",
+  "current_state": "rejected",
+  "current_failures": [
+   "fabricated_evidence_id: ev_367347"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S166-P166-W08",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: widespread_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "request_additional_information",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "widespread_movement",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S166-P166-W08",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: widespread_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "widespread_movement",
+    "observed_pattern"
+   ],
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "plausible_explanation"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S132-P489-W07",
+  "arm": "C",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "within_week_timing_unsupported: 'end of the week': no day-of-week evidence exists"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "promotion_associated_movement",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S132-P489-W07",
+  "arm": "D",
+  "human_sample": true,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: widespread_movement but the peer pattern is localized",
+   "within_week_timing_unsupported: 'late in the week': no day-of-week evidence exists"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "widespread_movement",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S344-P694-W08",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is -0.19"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S344-P694-W08",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is -0.19"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "request_additional_information",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "plausible_explanation"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S632-P468-W07",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "up",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S632-P468-W07",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "up",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "localized_movement",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S538-P190-W08",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "request_local_store_investigation",
+  "findings": [
+   [
+    "localized_movement",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S538-P190-W08",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed",
+   "availability_direction_contradiction: availability_deterioration but the change is -0.17",
+   "revision_target_mismatch: no next-week forecast version is cited"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S101-P70-W08",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "promotion_associated_movement",
+    "plausible_explanation"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "conflicting_evidence",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S101-P70-W08",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "rejected",
+  "current_state": "rejected",
+  "current_failures": [
+   "abstention_inconsistent: review_promotional_assumptions",
+   "availability_direction_contradiction: availability_deterioration but the change is +0.06",
+   "revision_target_mismatch: no next-week forecast version is cited"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "review_promotional_assumptions",
+  "findings": [
+   [
+    "promotion_associated_movement",
+    "plausible_explanation"
+   ],
+   [
+    "conflicting_evidence",
+    "observed_pattern"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S62-P635-W08",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed",
+   "availability_direction_contradiction: availability_deterioration but the change is -0.20"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "review_downward_adjustment",
+  "findings": [
+   [
+    "localized_movement",
+    "plausible_explanation"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S62-P635-W08",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is -0.20"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "possible_temporary_fluctuation",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "data_quality_concern",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S55-P379-W08",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "up",
+  "action": "review_upward_adjustment",
+  "findings": [
+   [
+    "emerging_demand_change",
+    "plausible_explanation"
+   ],
+   [
+    "widespread_movement",
+    "observed_pattern"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S55-P379-W08",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "revision_target_mismatch: no next-week forecast version is cited"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "review_upward_adjustment",
+  "findings": [
+   [
+    "widespread_movement",
+    "observed_pattern"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "plausible_explanation"
+   ],
+   [
+    "possible_sales_censoring",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "promotion_associated_movement",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S124-P115-W08",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S124-P115-W08",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S647-P118-W08",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed",
+   "availability_direction_contradiction: availability_deterioration but the change is -0.00"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "review_downward_adjustment",
+  "findings": [
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "localized_movement",
+    "plausible_explanation"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S647-P118-W08",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed",
+   "availability_direction_contradiction: availability_deterioration but the change is -0.00"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "review_downward_adjustment",
+  "findings": [
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "promotion_associated_movement",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "plausible_explanation"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S172-P41-W07",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is -0.22"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "request_additional_information",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S172-P41-W07",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "down",
+  "action": "request_additional_information",
+  "findings": [
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "conflicting_evidence",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S515-P343-W08",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "up",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "promotion_associated_movement",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "data_quality_concern",
+    "plausible_explanation"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S515-P343-W08",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is -0.22"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "promotion_associated_movement",
+    "plausible_explanation"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S609-P600-W08",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed",
+   "availability_direction_contradiction: availability_deterioration but the change is -0.14"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "review_upward_adjustment",
+  "findings": [
+   [
+    "emerging_demand_change",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "data_quality_concern",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S609-P600-W08",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "rejected",
+  "current_state": "rejected",
+  "current_failures": [
+   "metric_incompatible_with_finding: possible_sales_censoring",
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "review_upward_adjustment",
+  "findings": [
+   [
+    "emerging_demand_change",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S144-P250-W08",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S144-P250-W08",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed",
+   "within_week_timing_unsupported: 'late-week': no day-of-week evidence exists"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "plausible_explanation"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S336-P118-W08",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "down",
+  "action": "request_local_store_investigation",
+  "findings": [
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "localized_movement",
+    "plausible_explanation"
+   ],
+   [
+    "possible_sales_censoring",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S336-P118-W08",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "down",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "promotion_associated_movement",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S50-P802-W08",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "rejected",
+  "current_state": "rejected",
+  "current_failures": [
+   "metric_incompatible_with_finding: localized_movement",
+   "revision_direction_contradiction: the next-week revision is away_from_sales"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S50-P802-W08",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "revision_direction_contradiction: the next-week revision is away_from_sales"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "promotion_associated_movement",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S367-P300-W07",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed",
+   "within_week_timing_unsupported: 'late-week': no day-of-week evidence exists"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "plausible_explanation"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S367-P300-W07",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "plausible_explanation"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "promotion_associated_movement",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S753-P92-W07",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "persistent_forecast_bias",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S753-P92-W07",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "within_week_timing_unsupported: 'late in the week': no day-of-week evidence exists"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S475-P11-W08",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "down",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "plausible_explanation"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S475-P11-W08",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is -0.03"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "promotion_associated_movement",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S501-P768-W07",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "down",
+  "action": "request_additional_information",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "data_quality_concern",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S501-P768-W07",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is -0.07"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "data_quality_concern",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S9-P525-W08",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is insufficient"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "promotion_associated_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S9-P525-W08",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "rejected",
+  "current_state": "rejected",
+  "current_failures": [
+   "metric_incompatible_with_finding: localized_movement",
+   "peer_evidence_contradiction: localized_movement but the peer pattern is insufficient"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "possible_temporary_fluctuation",
+    "plausible_explanation"
+   ],
+   [
+    "promotion_associated_movement",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S722-P858-W08",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is -0.08"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "review_regional_demand_assumptions",
+  "findings": [
+   [
+    "widespread_movement",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "availability_deterioration",
+    "plausible_explanation"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S722-P858-W08",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is -0.08"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "widespread_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "plausible_explanation"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "store_wide_disruption",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S135-P136-W08",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "up",
+  "action": "review_upward_adjustment",
+  "findings": [
+   [
+    "emerging_demand_change",
+    "plausible_explanation"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S135-P136-W08",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: widespread_movement but the peer pattern is mixed",
+   "availability_direction_contradiction: availability_deterioration but the change is -0.18",
+   "revision_target_mismatch: no next-week forecast version is cited"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "review_upward_adjustment",
+  "findings": [
+   [
+    "emerging_demand_change",
+    "plausible_explanation"
+   ],
+   [
+    "widespread_movement",
+    "observed_pattern"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "promotion_associated_movement",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S364-P200-W08",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is -0.14"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "request_local_store_investigation",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "emerging_demand_change",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S364-P200-W08",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "rejected",
+  "current_state": "rejected",
+  "current_failures": [
+   "metric_incompatible_with_finding: promotion_associated_movement",
+   "availability_direction_contradiction: availability_deterioration but the change is -0.14"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "plausible_explanation"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "promotion_associated_movement",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S340-P631-W08",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is +0.01"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S340-P631-W08",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is +0.01"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "plausible_explanation"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "plausible_explanation"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S681-P796-W08",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed",
+   "availability_direction_contradiction: availability_deterioration but the change is +0.12"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "request_local_store_investigation",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "availability_deterioration",
+    "plausible_explanation"
+   ],
+   [
+    "possible_sales_censoring",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S681-P796-W08",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is +0.12",
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "request_additional_information",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S181-P99-W07",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "availability_direction_contradiction: availability_deterioration but the change is -0.10"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "review_downward_adjustment",
+  "findings": [
+   [
+    "emerging_demand_change",
+    "observed_pattern"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "promotion_associated_movement",
+    "plausible_explanation"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S181-P99-W07",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed",
+   "omitted_counter_evidence: a promotion change in the same direction is not cited"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "review_downward_adjustment",
+  "findings": [
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "emerging_demand_change",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S53-P467-W08",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "up",
+  "action": "review_upward_adjustment",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "emerging_demand_change",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S53-P467-W08",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "revision_target_mismatch: no next-week forecast version is cited"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "review_upward_adjustment",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "emerging_demand_change",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "data_quality_concern",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S825-P531-W07",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "repaired",
+  "current_state": "rejected",
+  "current_failures": [
+   "causal_assertion_in_free_text: confirm that",
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "review_upward_adjustment",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "data_quality_concern",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S825-P531-W07",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed",
+   "availability_direction_contradiction: availability_deterioration but the change is -0.10",
+   "unsupported_conclusion_in_free_text: 'availability does not explain' is not supported by the evidence"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "review_upward_adjustment",
+  "findings": [
+   [
+    "emerging_demand_change",
+    "plausible_explanation"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "data_quality_concern",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S763-P398-W07",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "review_upward_adjustment",
+  "findings": [
+   [
+    "emerging_demand_change",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "promotion_associated_movement",
+    "plausible_explanation"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S763-P398-W07",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: widespread_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "review_upward_adjustment",
+  "findings": [
+   [
+    "widespread_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "promotion_associated_movement",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "plausible_explanation"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S505-P768-W07",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "up",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S505-P768-W07",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "up",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "data_quality_concern",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S760-P731-W07",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "accepted",
+  "current_failures": [],
+  "currently_verified": true,
+  "shown_card": "accepted",
+  "direction": "up",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "emerging_demand_change",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "conflicting_evidence",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S760-P731-W07",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "revision_target_mismatch: no next-week forecast version is cited",
+   "availability_direction_contradiction: availability_deterioration but the change is -0.16"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "emerging_demand_change",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "promotion_associated_movement",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S171-P666-W07",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "repaired",
+  "current_failures": [
+   "zero_claim_contradicted: 'Zero recorded stockout days' but the highest value is 0.330"
+  ],
+  "currently_verified": true,
+  "shown_card": "repaired",
+  "direction": "down",
+  "action": "request_additional_information",
+  "findings": [
+   [
+    "availability_deterioration",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S171-P666-W07",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "rejected",
+  "current_state": "rejected",
+  "current_failures": [
+   "metric_incompatible_with_finding: promotion_associated_movement"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "down",
+  "action": "investigate_availability",
+  "findings": [
+   [
+    "availability_deterioration",
+    "plausible_explanation"
+   ],
+   [
+    "possible_sales_censoring",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "promotion_associated_movement",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "persistent_forecast_bias",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S551-P21-W07",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "promotion_associated_movement",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "conflicting_evidence",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S551-P21-W07",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "rejected",
+  "current_state": "rejected",
+  "current_failures": [
+   "metric_incompatible_with_finding: localized_movement",
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed",
+   "revision_direction_contradiction: the next-week revision is not_checked",
+   "unsupported_conclusion_in_free_text: 'availability does not explain' is not supported by the evidence"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "review_promotional_assumptions",
+  "findings": [
+   [
+    "promotion_associated_movement",
+    "plausible_explanation"
+   ],
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "persistent_forecast_bias",
+    "observed_pattern"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S330-P580-W08",
+  "arm": "C",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "plausible_explanation"
+   ],
+   [
+    "forecast_revision_already_responding",
+    "observed_pattern"
+   ],
+   [
+    "possible_sales_censoring",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S330-P580-W08",
+  "arm": "D",
+  "human_sample": false,
+  "historical_state": "accepted",
+  "current_state": "rejected",
+  "current_failures": [
+   "peer_evidence_contradiction: localized_movement but the peer pattern is mixed",
+   "availability_direction_contradiction: availability_deterioration but the change is -0.15"
+  ],
+  "currently_verified": false,
+  "shown_card": "ai_rejected_fallback_to_arm_b",
+  "direction": "up",
+  "action": "monitor_next_period",
+  "findings": [
+   [
+    "localized_movement",
+    "observed_pattern"
+   ],
+   [
+    "possible_temporary_fluctuation",
+    "plausible_explanation"
+   ],
+   [
+    "promotion_associated_movement",
+    "unconfirmed_hypothesis"
+   ],
+   [
+    "availability_deterioration",
+    "unconfirmed_hypothesis"
+   ]
+  ]
+ }
+]

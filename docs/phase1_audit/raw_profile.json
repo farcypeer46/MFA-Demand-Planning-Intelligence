@@ -1,0 +1,266 @@
+{
+ "sales_train_evaluation.csv": {
+  "bytes": 121736518,
+  "sha256": "4b4a47c44c38380d2a9168216fea8c9ff2f31b1ddb772f8a0995952a038b8aa0",
+  "rows": 30490,
+  "cols": 1947,
+  "id_cols": [
+   "id",
+   "item_id",
+   "dept_id",
+   "cat_id",
+   "store_id",
+   "state_id"
+  ],
+  "day_cols": 1941,
+  "first_d": "d_1",
+  "last_d": "d_1941",
+  "dtypes": {
+   "id": "object",
+   "item_id": "object",
+   "dept_id": "object",
+   "cat_id": "object",
+   "store_id": "object",
+   "state_id": "object"
+  },
+  "day_dtype": "{dtype('int64'): 1941}",
+  "nulls_id": 0,
+  "nulls_days": 0,
+  "dup_id": 0,
+  "dup_item_store": 0,
+  "n_items": 3049,
+  "n_stores": 10,
+  "n_states": 3,
+  "n_cats": 3,
+  "n_depts": 7,
+  "items_by_cat": {
+   "FOODS": 1437,
+   "HOBBIES": 565,
+   "HOUSEHOLD": 1047
+  },
+  "rows_by_cat": {
+   "FOODS": 14370,
+   "HOBBIES": 5650,
+   "HOUSEHOLD": 10470
+  },
+  "depts": [
+   "FOODS_1",
+   "FOODS_2",
+   "FOODS_3",
+   "HOBBIES_1",
+   "HOBBIES_2",
+   "HOUSEHOLD_1",
+   "HOUSEHOLD_2"
+  ],
+  "stores": [
+   "CA_1",
+   "CA_2",
+   "CA_3",
+   "CA_4",
+   "TX_1",
+   "TX_2",
+   "TX_3",
+   "WI_1",
+   "WI_2",
+   "WI_3"
+  ],
+  "stores_by_state": {
+   "CA": 4,
+   "TX": 3,
+   "WI": 3
+  },
+  "neg_units": 0,
+  "nonint_units": 0,
+  "total_units_all": 66927173.0,
+  "units_by_cat_all": {
+   "FOODS": 45922427.0,
+   "HOBBIES": 6240656.0,
+   "HOUSEHOLD": 14764090.0
+  },
+  "zero_share_all": 0.6799776584040612,
+  "inscope": {
+   "rows": 16120,
+   "items": 1612,
+   "stores": 10,
+   "depts": {
+    "HOBBIES": [
+     "HOBBIES_1",
+     "HOBBIES_2"
+    ],
+    "HOUSEHOLD": [
+     "HOUSEHOLD_1",
+     "HOUSEHOLD_2"
+    ]
+   },
+   "item_state": 4836,
+   "total_units": 21004746.0,
+   "units_by_cat": {
+    "HOBBIES": 6240656.0,
+    "HOUSEHOLD": 14764090.0
+   },
+   "units_by_state": {
+    "CA": 9660854.0,
+    "TX": 6056299.0,
+    "WI": 5287593.0
+   },
+   "zero_share": 0.7354638958455582,
+   "item_store_never_sold": 0,
+   "item_store_first_sale_d1": 3057,
+   "leading_zero_days": 6252793,
+   "units_last2days": 36290.0,
+   "units_d1939": 20968456.0
+  }
+ },
+ "calendar.csv": {
+  "bytes": 103469,
+  "sha256": "d12b5914ef03e66649adf5dd9e996e6602251c22b7a6af8f1f7e3aa12f8860f5",
+  "rows": 1969,
+  "cols": 14,
+  "columns": [
+   "date",
+   "wm_yr_wk",
+   "weekday",
+   "wday",
+   "month",
+   "year",
+   "d",
+   "event_name_1",
+   "event_type_1",
+   "event_name_2",
+   "event_type_2",
+   "snap_CA",
+   "snap_TX",
+   "snap_WI"
+  ],
+  "dtypes": {
+   "date": "datetime64[ns]",
+   "wm_yr_wk": "int64",
+   "weekday": "object",
+   "wday": "int64",
+   "month": "int64",
+   "year": "int64",
+   "d": "object",
+   "event_name_1": "object",
+   "event_type_1": "object",
+   "event_name_2": "object",
+   "event_type_2": "object",
+   "snap_CA": "int64",
+   "snap_TX": "int64",
+   "snap_WI": "int64"
+  },
+  "min_date": "2011-01-29",
+  "max_date": "2016-06-19",
+  "first_d": "d_1",
+  "last_d": "d_1969",
+  "nulls": {
+   "date": 0,
+   "wm_yr_wk": 0,
+   "weekday": 0,
+   "wday": 0,
+   "month": 0,
+   "year": 0,
+   "d": 0,
+   "event_name_1": 1807,
+   "event_type_1": 1807,
+   "event_name_2": 1964,
+   "event_type_2": 1964,
+   "snap_CA": 0,
+   "snap_TX": 0,
+   "snap_WI": 0
+  },
+  "dup_d": 0,
+  "dup_date": 0,
+  "gaps": 0,
+  "n_weeks": 282,
+  "days_per_week": {
+   "7": 281,
+   "2": 1
+  },
+  "first_weekday": "Saturday",
+  "wm_yr_wk_min": 11101,
+  "wm_yr_wk_max": 11621,
+  "event_days": 162,
+  "event2_days": 5,
+  "event_types": {
+   "Religious": 55,
+   "National": 52,
+   "Cultural": 37,
+   "Sporting": 18
+  },
+  "weekday_check": true,
+  "weeks_per_wm_year": {
+   "111": 52,
+   "112": 52,
+   "113": 53,
+   "114": 52,
+   "115": 52,
+   "116": 21
+  },
+  "sales_days": {
+   "n": 1941,
+   "min": "2011-01-29",
+   "max": "2016-05-22",
+   "complete_weeks": 277,
+   "partial_weeks": {
+    "11617": 2
+   },
+   "first_complete_week": 11101,
+   "last_complete_week": 11616
+  }
+ },
+ "sell_prices.csv": {
+  "bytes": 203395785,
+  "sha256": "9da3ad1f8b8ccacdbdc70612191dd375ec24a4ac6625c24b75b3bc60b0bed2ef",
+  "rows": 6841121,
+  "items": 3049,
+  "stores": 10,
+  "wk_min": 11101,
+  "wk_max": 11621,
+  "null_price": 0,
+  "nonpos_price": 0,
+  "min_price": 0.01,
+  "max_price": 107.32,
+  "item_store": 30490,
+  "dup_key": 0,
+  "schema": [
+   [
+    "store_id",
+    "VARCHAR",
+    "YES",
+    null,
+    null,
+    null
+   ],
+   [
+    "item_id",
+    "VARCHAR",
+    "YES",
+    null,
+    null,
+    null
+   ],
+   [
+    "wm_yr_wk",
+    "BIGINT",
+    "YES",
+    null,
+    null,
+    null
+   ],
+   [
+    "sell_price",
+    "DOUBLE",
+    "YES",
+    null,
+    null,
+    null
+   ]
+  ],
+  "inscope_rows": 3659332,
+  "rows_by_cat": {
+   "FOODS": 3181789,
+   "HOBBIES": 1283905,
+   "HOUSEHOLD": 2375427
+  }
+ }
+}

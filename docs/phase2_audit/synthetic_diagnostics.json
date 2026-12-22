@@ -1,0 +1,897 @@
+{
+  "results": [
+    {
+      "id": "D1",
+      "check": "common example wape",
+      "expected": 0.2,
+      "observed": 0.2,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D1",
+      "check": "common example accuracy",
+      "expected": 0.8,
+      "observed": 0.8,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D1",
+      "check": "common example bias",
+      "expected": 0.085714,
+      "observed": 0.085714,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D1",
+      "check": "common example mape",
+      "expected": 0.166667,
+      "observed": 0.166667,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D1",
+      "check": "common example mape_excluded",
+      "expected": 1.0,
+      "observed": 1.0,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D1",
+      "check": "common example pinball_q0.9_of_f",
+      "expected": 5.75,
+      "observed": 5.75,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D1",
+      "check": "common example coverage_[f-15,f+15]",
+      "expected": 0.75,
+      "observed": 0.75,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D1",
+      "check": "MAE / RMSE / sMAPE / MASE / RMSSE / interval width / interval score available",
+      "expected": "functions exist (eval plan v2.3 section 4.1 lists MAE, RMSSE/MASE, interval width as v2 metrics)",
+      "observed": "absent from mfa/demand_forecasting/metrics.py (grep: no mae/rmse/rmsse/mase/smape/winkler)",
+      "result": "FAIL",
+      "note": ""
+    },
+    {
+      "id": "D1",
+      "check": "all-zero actuals: WAPE undefined",
+      "expected": "nan (plan v2 4.2: n/a, never 0% or inf)",
+      "observed": "nan",
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D1",
+      "check": "all-zero actuals: accuracy",
+      "expected": "nan",
+      "observed": "nan",
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D1",
+      "check": "perfect forecast",
+      "expected": {
+        "wape": 0.0,
+        "bias": 0.0,
+        "accuracy": 1.0
+      },
+      "observed": {
+        "wape": 0.0,
+        "bias": 0.0,
+        "accuracy": 1.0
+      },
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D1",
+      "check": "extreme over-forecast (10x): accuracy floors at 0, bias +900%",
+      "expected": {
+        "wape": 9.0,
+        "accuracy": 0.0,
+        "bias": 9.0
+      },
+      "observed": {
+        "wape": 9.0,
+        "accuracy": 0.0,
+        "bias": 9.0
+      },
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D1",
+      "check": "extreme under-forecast (0): WAPE 1, bias -1",
+      "expected": {
+        "wape": 1.0,
+        "bias": -1.0
+      },
+      "observed": {
+        "wape": 1.0,
+        "bias": -1.0
+      },
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D1",
+      "check": "one high-volume SKU hides 400% error on three small SKUs",
+      "expected": {
+        "pooled_wape": 0.011964107676969093,
+        "mean_of_series_wape": 3.0
+      },
+      "observed": {
+        "pooled_wape": 0.011964,
+        "mean_of_series_wape": 3.0
+      },
+      "result": "PASS",
+      "note": "WAPE is volume-weighted by design; small series are invisible"
+    },
+    {
+      "id": "D1",
+      "check": "missing prediction propagates (no silent drop)",
+      "expected": "nan",
+      "observed": "nan",
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D1",
+      "check": "infinite prediction",
+      "expected": "inf (visible)",
+      "observed": "inf",
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D1",
+      "check": "negative forecast is scored as given (no clipping inside metrics)",
+      "expected": 0.314286,
+      "observed": 0.314286,
+      "result": "PASS",
+      "note": "models clip at 0 before scoring (lgbm.predict, statsforecast np.maximum, snaive >= 0)"
+    },
+    {
+      "id": "D1",
+      "check": "pooled WAPE != average of subgroup WAPEs",
+      "expected": {
+        "pooled": 0.454545,
+        "avg_of_groups": 0.25
+      },
+      "observed": {
+        "pooled": 0.454545,
+        "avg_of_groups": 0.25
+      },
+      "result": "PASS",
+      "note": "the project always pools (eval_forecast uses wape on masked cells)"
+    },
+    {
+      "id": "D1",
+      "check": "intermittent series",
+      "expected": {
+        "wape": 1.466667,
+        "mape": 0.766667,
+        "excluded": 3
+      },
+      "observed": {
+        "wape": 1.466667,
+        "mape": 0.766667,
+        "excluded": 3
+      },
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D1",
+      "check": "FVA sign: WAPE(reference) - WAPE(candidate)",
+      "expected": 0.05,
+      "observed": 0.05,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D1",
+      "check": "bias positive = over-forecast",
+      "expected": "> 0 for F > A",
+      "observed": 0.2,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D2",
+      "check": "feature lag0 at origin T=100 (series 0)",
+      "expected": 100.0,
+      "observed": 100.0,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D2",
+      "check": "feature lag3 at origin T=100 (series 0)",
+      "expected": 97.0,
+      "observed": 97.0,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D2",
+      "check": "feature m4 at origin T=100 (series 0)",
+      "expected": 98.5,
+      "observed": 98.5,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D2",
+      "check": "feature m13 at origin T=100 (series 0)",
+      "expected": 94.0,
+      "observed": 94.0,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D2",
+      "check": "feature m52 at origin T=100 (series 0)",
+      "expected": 74.5,
+      "observed": 74.5,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D2",
+      "check": "feature sd13 at origin T=100 (series 0)",
+      "expected": 3.7417,
+      "observed": 3.7417,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D2",
+      "check": "feature ly_t(h=1) at origin T=100 (series 0)",
+      "expected": 49.0,
+      "observed": 49.0,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D2",
+      "check": "feature ly_win(h=1) at origin T=100 (series 0)",
+      "expected": 49.0,
+      "observed": 49.0,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D2",
+      "check": "feature growth at origin T=100 (series 0)",
+      "expected": 2.2381,
+      "observed": 2.2381,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D2",
+      "check": "feature cur_ratio at origin T=100 (series 0)",
+      "expected": 0.8,
+      "observed": 0.8,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D2",
+      "check": "feature known_ratio at origin T=100 (series 0)",
+      "expected": 1.0,
+      "observed": 1.0,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D2",
+      "check": "feature ly_t(h=8) at origin T=100 (series 0)",
+      "expected": 56.0,
+      "observed": 56.0,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D2",
+      "check": "latest week position read by any history feature",
+      "expected": "<= T (100)",
+      "observed": 100,
+      "result": "PASS",
+      "note": "lag0 and every rolling mean INCLUDE the origin week T, which is observed at the end of week T"
+    },
+    {
+      "id": "D2",
+      "check": "statistical inference ratio: carried-forward last price vs reference price",
+      "expected": "v1 plan 1 / ADR-004 / A6: 'last observed price carried forward' -> ratio 0.80 here",
+      "observed": "known_ratio = 1.0 (8-week reference price, i.e. regular price assumed to return)",
+      "result": "FAIL",
+      "note": "CONFLICTING wording; real-data impact: 0.36% of on-sale origins (dev_window_audit.json)"
+    },
+    {
+      "id": "D4",
+      "check": "Syntetos-Boylan classes on hand series",
+      "expected": [
+        "smooth",
+        "erratic",
+        "intermittent",
+        "lumpy",
+        "lumpy",
+        "lumpy",
+        "intermittent"
+      ],
+      "observed": [
+        "smooth",
+        "erratic",
+        "intermittent",
+        "lumpy",
+        "lumpy",
+        "lumpy",
+        "intermittent"
+      ],
+      "result": "PASS",
+      "note": "row 7 shows pre-launch zeros counted in ADI (a smooth new item becomes intermittent); NPI override only for < 26 weeks and only in the champion segment, not in the LightGBM 'segment' feature"
+    },
+    {
+      "id": "D4",
+      "check": "CV^2 uses population std (ddof=0) of non-zero sizes",
+      "expected": 0.5,
+      "observed": "same formula in segment.py:25-26",
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D4",
+      "check": "ABC: item crossing a cutoff stays in the higher class; zero revenue = C",
+      "expected": [
+        "A",
+        "A",
+        "B",
+        "B",
+        "C",
+        "C",
+        "C",
+        "C"
+      ],
+      "observed": [
+        "A",
+        "A",
+        "B",
+        "B",
+        "C",
+        "C",
+        "C",
+        "C"
+      ],
+      "result": "PASS",
+      "note": "share-before-item < 0.80 -> A; the 30-unit item crosses 0.80 and stays A"
+    },
+    {
+      "id": "D4",
+      "check": "ABC ties broken by input order (stable sort)",
+      "expected": [
+        "A",
+        "B",
+        "A"
+      ],
+      "observed": [
+        "A",
+        "B",
+        "A"
+      ],
+      "result": "PASS",
+      "note": "two items with identical revenue (30) land in A and B depending on row order"
+    },
+    {
+      "id": "D4",
+      "check": "XYZ on all weeks incl. zeros; zero mean -> Z",
+      "expected": [
+        "X",
+        "Z",
+        "Z"
+      ],
+      "observed": [
+        "X",
+        "Z",
+        "Z"
+      ],
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D5",
+      "check": "CQR offset = empirical quantile of max(lo-y, y-hi) at ceil((n+1)c)/n",
+      "expected": [
+        4.0,
+        0.0
+      ],
+      "observed": [
+        4.0,
+        0.0
+      ],
+      "result": "PASS",
+      "note": "horizon with no calibration rows gets offset 0 (no widening)"
+    },
+    {
+      "id": "D5",
+      "check": "narrowing offset with the point above the raw band: ordering kept, interval collapses",
+      "expected": {
+        "p10": 7.0,
+        "p90": 7.0,
+        "width": 0.0
+      },
+      "observed": {
+        "p10": 7.0,
+        "p90": 7.0,
+        "width": 0.0
+      },
+      "result": "PASS",
+      "note": "P10 = min(lo - q, point) -> 7; P90 = max(hi + q, point) -> 7: a zero-width 'interval'. The point is forced inside, so [P10, P90] is not a pure quantile pair; zero-width cells are not counted anywhere"
+    },
+    {
+      "id": "D5",
+      "check": "P10 floored at 0",
+      "expected": 0.0,
+      "observed": 0.0,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D6",
+      "check": "independent ledger vs simulate(): fill rate",
+      "expected": 0.819282,
+      "observed": 0.819282,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D6",
+      "check": "independent ledger vs simulate(): average on-hand",
+      "expected": 5.674038,
+      "observed": 5.674038,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D6",
+      "check": "stock balance reconciles every period; on-hand never negative",
+      "expected": "0 and >= 0",
+      "observed": {
+        "max_balance_error": 0.0,
+        "min_end_on_hand": 0.0
+      },
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D6",
+      "check": "receipt timing: order placed end of week T arrives end of week T+L (usable week T+L+1)",
+      "expected": "first non-initial receipt at step L=2 equals order placed at step 0",
+      "observed": {
+        "order_step0": 0.0,
+        "receipt_step2": 0.0
+      },
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D6",
+      "check": "initial inventory",
+      "expected": "explicit, documented assumption",
+      "observed": "on_hand = S (forecast over L+R + SS) at step 0, with no order and no cost; not in the docstring",
+      "result": "FAIL",
+      "note": "inventory appears without an order at step 0; the 4-week warm-up hides it from scoring"
+    },
+    {
+      "id": "D7",
+      "check": "rolling_sigma fallback at origin o must not use the week-T+1 actual (unrealized at T)",
+      "expected": "sigma[o=3] unchanged (3.2787)",
+      "observed": "sigma[o=3] = 11.5542",
+      "result": "FAIL",
+      "note": "fallback branch (fewer than 4 realized errors) reads res.actual[:, o-13:o+1, 0], which includes origin o's own lag-1 target; outside the fallback the realized-by-T rule is correct (checked at o=8 below)"
+    },
+    {
+      "id": "D7",
+      "check": "non-fallback branch uses only errors realized by T",
+      "expected": "sigma[o=8] unchanged (3.7688)",
+      "observed": "sigma[o=8] = 3.7688",
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D8",
+      "check": "dev-week estimate as of the dev end is unaffected by later weeks",
+      "expected": [
+        14.0,
+        14.0,
+        14.0
+      ],
+      "observed": [
+        14.0,
+        14.0,
+        14.0
+      ],
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D8",
+      "check": "dev-week scoring target (data-end estimate, as the backtest uses) unaffected by post-dev-end zeros",
+      "expected": [
+        14.0,
+        14.0,
+        14.0
+      ],
+      "observed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "result": "FAIL",
+      "note": "the run passes 28 days only in post-dev weeks; on day 29 imputation is withdrawn for EVERY day of the run, including the dev weeks (A24) - so frozen-week POS changes development scoring targets"
+    },
+    {
+      "id": "D8",
+      "check": "not-yet-flagged run at the dev end: later zeros add imputation to a dev week",
+      "expected": 0.0,
+      "observed": 6.0,
+      "result": "FAIL",
+      "note": ""
+    },
+    {
+      "id": "D9",
+      "check": "post-dev-end perturbation: every dev/warm-up forecast unchanged",
+      "expected": 0.0,
+      "observed": 0.0,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D9",
+      "check": "post-dev-end perturbation: dev P10/P90 unchanged",
+      "expected": 0.0,
+      "observed": 0.0,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D9",
+      "check": "post-dev-end perturbation: scoring mask unchanged",
+      "expected": true,
+      "observed": true,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D9",
+      "check": "post-dev-end perturbation: scored dev actuals (latest-array target) unchanged",
+      "expected": 0,
+      "observed": 24,
+      "result": "FAIL",
+      "note": "CONFIRMS D8 end-to-end: dev scoring/selection targets depend on post-dev-end POS"
+    },
+    {
+      "id": "D9",
+      "check": "final_offsets (initial calibration for the test window and the planning cycle) unchanged",
+      "expected": "identical",
+      "observed": {
+        "lgbm base vs perturbed": [
+          [
+            2.2034,
+            2.3963,
+            2.5518,
+            2.2879,
+            2.3699,
+            2.8665,
+            2.9703,
+            2.698
+          ],
+          [
+            2.8185,
+            6.9069,
+            17.9088,
+            30.0711,
+            50.4754,
+            58.3001,
+            60.0101,
+            71.9574
+          ]
+        ]
+      },
+      "result": "FAIL",
+      "note": "the final-offsets mask has no tgt <= dev_end term (backtest.py:318); targets 157-163 enter"
+    },
+    {
+      "id": "D9",
+      "check": "champion choice under the perturbation",
+      "expected": {
+        "npi": "lgbm",
+        "smooth": "lgbm"
+      },
+      "observed": {
+        "npi": "lgbm",
+        "smooth": "lgbm"
+      },
+      "result": "PASS",
+      "note": "selection uses the latest-array target; with a 5-item panel the choice may or may not move"
+    },
+    {
+      "id": "D9",
+      "check": "planning cycle at the dev end: point forecast unchanged",
+      "expected": 0.0,
+      "observed": 0.0,
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D9",
+      "check": "planning cycle at the dev end: P10/P90 unchanged by post-dev-end actuals",
+      "expected": 0.0,
+      "observed": 100.7452,
+      "result": "FAIL",
+      "note": "cycle intervals (and $ exposure = (P90-P10) x price) depend on weeks after the as-of week"
+    },
+    {
+      "id": "D3",
+      "check": "seasonal naive = y[target - 52] (target-relative), MA8 fallback before launch",
+      "expected": "all cells match",
+      "observed": "all cells match",
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D3",
+      "check": "planner_proxy_i0 = snaive x clip(sum y[T-12..T] / sum y[T-64..T-52], 0.5, 2.0); 1 if LY sum = 0",
+      "expected": "all cells match",
+      "observed": "max abs diff 4.44e-15",
+      "result": "PASS",
+      "note": "{\"h1\": {\"target_pos\": 131, \"source_pos_t_minus_52\": 79, \"y_src\": 35.0, \"growth_cur_13wk_sum\": 562.0, \"growth_ly_13wk_sum\": 633.0, \"growth_clipped\": 0.8878, \"planner_proxy_i0\": 31.0742}, \"h8\": {\"target_pos\": 138, \"source_pos_t_minus_52\": 86, \"y_src\": 22.0, \"growth_cur_13wk_sum\": 562.0, \"growth_ly_13wk_sum\": 633.0, \"growth_clipped\": 0.8878, \"planner_proxy_i0\": 19.5324}}"
+    },
+    {
+      "id": "D3",
+      "check": "naive forecast = y[T] for every h",
+      "expected": "flat",
+      "observed": "flat",
+      "result": "PASS",
+      "note": ""
+    },
+    {
+      "id": "D10",
+      "check": "AutoETS(ZNN) is genuinely fitted (parameters estimated)",
+      "expected": "alpha estimated by likelihood",
+      "observed": {
+        "components": "ANNN",
+        "par": [
+          0.0001,
+          null,
+          null
+        ]
+      },
+      "result": "PASS",
+      "note": "ZNN = no trend, no seasonality: simple exponential smoothing with automatic error type"
+    },
+    {
+      "id": "D10",
+      "check": "behaviour on all-zero and long-inactive series (no per-series try/except in baselines.py)",
+      "expected": "finite forecast or a counted failure",
+      "observed": {
+        "AutoETS/all_zero_after_launch": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "AutoETS/long_inactivity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "CrostonOptimized/all_zero_after_launch": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "CrostonOptimized/long_inactivity": [
+          2.9814,
+          2.9814,
+          2.9814
+        ],
+        "TSB(0.1,0.1)/all_zero_after_launch": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "TSB(0.1,0.1)/long_inactivity": [
+          0.0445,
+          0.0445,
+          0.0445
+        ]
+      },
+      "result": "PASS",
+      "note": "a raise inside cross_validation would abort the whole baseline step; NaN cells become MA8 silently (baselines.py:151-153), with no failure count"
+    },
+    {
+      "id": "D11",
+      "check": "series-only bootstrap interval vs series+origin bootstrap under a common weekly shock",
+      "expected": "series-only interval narrower (ignores cross-series correlation within a week)",
+      "observed": {
+        "series_only_width": 0.0037,
+        "series_and_origin_width": 0.2157,
+        "ratio": 58.26
+      },
+      "result": "PASS",
+      "note": "ILLUSTRATIVE SYNTHETIC: eval_robustness.paired_bootstrap resamples series only (32 overlapping origins kept together per series)"
+    },
+    {
+      "id": "D12",
+      "check": "segment feature codes from np.searchsorted on the UNSORTED PATTERNS array",
+      "expected": "distinct codes",
+      "observed": {
+        "smooth": 4,
+        "erratic": 0,
+        "intermittent": 2,
+        "lumpy": 3
+      },
+      "result": "PASS",
+      "note": "searchsorted requires a sorted array; codes are distinct here only by accident (fragile, LOW)"
+    }
+  ],
+  "inventory_worked_example": {
+    "trace": [
+      {
+        "step": 0,
+        "week_of_demand": "T0+1",
+        "begin_on_hand": 33.464,
+        "receipt": 0.0,
+        "available": 33.464,
+        "demand": 10.0,
+        "served": 10.0,
+        "lost_sales": 0.0,
+        "end_on_hand": 23.464,
+        "order_placed_end_of_week": 0.0,
+        "on_order_after_step": 0.0,
+        "inventory_position_used_for_order": 33.464,
+        "order_up_to_S": 33.464,
+        "balance_check(begin+receipt-served-end)": 0.0
+      },
+      {
+        "step": 1,
+        "week_of_demand": "T1+1",
+        "begin_on_hand": 23.464,
+        "receipt": 0.0,
+        "available": 23.464,
+        "demand": 12.0,
+        "served": 12.0,
+        "lost_sales": 0.0,
+        "end_on_hand": 11.464,
+        "order_placed_end_of_week": 10.0,
+        "on_order_after_step": 10.0,
+        "inventory_position_used_for_order": 23.464,
+        "order_up_to_S": 33.464,
+        "balance_check(begin+receipt-served-end)": 0.0
+      },
+      {
+        "step": 2,
+        "week_of_demand": "T2+1",
+        "begin_on_hand": 11.464,
+        "receipt": 0.0,
+        "available": 11.464,
+        "demand": 8.0,
+        "served": 8.0,
+        "lost_sales": 0.0,
+        "end_on_hand": 3.464,
+        "order_placed_end_of_week": 12.0,
+        "on_order_after_step": 22.0,
+        "inventory_position_used_for_order": 21.464,
+        "order_up_to_S": 33.464,
+        "balance_check(begin+receipt-served-end)": 0.0
+      },
+      {
+        "step": 3,
+        "week_of_demand": "T3+1",
+        "begin_on_hand": 3.464,
+        "receipt": 10.0,
+        "available": 13.464,
+        "demand": 15.0,
+        "served": 13.464,
+        "lost_sales": 1.536,
+        "end_on_hand": 0.0,
+        "order_placed_end_of_week": 8.0,
+        "on_order_after_step": 20.0,
+        "inventory_position_used_for_order": 25.464,
+        "order_up_to_S": 33.464,
+        "balance_check(begin+receipt-served-end)": 0.0
+      },
+      {
+        "step": 4,
+        "week_of_demand": "T4+1",
+        "begin_on_hand": 0.0,
+        "receipt": 12.0,
+        "available": 12.0,
+        "demand": 9.0,
+        "served": 9.0,
+        "lost_sales": 0.0,
+        "end_on_hand": 3.0,
+        "order_placed_end_of_week": 13.464,
+        "on_order_after_step": 21.464,
+        "inventory_position_used_for_order": 20.0,
+        "order_up_to_S": 33.464,
+        "balance_check(begin+receipt-served-end)": 0.0
+      },
+      {
+        "step": 5,
+        "week_of_demand": "T5+1",
+        "begin_on_hand": 3.0,
+        "receipt": 8.0,
+        "available": 11.0,
+        "demand": 11.0,
+        "served": 11.0,
+        "lost_sales": 0.0,
+        "end_on_hand": 0.0,
+        "order_placed_end_of_week": 9.0,
+        "on_order_after_step": 22.464,
+        "inventory_position_used_for_order": 24.464,
+        "order_up_to_S": 33.464,
+        "balance_check(begin+receipt-served-end)": 0.0
+      },
+      {
+        "step": 6,
+        "week_of_demand": "T6+1",
+        "begin_on_hand": 0.0,
+        "receipt": 13.464,
+        "available": 13.464,
+        "demand": 30.0,
+        "served": 13.464,
+        "lost_sales": 16.536,
+        "end_on_hand": 0.0,
+        "order_placed_end_of_week": 11.0,
+        "on_order_after_step": 20.0,
+        "inventory_position_used_for_order": 22.464,
+        "order_up_to_S": 33.464,
+        "balance_check(begin+receipt-served-end)": 0.0
+      },
+      {
+        "step": 7,
+        "week_of_demand": "T7+1",
+        "begin_on_hand": 0.0,
+        "receipt": 9.0,
+        "available": 9.0,
+        "demand": 5.0,
+        "served": 5.0,
+        "lost_sales": 0.0,
+        "end_on_hand": 4.0,
+        "order_placed_end_of_week": 13.464,
+        "on_order_after_step": 24.464,
+        "inventory_position_used_for_order": 20.0,
+        "order_up_to_S": 33.464,
+        "balance_check(begin+receipt-served-end)": 0.0
+      }
+    ],
+    "params": {
+      "L": 2,
+      "R": 1,
+      "z": 1.0,
+      "sigma": 2.0,
+      "forecast_per_week": 10.0,
+      "safety_stock": 3.4641,
+      "S": 33.4641
+    }
+  },
+  "summary": {
+    "PASS": 59,
+    "FAIL": 9
+  }
+}

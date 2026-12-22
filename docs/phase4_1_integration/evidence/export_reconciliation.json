@@ -1,0 +1,756 @@
+{
+ "track_A": {
+  "original": {
+   "exceptions_pending_review": 50,
+   "exceptions_reviewed_no_change": 0,
+   "exceptions_adjustment_proposed": 0,
+   "exceptions_information_requested": 0,
+   "exceptions_escalated": 0,
+   "suspected_data_errors": 51,
+   "suspected_data_errors_not_listed": 51,
+   "forecast_cells": 38688,
+   "series": 4836,
+   "eligible_exceptions": 3819,
+   "surfaced_exceptions": 50,
+   "deferred_exceptions": 3769,
+   "unpriced_exceptions": 0,
+   "investigated_exceptions": 32,
+   "investigation_groups": 16,
+   "proposals": 0,
+   "approval_groups": 0,
+   "automatic_draft_changes": 0,
+   "held": 0,
+   "manager_escalations": 0,
+   "human_decisions": 0,
+   "awaiting_planner": 0,
+   "awaiting_manager": 0,
+   "outstanding_decisions": 0,
+   "approved": 0,
+   "rejected": 0,
+   "undone": 0,
+   "not_decided_at_publication": 0,
+   "track": "A",
+   "as_of_week_idx": 263,
+   "cycle": "2016-02",
+   "forecast_version": "FV-a7fcce0a4c026a3d",
+   "evidence_run_id": "phase2-dev-20261221T094157629101Z-91c571",
+   "forecast_evidence_run": "phase2-dev-20261221T094157629101Z-91c571",
+   "forecast_evidence_result_sha256": "76ce2ae2e2447f313236da2730bec81118b8235c1fab14b4c84cd01e2c780916",
+   "revision": "c315a18461e420a780eb6cd815e2b597ad38f1cd",
+   "dirty": false,
+   "release_mode": true,
+   "evaluation_plan_v2": "v2.6",
+   "ai_used": []
+  },
+  "candidate": {
+   "exceptions_pending_review": 50,
+   "exceptions_reviewed_no_change": 0,
+   "exceptions_adjustment_proposed": 0,
+   "exceptions_information_requested": 0,
+   "exceptions_escalated": 0,
+   "suspected_data_errors": 51,
+   "suspected_data_errors_not_listed": 51,
+   "forecast_cells": 38688,
+   "series": 4836,
+   "eligible_exceptions": 3819,
+   "surfaced_exceptions": 50,
+   "deferred_exceptions": 3769,
+   "unpriced_exceptions": 0,
+   "investigated_exceptions": 32,
+   "investigation_groups": 16,
+   "proposals": 0,
+   "approval_groups": 0,
+   "automatic_draft_changes": 0,
+   "held": 0,
+   "manager_escalations": 0,
+   "human_decisions": 0,
+   "awaiting_planner": 0,
+   "awaiting_manager": 0,
+   "outstanding_decisions": 0,
+   "approved": 0,
+   "rejected": 0,
+   "undone": 0,
+   "not_decided_at_publication": 0,
+   "track": "A",
+   "as_of_week_idx": 263,
+   "cycle": "2016-02",
+   "forecast_version": "FV-a7fcce0a4c026a3d",
+   "evidence_run_id": "phase2-dev-20261221T094157629101Z-91c571",
+   "forecast_evidence_run": "phase2-dev-20261221T094157629101Z-91c571",
+   "forecast_evidence_result_sha256": "76ce2ae2e2447f313236da2730bec81118b8235c1fab14b4c84cd01e2c780916",
+   "revision": "8257ffa9243cdcbf869055fa2887fa7564730d59",
+   "dirty": false,
+   "release_mode": true,
+   "evaluation_plan_v2": "v2.12",
+   "ai_used": []
+  }
+ },
+ "track_A259": {
+  "original": {
+   "exceptions_pending_review": 50,
+   "exceptions_reviewed_no_change": 0,
+   "exceptions_adjustment_proposed": 0,
+   "exceptions_information_requested": 0,
+   "exceptions_escalated": 0,
+   "suspected_data_errors": 45,
+   "suspected_data_errors_not_listed": 44,
+   "forecast_cells": 38688,
+   "series": 4836,
+   "eligible_exceptions": 3891,
+   "surfaced_exceptions": 50,
+   "deferred_exceptions": 3841,
+   "unpriced_exceptions": 0,
+   "investigated_exceptions": 38,
+   "investigation_groups": 18,
+   "proposals": 8,
+   "approval_groups": 1,
+   "automatic_draft_changes": 5,
+   "held": 0,
+   "manager_escalations": 2,
+   "human_decisions": 0,
+   "awaiting_planner": 1,
+   "awaiting_manager": 2,
+   "outstanding_decisions": 3,
+   "approved": 0,
+   "rejected": 0,
+   "undone": 0,
+   "not_decided_at_publication": 0,
+   "track": "A",
+   "as_of_week_idx": 259,
+   "cycle": "2016-01",
+   "forecast_version": "FV-00c3d167bf980517",
+   "evidence_run_id": "phase2-dev-20261221T094157629101Z-91c571",
+   "forecast_evidence_run": "phase2-dev-20261221T094157629101Z-91c571",
+   "forecast_evidence_result_sha256": "76ce2ae2e2447f313236da2730bec81118b8235c1fab14b4c84cd01e2c780916",
+   "revision": "c315a18461e420a780eb6cd815e2b597ad38f1cd",
+   "dirty": false,
+   "release_mode": true,
+   "evaluation_plan_v2": "v2.6",
+   "ai_used": []
+  },
+  "candidate": {
+   "exceptions_pending_review": 50,
+   "exceptions_reviewed_no_change": 0,
+   "exceptions_adjustment_proposed": 0,
+   "exceptions_information_requested": 0,
+   "exceptions_escalated": 0,
+   "suspected_data_errors": 45,
+   "suspected_data_errors_not_listed": 44,
+   "forecast_cells": 38688,
+   "series": 4836,
+   "eligible_exceptions": 3891,
+   "surfaced_exceptions": 50,
+   "deferred_exceptions": 3841,
+   "unpriced_exceptions": 0,
+   "investigated_exceptions": 38,
+   "investigation_groups": 18,
+   "proposals": 8,
+   "approval_groups": 1,
+   "automatic_draft_changes": 5,
+   "held": 0,
+   "manager_escalations": 2,
+   "human_decisions": 0,
+   "awaiting_planner": 1,
+   "awaiting_manager": 2,
+   "outstanding_decisions": 3,
+   "approved": 0,
+   "rejected": 0,
+   "undone": 0,
+   "not_decided_at_publication": 0,
+   "track": "A",
+   "as_of_week_idx": 259,
+   "cycle": "2016-01",
+   "forecast_version": "FV-00c3d167bf980517",
+   "evidence_run_id": "phase2-dev-20261221T094157629101Z-91c571",
+   "forecast_evidence_run": "phase2-dev-20261221T094157629101Z-91c571",
+   "forecast_evidence_result_sha256": "76ce2ae2e2447f313236da2730bec81118b8235c1fab14b4c84cd01e2c780916",
+   "revision": "8257ffa9243cdcbf869055fa2887fa7564730d59",
+   "dirty": false,
+   "release_mode": true,
+   "evaluation_plan_v2": "v2.12",
+   "ai_used": []
+  }
+ },
+ "track_B": {
+  "original": {
+   "exceptions_pending_review": 50,
+   "exceptions_reviewed_no_change": 0,
+   "exceptions_adjustment_proposed": 0,
+   "exceptions_information_requested": 0,
+   "exceptions_escalated": 0,
+   "suspected_data_errors": 56,
+   "suspected_data_errors_not_listed": 55,
+   "forecast_cells": 38688,
+   "series": 4836,
+   "eligible_exceptions": 3878,
+   "surfaced_exceptions": 50,
+   "deferred_exceptions": 3828,
+   "unpriced_exceptions": 0,
+   "investigated_exceptions": 0,
+   "investigation_groups": 21,
+   "proposals": 56,
+   "approval_groups": 28,
+   "automatic_draft_changes": 16,
+   "held": 13,
+   "manager_escalations": 10,
+   "human_decisions": 0,
+   "awaiting_planner": 17,
+   "awaiting_manager": 10,
+   "outstanding_decisions": 27,
+   "approved": 0,
+   "rejected": 0,
+   "undone": 0,
+   "not_decided_at_publication": 0,
+   "track": "B",
+   "as_of_week_idx": 256,
+   "cycle": "2015-12",
+   "forecast_version": "FV-e8d57d13d166e765",
+   "evidence_run_id": "phase2-dev-20261221T094157629101Z-91c571",
+   "forecast_evidence_run": "phase2-dev-20261221T094157629101Z-91c571",
+   "forecast_evidence_result_sha256": "76ce2ae2e2447f313236da2730bec81118b8235c1fab14b4c84cd01e2c780916",
+   "revision": "c315a18461e420a780eb6cd815e2b597ad38f1cd",
+   "dirty": false,
+   "release_mode": true,
+   "evaluation_plan_v2": "v2.6",
+   "ai_used": []
+  },
+  "candidate": {
+   "exceptions_pending_review": 50,
+   "exceptions_reviewed_no_change": 0,
+   "exceptions_adjustment_proposed": 0,
+   "exceptions_information_requested": 0,
+   "exceptions_escalated": 0,
+   "suspected_data_errors": 56,
+   "suspected_data_errors_not_listed": 55,
+   "forecast_cells": 38688,
+   "series": 4836,
+   "eligible_exceptions": 3878,
+   "surfaced_exceptions": 50,
+   "deferred_exceptions": 3828,
+   "unpriced_exceptions": 0,
+   "investigated_exceptions": 0,
+   "investigation_groups": 21,
+   "proposals": 56,
+   "approval_groups": 28,
+   "automatic_draft_changes": 16,
+   "held": 13,
+   "manager_escalations": 10,
+   "human_decisions": 0,
+   "awaiting_planner": 17,
+   "awaiting_manager": 10,
+   "outstanding_decisions": 27,
+   "approved": 0,
+   "rejected": 0,
+   "undone": 0,
+   "not_decided_at_publication": 0,
+   "track": "B",
+   "as_of_week_idx": 256,
+   "cycle": "2015-12",
+   "forecast_version": "FV-e8d57d13d166e765",
+   "evidence_run_id": "phase2-dev-20261221T094157629101Z-91c571",
+   "forecast_evidence_run": "phase2-dev-20261221T094157629101Z-91c571",
+   "forecast_evidence_result_sha256": "76ce2ae2e2447f313236da2730bec81118b8235c1fab14b4c84cd01e2c780916",
+   "revision": "8257ffa9243cdcbf869055fa2887fa7564730d59",
+   "dirty": false,
+   "release_mode": true,
+   "evaluation_plan_v2": "v2.12",
+   "ai_used": []
+  }
+ },
+ "export": {
+  "original": {
+   "schema_version": "1.1",
+   "run_id": "cycle-20261222T015322934306Z-c3bbb5",
+   "source_commit": "9965304a44f6d2159a4a446982c8b2c5d33d1cb2",
+   "datasets": [
+    "M5",
+    "FRN"
+   ],
+   "files": {
+    "overview.json": 1,
+    "exceptions.csv": 55,
+    "forecast_history.csv": 2786,
+    "decisions.csv": 0,
+    "investigation_history.csv": 36,
+    "decision_history.csv": 0,
+    "review_history.csv": 0,
+    "investigations.json": 47,
+    "definitions.json": 61
+   },
+   "file_names": [
+    "decision_history.csv",
+    "decisions.csv",
+    "definitions.json",
+    "exceptions.csv",
+    "forecast_history.csv",
+    "investigation_history.csv",
+    "investigations.json",
+    "manifest.json",
+    "overview.json",
+    "review_history.csv"
+   ],
+   "exceptions_by_dataset": {
+    "M5": 50,
+    "FRN": 5
+   },
+   "investigations_by_dataset": {
+    "M5": 32,
+    "FRN": 15
+   },
+   "evidence_not_sufficient_by_dataset": {
+    "M5": 32,
+    "FRN": 3
+   },
+   "insufficient_mentioned_by_dataset": {
+    "M5": 32
+   },
+   "ruleset_versions": {
+    "M5 | fix1": 32,
+    "FRN | fix1": 15
+   },
+   "current_verifier_versions": {
+    "M5 | None": 32,
+    "FRN | 2.2": 10,
+    "FRN | None": 5
+   },
+   "original_verifier_versions": {
+    "M5 | 1.0": 32,
+    "FRN | 1.0": 15
+   },
+   "arm_versions": {
+    "M5 | B | 1.1": 32,
+    "FRN | B | 1.1": 5,
+    "FRN | C | None": 5,
+    "FRN | D | None": 5
+   },
+   "prompt_versions": {
+    "M5 | None": 32,
+    "FRN | v2": 10,
+    "FRN | None": 5
+   },
+   "display_status": {
+    "M5 | Rule-based, evidence verified; NO CONCLUSION: regional comparison not available": 32,
+    "FRN | Recorded AI output REJECTED by the current verification (accepted originally); rule-based fallback shown": 7,
+    "FRN | Rule-based, evidence verified": 4,
+    "FRN | Recorded AI, accepted under the original verification and under the current verification": 2,
+    "FRN | Rule-based, evidence verified; INSUFFICIENT EVIDENCE for a conclusion": 1,
+    "FRN | Recorded AI output REJECTED by verification; rule-based fallback shown": 1
+   },
+   "source_type": {
+    "M5 | deterministic": 32,
+    "FRN | recorded_fallback": 8,
+    "FRN | deterministic": 5,
+    "FRN | recorded_ai": 2
+   },
+   "frn_current_accepted_ai": 2,
+   "frn_original_accepted_ai": 9,
+   "m5_peer_comparison": {
+    "unavailable": 32
+   },
+   "m5_recommendation": {
+    "\"Monitor the next observation period\"": 32
+   },
+   "overview": {
+    "dataset": "M5",
+    "model": "champion",
+    "wape_pct": 28.3593,
+    "bias_pct": -0.0655,
+    "coverage_pct": 79.723,
+    "series_count": 4836,
+    "eligible_exceptions": 3819,
+    "surfaced_exceptions": 50,
+    "pending_decisions": 0,
+    "published_status": "DRAFT: not published",
+    "rule_limitations": [
+     "Season pace alert: not evaluated this cycle: 2 week(s) of the season are known, 4 are needed.",
+     "Comparison with other regions: needs 3 comparable regions, but this data has 3 regions, so at most 2. An investigation can therefore not say whether a movement is local or shared.",
+     "Widespread movement: needs 5 regions moving together; this data has 3."
+    ],
+    "data_as_of": null,
+    "forecast_origin_week": "2016-02-06"
+   },
+   "publication_summary": {
+    "eligible_exceptions": 3819,
+    "selected_exceptions": 50,
+    "reviewed_no_change": 0,
+    "adjustment_proposed": 0,
+    "not_reviewed": 50,
+    "information_requested": 0,
+    "escalated": 0,
+    "pending_planner_approvals": 0,
+    "pending_manager_approvals": 0,
+    "rejected_adjustments": 0,
+    "accepted_manual_adjustments": 0,
+    "accepted_system_proposals": 0,
+    "automatic_adjustments": 0,
+    "consensus_revision": 1
+   },
+   "planning_workbook": {
+    "file": "runs/cycle-20261222T015322934306Z-c3bbb5/rev_000/MFA_DemandReview_PlannerWorkbook_2016-02.xlsx",
+    "revision": 0,
+    "track": "A",
+    "forecast_run_id": "phase2-dev-20261221T094157629101Z-91c571",
+    "policy_version": "v3-2026-12-21"
+   }
+  },
+  "candidate": {
+   "schema_version": "1.1",
+   "run_id": "cycle-20261222T045426572311Z-142f54",
+   "source_commit": "8257ffa9243cdcbf869055fa2887fa7564730d59",
+   "datasets": [
+    "M5",
+    "FRN"
+   ],
+   "files": {
+    "overview.json": 1,
+    "exceptions.csv": 55,
+    "forecast_history.csv": 2786,
+    "decisions.csv": 0,
+    "investigation_history.csv": 36,
+    "decision_history.csv": 0,
+    "review_history.csv": 0,
+    "investigations.json": 47,
+    "definitions.json": 68
+   },
+   "file_names": [
+    "decision_history.csv",
+    "decisions.csv",
+    "definitions.json",
+    "exceptions.csv",
+    "forecast_history.csv",
+    "investigation_history.csv",
+    "investigations.json",
+    "manifest.json",
+    "overview.json",
+    "review_history.csv"
+   ],
+   "exceptions_by_dataset": {
+    "M5": 50,
+    "FRN": 5
+   },
+   "investigations_by_dataset": {
+    "M5": 32,
+    "FRN": 15
+   },
+   "evidence_not_sufficient_by_dataset": {
+    "M5": 29,
+    "FRN": 3
+   },
+   "insufficient_mentioned_by_dataset": {
+    "M5": 4
+   },
+   "ruleset_versions": {
+    "M5 | fix6": 32,
+    "FRN | fix6": 13,
+    "FRN | fix1": 2
+   },
+   "current_verifier_versions": {
+    "M5 | None": 32,
+    "FRN | 2.4": 10,
+    "FRN | None": 5
+   },
+   "original_verifier_versions": {
+    "M5 | 2.4": 32,
+    "FRN | 1.0": 10,
+    "FRN | 2.4": 5
+   },
+   "arm_versions": {
+    "M5 | B | 1.4": 32,
+    "FRN | B | 1.4": 5,
+    "FRN | C | None": 5,
+    "FRN | D | None": 5
+   },
+   "prompt_versions": {
+    "M5 | None": 32,
+    "FRN | v2": 10,
+    "FRN | None": 5
+   },
+   "display_status": {
+    "M5 | Rule-based, evidence verified; INSUFFICIENT EVIDENCE for a conclusion": 26,
+    "FRN | Recorded AI output REJECTED by the current verification (accepted originally); rule-based fallback shown": 7,
+    "FRN | Rule-based, evidence verified": 4,
+    "M5 | Rule-based, evidence verified": 3,
+    "M5 | Rule-based, evidence verified; NO CONCLUSION: regional comparison not available": 3,
+    "FRN | Recorded AI, accepted under the original verification and under the current verification": 2,
+    "FRN | Rule-based, evidence verified; INSUFFICIENT EVIDENCE for a conclusion": 1,
+    "FRN | Recorded AI output REJECTED by verification; rule-based fallback shown": 1
+   },
+   "source_type": {
+    "M5 | deterministic": 32,
+    "FRN | recorded_fallback": 8,
+    "FRN | deterministic": 5,
+    "FRN | recorded_ai": 2
+   },
+   "frn_current_accepted_ai": 2,
+   "frn_original_accepted_ai": 9,
+   "m5_peer_comparison": {
+    "available": 29,
+    "unavailable": 3
+   },
+   "m5_recommendation": {
+    "\"Retain the current forecast pending further evidence\"": 25,
+    "\"Monitor the next observation period\"": 4,
+    "\"Review a potential upward adjustment\"": 3
+   },
+   "overview": {
+    "dataset": "M5",
+    "model": "champion",
+    "wape_pct": 28.3593,
+    "bias_pct": -0.0655,
+    "coverage_pct": 79.723,
+    "series_count": 4836,
+    "eligible_exceptions": 3819,
+    "surfaced_exceptions": 50,
+    "pending_decisions": 0,
+    "published_status": "DRAFT: not published",
+    "rule_limitations": [
+     "Season pace alert: not evaluated this cycle: 2 week(s) of the season are known, 4 are needed.",
+     "Widespread movement: needs 5 regions moving together; this data has 3."
+    ],
+    "data_as_of": null,
+    "forecast_origin_week": "2016-02-06"
+   },
+   "publication_summary": {
+    "eligible_exceptions": 3819,
+    "selected_exceptions": 50,
+    "reviewed_no_change": 0,
+    "adjustment_proposed": 0,
+    "not_reviewed": 50,
+    "information_requested": 0,
+    "escalated": 0,
+    "pending_planner_approvals": 0,
+    "pending_manager_approvals": 0,
+    "rejected_adjustments": 0,
+    "accepted_manual_adjustments": 0,
+    "accepted_system_proposals": 0,
+    "automatic_adjustments": 0,
+    "consensus_revision": 1
+   },
+   "planning_workbook": {
+    "file": "runs/cycle-20261222T045426572311Z-142f54/rev_000/MFA_DemandReview_PlannerWorkbook_2016-02.xlsx",
+    "revision": 0,
+    "track": "A",
+    "forecast_run_id": "phase2-dev-20261221T094157629101Z-91c571",
+    "policy_version": "v3-2026-12-21"
+   }
+  }
+ },
+ "differences": {
+  "track_A259.evaluation_plan_v2": {
+   "original": "v2.6",
+   "candidate": "v2.12"
+  },
+  "track_A259.revision": {
+   "original": "c315a18461e420a780eb6cd815e2b597ad38f1cd",
+   "candidate": "8257ffa9243cdcbf869055fa2887fa7564730d59"
+  },
+  "track_A.evaluation_plan_v2": {
+   "original": "v2.6",
+   "candidate": "v2.12"
+  },
+  "track_A.revision": {
+   "original": "c315a18461e420a780eb6cd815e2b597ad38f1cd",
+   "candidate": "8257ffa9243cdcbf869055fa2887fa7564730d59"
+  },
+  "track_B.evaluation_plan_v2": {
+   "original": "v2.6",
+   "candidate": "v2.12"
+  },
+  "track_B.revision": {
+   "original": "c315a18461e420a780eb6cd815e2b597ad38f1cd",
+   "candidate": "8257ffa9243cdcbf869055fa2887fa7564730d59"
+  },
+  "export.arm_versions": {
+   "original": {
+    "M5 | B | 1.1": 32,
+    "FRN | B | 1.1": 5,
+    "FRN | C | None": 5,
+    "FRN | D | None": 5
+   },
+   "candidate": {
+    "M5 | B | 1.4": 32,
+    "FRN | B | 1.4": 5,
+    "FRN | C | None": 5,
+    "FRN | D | None": 5
+   }
+  },
+  "export.current_verifier_versions": {
+   "original": {
+    "M5 | None": 32,
+    "FRN | 2.2": 10,
+    "FRN | None": 5
+   },
+   "candidate": {
+    "M5 | None": 32,
+    "FRN | 2.4": 10,
+    "FRN | None": 5
+   }
+  },
+  "export.display_status": {
+   "original": {
+    "M5 | Rule-based, evidence verified; NO CONCLUSION: regional comparison not available": 32,
+    "FRN | Recorded AI output REJECTED by the current verification (accepted originally); rule-based fallback shown": 7,
+    "FRN | Rule-based, evidence verified": 4,
+    "FRN | Recorded AI, accepted under the original verification and under the current verification": 2,
+    "FRN | Rule-based, evidence verified; INSUFFICIENT EVIDENCE for a conclusion": 1,
+    "FRN | Recorded AI output REJECTED by verification; rule-based fallback shown": 1
+   },
+   "candidate": {
+    "M5 | Rule-based, evidence verified; INSUFFICIENT EVIDENCE for a conclusion": 26,
+    "FRN | Recorded AI output REJECTED by the current verification (accepted originally); rule-based fallback shown": 7,
+    "FRN | Rule-based, evidence verified": 4,
+    "M5 | Rule-based, evidence verified": 3,
+    "M5 | Rule-based, evidence verified; NO CONCLUSION: regional comparison not available": 3,
+    "FRN | Recorded AI, accepted under the original verification and under the current verification": 2,
+    "FRN | Rule-based, evidence verified; INSUFFICIENT EVIDENCE for a conclusion": 1,
+    "FRN | Recorded AI output REJECTED by verification; rule-based fallback shown": 1
+   }
+  },
+  "export.evidence_not_sufficient_by_dataset": {
+   "original": {
+    "M5": 32,
+    "FRN": 3
+   },
+   "candidate": {
+    "M5": 29,
+    "FRN": 3
+   }
+  },
+  "export.files": {
+   "original": {
+    "overview.json": 1,
+    "exceptions.csv": 55,
+    "forecast_history.csv": 2786,
+    "decisions.csv": 0,
+    "investigation_history.csv": 36,
+    "decision_history.csv": 0,
+    "review_history.csv": 0,
+    "investigations.json": 47,
+    "definitions.json": 61
+   },
+   "candidate": {
+    "overview.json": 1,
+    "exceptions.csv": 55,
+    "forecast_history.csv": 2786,
+    "decisions.csv": 0,
+    "investigation_history.csv": 36,
+    "decision_history.csv": 0,
+    "review_history.csv": 0,
+    "investigations.json": 47,
+    "definitions.json": 68
+   }
+  },
+  "export.insufficient_mentioned_by_dataset": {
+   "original": {
+    "M5": 32
+   },
+   "candidate": {
+    "M5": 4
+   }
+  },
+  "export.m5_peer_comparison": {
+   "original": {
+    "unavailable": 32
+   },
+   "candidate": {
+    "available": 29,
+    "unavailable": 3
+   }
+  },
+  "export.m5_recommendation": {
+   "original": {
+    "\"Monitor the next observation period\"": 32
+   },
+   "candidate": {
+    "\"Retain the current forecast pending further evidence\"": 25,
+    "\"Monitor the next observation period\"": 4,
+    "\"Review a potential upward adjustment\"": 3
+   }
+  },
+  "export.original_verifier_versions": {
+   "original": {
+    "M5 | 1.0": 32,
+    "FRN | 1.0": 15
+   },
+   "candidate": {
+    "M5 | 2.4": 32,
+    "FRN | 1.0": 10,
+    "FRN | 2.4": 5
+   }
+  },
+  "export.overview": {
+   "original": {
+    "dataset": "M5",
+    "model": "champion",
+    "wape_pct": 28.3593,
+    "bias_pct": -0.0655,
+    "coverage_pct": 79.723,
+    "series_count": 4836,
+    "eligible_exceptions": 3819,
+    "surfaced_exceptions": 50,
+    "pending_decisions": 0,
+    "published_status": "DRAFT: not published",
+    "rule_limitations": [
+     "Season pace alert: not evaluated this cycle: 2 week(s) of the season are known, 4 are needed.",
+     "Comparison with other regions: needs 3 comparable regions, but this data has 3 regions, so at most 2. An investigation can therefore not say whether a movement is local or shared.",
+     "Widespread movement: needs 5 regions moving together; this data has 3."
+    ],
+    "data_as_of": null,
+    "forecast_origin_week": "2016-02-06"
+   },
+   "candidate": {
+    "dataset": "M5",
+    "model": "champion",
+    "wape_pct": 28.3593,
+    "bias_pct": -0.0655,
+    "coverage_pct": 79.723,
+    "series_count": 4836,
+    "eligible_exceptions": 3819,
+    "surfaced_exceptions": 50,
+    "pending_decisions": 0,
+    "published_status": "DRAFT: not published",
+    "rule_limitations": [
+     "Season pace alert: not evaluated this cycle: 2 week(s) of the season are known, 4 are needed.",
+     "Widespread movement: needs 5 regions moving together; this data has 3."
+    ],
+    "data_as_of": null,
+    "forecast_origin_week": "2016-02-06"
+   }
+  },
+  "export.planning_workbook": {
+   "original": {
+    "file": "runs/cycle-20261222T015322934306Z-c3bbb5/rev_000/MFA_DemandReview_PlannerWorkbook_2016-02.xlsx",
+    "revision": 0,
+    "track": "A",
+    "forecast_run_id": "phase2-dev-20261221T094157629101Z-91c571",
+    "policy_version": "v3-2026-12-21"
+   },
+   "candidate": {
+    "file": "runs/cycle-20261222T045426572311Z-142f54/rev_000/MFA_DemandReview_PlannerWorkbook_2016-02.xlsx",
+    "revision": 0,
+    "track": "A",
+    "forecast_run_id": "phase2-dev-20261221T094157629101Z-91c571",
+    "policy_version": "v3-2026-12-21"
+   }
+  },
+  "export.ruleset_versions": {
+   "original": {
+    "M5 | fix1": 32,
+    "FRN | fix1": 15
+   },
+   "candidate": {
+    "M5 | fix6": 32,
+    "FRN | fix6": 13,
+    "FRN | fix1": 2
+   }
+  },
+  "export.run_id": {
+   "original": "cycle-20261222T015322934306Z-c3bbb5",
+   "candidate": "cycle-20261222T045426572311Z-142f54"
+  },
+  "export.source_commit": {
+   "original": "9965304a44f6d2159a4a446982c8b2c5d33d1cb2",
+   "candidate": "8257ffa9243cdcbf869055fa2887fa7564730d59"
+  }
+ }
+}

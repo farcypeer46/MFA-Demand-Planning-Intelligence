@@ -1,0 +1,565 @@
+[
+ {
+  "case_id": "FRN-S781-P151-W05",
+  "dataset": "FRN",
+  "question": "Did the sales decline begin before the availability deterioration?",
+  "arms": {
+   "A": {
+    "verification": "accepted",
+    "failures": {},
+    "recommended_action": "investigate_availability",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ]
+    ],
+    "citations_checked": 2,
+    "reexecuted_calls": 1,
+    "card_markdown": "### INV-A-FRN-S781-P151-W05\n> Independent real retail investigation benchmark. Sales quantities are normalized. Financial values and actual lost demand are unavailable.\n\n**product_151 at store_781**, week 2024-05-08..2024-05-14 (investigated 2024-05-14). Exception codes: E1, E5. Priority 1.50 (normalized volume exposure x (1 + 0.25 x persistence weeks); FRN ranking only).\n\n**Recommended next step:** Investigate product availability. Owner: Supply / replenishment. Approval required: no. Review: Within 2 business days. Would change if: Availability recovers and sales stay low (then demand, not supply, is the question).\n**Status:** deterministic (arm A, deterministic, no AI).\n\n**Facts and measures**\n- **Observed sales** (OBSERVED FACT): weekly sales = 1.90 normalized units, 2024-05-08..2024-05-14\n- **Eligible forecast** (DERIVED MEASURE): forecast lag1 = 2.90 normalized units, 2024-05-08..2024-05-14\n- **Forecast deviation** (DERIVED MEASURE): forecast pct error = -34%, 2024-05-08..2024-05-14\n- **Versus the 4-week baseline** (DERIVED MEASURE): sales ratio to baseline = 0.66x, 2024-05-08..2024-05-14\n- **Availability change** (DERIVED MEASURE): oos share change = +27 pts, 2024-04-10..2024-05-14\n- **Peer stores** (DERIVED MEASURE): peer median ratio = 0.86x, 2024-05-08..2024-05-14 [peers:city_0]\n- **Promotion depth change** (DERIVED MEASURE): discount depth change = +4 pts, 2024-04-10..2024-05-14\n\n**Possible explanations** (none is an established cause)\n- PLAUSIBLE EXPLANATION: availability deterioration: oos share change = +27 pts, 2024-04-10..2024-05-14; oos share = 42%, 2024-05-08..2024-05-14\n\n**Evidence against**\n- none found by the checks that ran\n\n**What we do not know**\n- On-hand inventory and replenishment records\n- Supplier or delivery status\n- Demand that was not met during stockouts\n- Selling prices (not in FreshRetailNet)\n- More than 90 days of history to judge seasonality\n\n**Alternatives for next week (SIMULATED DECISION, no outcome information)**\n- not available\n\n**Rationale (verified free text):** Findings considered: availability deterioration. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "replay": {
+     "available": true,
+     "label": "OBSERVED OUTCOME (week w+1) / SIMULATED DECISION",
+     "outcome_week": 6,
+     "observed_sales": 2.3,
+     "outcome_oos_share": 0.39285714285714285,
+     "censored": true,
+     "forecasts": {
+      "A_retain": 2.525,
+      "B_previous_version": 2.8999999999999995,
+      "C_last_week": 1.9
+     },
+     "abs_errors": {
+      "A_retain": 0.2250000000000001,
+      "B_previous_version": 0.5999999999999996,
+      "C_last_week": 0.3999999999999999
+     },
+     "fva_vs_retain": {
+      "B_previous_version": -0.37499999999999956,
+      "C_last_week": -0.17499999999999982
+     },
+     "bias": {
+      "A_retain": 0.2250000000000001,
+      "B_previous_version": 0.5999999999999996,
+      "C_last_week": -0.3999999999999999
+     },
+     "adopted_alternative": "A_retain",
+     "intervention_regret": 0.0
+    }
+   },
+   "B": {
+    "verification": "accepted",
+    "failures": {},
+    "recommended_action": "investigate_availability",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "availability_deterioration",
+      "unconfirmed_hypothesis"
+     ],
+     [
+      "data_quality_concern",
+      "observed_pattern"
+     ]
+    ],
+    "citations_checked": 7,
+    "reexecuted_calls": 3,
+    "card_markdown": "### INV-B-FRN-S781-P151-W05\n> Independent real retail investigation benchmark. Sales quantities are normalized. Financial values and actual lost demand are unavailable.\n\n**product_151 at store_781**, week 2024-05-08..2024-05-14 (investigated 2024-05-14). Exception codes: E1, E5. Priority 1.50 (normalized volume exposure x (1 + 0.25 x persistence weeks); FRN ranking only).\n\n**Recommended next step:** Investigate product availability. Owner: Supply / replenishment. Approval required: no. Review: Within 2 business days. Would change if: Availability recovers and sales stay low (then demand, not supply, is the question).\n**Status:** deterministic (arm B, deterministic, no AI).\n\n**Facts and measures**\n- **Observed sales** (OBSERVED FACT): weekly sales = 1.90 normalized units, 2024-05-08..2024-05-14\n- **Eligible forecast** (DERIVED MEASURE): forecast lag1 = 2.90 normalized units, 2024-05-08..2024-05-14\n- **Forecast deviation** (DERIVED MEASURE): forecast pct error = -34%, 2024-05-08..2024-05-14\n- **Versus the 4-week baseline** (DERIVED MEASURE): sales ratio to baseline = 0.66x, 2024-05-08..2024-05-14\n- **Availability change** (DERIVED MEASURE): oos share change = +27 pts, 2024-04-10..2024-05-14\n- **Peer stores** (DERIVED MEASURE): peer median ratio = 0.86x, 2024-05-08..2024-05-14 [peers:city_0]\n- **Promotion depth change** (DERIVED MEASURE): discount depth change = +4 pts, 2024-04-10..2024-05-14\n\n**Possible explanations** (none is an established cause)\n- UNCONFIRMED HYPOTHESIS: availability deterioration: oos share change = +27 pts, 2024-04-10..2024-05-14; oos share = 42%, 2024-05-08..2024-05-14; material stockout days = 4, 2024-05-08..2024-05-14\n- OBSERVED PATTERN: data quality concern: anomalous discount days = 0, 2024-05-08..2024-05-14; promo field disagreement days = 6, 2024-05-08..2024-05-14\n\n**Evidence against**\n- against availability deterioration: first decline week = 4, 2024-04-17..2024-05-14; first availability drop week = 5, 2024-04-17..2024-05-14\n- against the action: first decline week = 4, 2024-04-17..2024-05-14; first availability drop week = 5, 2024-04-17..2024-05-14\n\n**What we do not know**\n- On-hand inventory and replenishment records\n- Supplier or delivery status\n- Demand that was not met during stockouts\n- Promotion mechanics and future promotion plans\n- Selling prices (not in FreshRetailNet)\n- More than 90 days of history to judge seasonality\n\n**Alternatives for next week (SIMULATED DECISION, no outcome information)**\n- scenario forecast = 2.52 normalized units, 2024-05-15..2024-05-21 (A retain latest forecast; SIMULATED DECISION, no outcome information)\n- scenario forecast = 2.90 normalized units, 2024-05-15..2024-05-21 (B previous version, same target; SIMULATED DECISION, no outcome information)\n- scenario forecast = 1.90 normalized units, 2024-05-15..2024-05-21 (C last-week baseline; SIMULATED DECISION, no outcome information)\n\n**Rationale (verified free text):** Findings considered: availability deterioration, data quality concern. Recorded availability worsened in the same period; supply should confirm stock before any demand change.",
+    "replay": {
+     "available": true,
+     "label": "OBSERVED OUTCOME (week w+1) / SIMULATED DECISION",
+     "outcome_week": 6,
+     "observed_sales": 2.3,
+     "outcome_oos_share": 0.39285714285714285,
+     "censored": true,
+     "forecasts": {
+      "A_retain": 2.525,
+      "B_previous_version": 2.8999999999999995,
+      "C_last_week": 1.9
+     },
+     "abs_errors": {
+      "A_retain": 0.2250000000000001,
+      "B_previous_version": 0.5999999999999996,
+      "C_last_week": 0.3999999999999999
+     },
+     "fva_vs_retain": {
+      "B_previous_version": -0.37499999999999956,
+      "C_last_week": -0.17499999999999982
+     },
+     "bias": {
+      "A_retain": 0.2250000000000001,
+      "B_previous_version": 0.5999999999999996,
+      "C_last_week": -0.3999999999999999
+     },
+     "adopted_alternative": "A_retain",
+     "intervention_regret": 0.0
+    }
+   }
+  },
+  "answer_evidence": [
+   "ev_18ab4e96f4ab2d [DERIVED_MEASURE] sales ratio to baseline = 0.66x, 2024-05-08..2024-05-14",
+   "ev_9140fcf7d2e429 [DERIVED_MEASURE] first decline week = 4, 2024-04-17..2024-05-14",
+   "ev_0c364a15c28d44 [DERIVED_MEASURE] oos share change = +27 pts, 2024-04-10..2024-05-14",
+   "ev_5d1f85512e4484 [DERIVED_MEASURE] first availability drop week = 5, 2024-04-17..2024-05-14"
+  ]
+ },
+ {
+  "case_id": "FRN-S704-P23-W07",
+  "dataset": "FRN",
+  "question": "Was the decline shared with comparable stores in the same city?",
+  "arms": {
+   "A": {
+    "verification": "accepted",
+    "failures": {},
+    "recommended_action": "review_regional_demand_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "widespread_movement",
+      "observed_pattern"
+     ],
+     [
+      "emerging_demand_change",
+      "observed_pattern"
+     ]
+    ],
+    "citations_checked": 4,
+    "reexecuted_calls": 3,
+    "card_markdown": "### INV-A-FRN-S704-P23-W07\n> Independent real retail investigation benchmark. Sales quantities are normalized. Financial values and actual lost demand are unavailable.\n\n**product_23 at store_704**, week 2024-05-22..2024-05-28 (investigated 2024-05-28). Exception codes: E1, E8, E10. Priority 3.49 (normalized volume exposure x (1 + 0.25 x persistence weeks); FRN ranking only).\n\n**Recommended next step:** Review regional demand assumptions. Owner: Demand planning. Approval required: yes. Review: Next demand review. Would change if: The movement turns out to be limited to a few stores, or reverses next week.\n**Status:** deterministic (arm A, deterministic, no AI).\n\n**Facts and measures**\n- **Observed sales** (OBSERVED FACT): weekly sales = 4.20 normalized units, 2024-05-22..2024-05-28\n- **Eligible forecast** (DERIVED MEASURE): forecast lag1 = 6.53 normalized units, 2024-05-22..2024-05-28\n- **Forecast deviation** (DERIVED MEASURE): forecast pct error = -36%, 2024-05-22..2024-05-28\n- **Versus the 4-week baseline** (DERIVED MEASURE): sales ratio to baseline = 0.64x, 2024-05-22..2024-05-28\n- **Availability change** (DERIVED MEASURE): oos share change = -15 pts, 2024-04-24..2024-05-28\n- **Peer stores** (DERIVED MEASURE): peer median ratio = 0.67x, 2024-05-22..2024-05-28 [peers:city_0]\n- **Promotion depth change** (DERIVED MEASURE): discount depth change = +0 pts, 2024-04-24..2024-05-28\n\n**Possible explanations** (none is an established cause)\n- OBSERVED PATTERN: widespread movement: peer share same direction = 61%, 2024-05-22..2024-05-28 [peers:city_0]; peer count = 265, 2024-05-22..2024-05-28 [peers:city_0]\n- OBSERVED PATTERN: emerging demand change: sales ratio to baseline = 0.64x, 2024-05-22..2024-05-28; forecast pct error = -36%, 2024-05-22..2024-05-28\n\n**Evidence against**\n- none found by the checks that ran\n\n**What we do not know**\n- Competitor activity\n- Selling prices (not in FreshRetailNet)\n- More than 90 days of history to judge seasonality\n\n**Alternatives for next week (SIMULATED DECISION, no outcome information)**\n- not available\n\n**Rationale (verified free text):** Findings considered: widespread movement, emerging demand change. Most comparable stores moved the same way; the regional assumption should be reviewed.\n\nRegional group FRN-G-C0-P23-W07-down: 162 member cases (ids in the JSON card).",
+    "replay": {
+     "available": true,
+     "label": "OBSERVED OUTCOME (week w+1) / SIMULATED DECISION",
+     "outcome_week": 8,
+     "observed_sales": 4.5,
+     "outcome_oos_share": 0.08928571428571429,
+     "censored": false,
+     "forecasts": {
+      "A_retain": 5.7250000000000005,
+      "B_previous_version": 6.525,
+      "C_last_week": 4.2
+     },
+     "abs_errors": {
+      "A_retain": 1.2250000000000005,
+      "B_previous_version": 2.0250000000000004,
+      "C_last_week": 0.2999999999999998
+     },
+     "fva_vs_retain": {
+      "B_previous_version": -0.7999999999999998,
+      "C_last_week": 0.9250000000000007
+     },
+     "bias": {
+      "A_retain": 1.2250000000000005,
+      "B_previous_version": 2.0250000000000004,
+      "C_last_week": -0.2999999999999998
+     },
+     "adopted_alternative": "A_retain",
+     "intervention_regret": 0.0
+    }
+   },
+   "B": {
+    "verification": "accepted",
+    "failures": {},
+    "recommended_action": "review_regional_demand_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "widespread_movement",
+      "plausible_explanation"
+     ],
+     [
+      "emerging_demand_change",
+      "plausible_explanation"
+     ]
+    ],
+    "citations_checked": 5,
+    "reexecuted_calls": 3,
+    "card_markdown": "### INV-B-FRN-S704-P23-W07\n> Independent real retail investigation benchmark. Sales quantities are normalized. Financial values and actual lost demand are unavailable.\n\n**product_23 at store_704**, week 2024-05-22..2024-05-28 (investigated 2024-05-28). Exception codes: E1, E8, E10. Priority 3.49 (normalized volume exposure x (1 + 0.25 x persistence weeks); FRN ranking only).\n\n**Recommended next step:** Review regional demand assumptions. Owner: Demand planning. Approval required: yes. Review: Next demand review. Would change if: The movement turns out to be limited to a few stores, or reverses next week.\n**Status:** deterministic (arm B, deterministic, no AI).\n\n**Facts and measures**\n- **Observed sales** (OBSERVED FACT): weekly sales = 4.20 normalized units, 2024-05-22..2024-05-28\n- **Eligible forecast** (DERIVED MEASURE): forecast lag1 = 6.53 normalized units, 2024-05-22..2024-05-28\n- **Forecast deviation** (DERIVED MEASURE): forecast pct error = -36%, 2024-05-22..2024-05-28\n- **Versus the 4-week baseline** (DERIVED MEASURE): sales ratio to baseline = 0.64x, 2024-05-22..2024-05-28\n- **Availability change** (DERIVED MEASURE): oos share change = -15 pts, 2024-04-24..2024-05-28\n- **Peer stores** (DERIVED MEASURE): peer median ratio = 0.67x, 2024-05-22..2024-05-28 [peers:city_0]\n- **Promotion depth change** (DERIVED MEASURE): discount depth change = +0 pts, 2024-04-24..2024-05-28\n\n**Possible explanations** (none is an established cause)\n- PLAUSIBLE EXPLANATION: widespread movement: peer share same direction = 61%, 2024-05-22..2024-05-28 [peers:city_0]; peer median ratio = 0.67x, 2024-05-22..2024-05-28 [peers:city_0]; peer count = 265, 2024-05-22..2024-05-28 [peers:city_0]\n- PLAUSIBLE EXPLANATION: emerging demand change: sales ratio to baseline = 0.64x, 2024-05-22..2024-05-28; forecast pct error = -36%, 2024-05-22..2024-05-28\n\n**Evidence against**\n- none found by the checks that ran\n\n**What we do not know**\n- Competitor activity\n- Selling prices (not in FreshRetailNet)\n- More than 90 days of history to judge seasonality\n\n**Alternatives for next week (SIMULATED DECISION, no outcome information)**\n- scenario forecast = 5.72 normalized units, 2024-05-29..2024-06-04 (A retain latest forecast; SIMULATED DECISION, no outcome information)\n- scenario forecast = 6.53 normalized units, 2024-05-29..2024-06-04 (B previous version, same target; SIMULATED DECISION, no outcome information)\n- scenario forecast = 4.20 normalized units, 2024-05-29..2024-06-04 (C last-week baseline; SIMULATED DECISION, no outcome information)\n\n**Rationale (verified free text):** Findings considered: widespread movement, emerging demand change. Most comparable stores moved the same way; the regional assumption should be reviewed.\n\nRegional group FRN-G-C0-P23-W07-down: 162 member cases (ids in the JSON card).",
+    "replay": {
+     "available": true,
+     "label": "OBSERVED OUTCOME (week w+1) / SIMULATED DECISION",
+     "outcome_week": 8,
+     "observed_sales": 4.5,
+     "outcome_oos_share": 0.08928571428571429,
+     "censored": false,
+     "forecasts": {
+      "A_retain": 5.7250000000000005,
+      "B_previous_version": 6.525,
+      "C_last_week": 4.2
+     },
+     "abs_errors": {
+      "A_retain": 1.2250000000000005,
+      "B_previous_version": 2.0250000000000004,
+      "C_last_week": 0.2999999999999998
+     },
+     "fva_vs_retain": {
+      "B_previous_version": -0.7999999999999998,
+      "C_last_week": 0.9250000000000007
+     },
+     "bias": {
+      "A_retain": 1.2250000000000005,
+      "B_previous_version": 2.0250000000000004,
+      "C_last_week": -0.2999999999999998
+     },
+     "adopted_alternative": "A_retain",
+     "intervention_regret": 0.0
+    }
+   }
+  },
+  "answer_evidence": [
+   "ev_4a29c2a5c497c5 [DERIVED_MEASURE] sales ratio to baseline = 0.64x, 2024-05-22..2024-05-28",
+   "ev_179bafb0e1e386 [DERIVED_MEASURE] peer count = 265, 2024-05-22..2024-05-28 [peers:city_0]",
+   "ev_b1d5e4953f5688 [DERIVED_MEASURE] peer median ratio = 0.67x, 2024-05-22..2024-05-28 [peers:city_0]",
+   "ev_b4146904ec387b [DERIVED_MEASURE] peer ratio iqr = 0.14x, 2024-05-22..2024-05-28 [peers:city_0]",
+   "ev_30d3ae5135c23d [DERIVED_MEASURE] peer share same direction = 61%, 2024-05-22..2024-05-28 [peers:city_0]"
+  ]
+ },
+ {
+  "case_id": "FRN-S771-P860-W09",
+  "dataset": "FRN",
+  "question": "Several signals move at once: which explanations remain open, and what argues against each?",
+  "arms": {
+   "A": {
+    "verification": "accepted",
+    "failures": {},
+    "recommended_action": "request_additional_information",
+    "evidence_sufficient": false,
+    "findings": [
+     [
+      "availability_deterioration",
+      "plausible_explanation"
+     ],
+     [
+      "widespread_movement",
+      "observed_pattern"
+     ],
+     [
+      "persistent_forecast_bias",
+      "observed_pattern"
+     ],
+     [
+      "conflicting_evidence",
+      "observed_pattern"
+     ]
+    ],
+    "citations_checked": 6,
+    "reexecuted_calls": 4,
+    "card_markdown": "### INV-A-FRN-S771-P860-W09\n> Independent real retail investigation benchmark. Sales quantities are normalized. Financial values and actual lost demand are unavailable.\n\n**product_860 at store_771**, week 2024-06-05..2024-06-11 (investigated 2024-06-11). Exception codes: E1, E4, E5, E6, E8, E11. Priority 4.65 (normalized volume exposure x (1 + 0.25 x persistence weeks); FRN ranking only).\n\n**Recommended next step:** Request additional information. Owner: Demand planning. Approval required: no. Review: Within 2 business days. Would change if: The requested information arrives.\n**Status:** deterministic (arm A, deterministic, no AI).\n\n**Facts and measures**\n- **Observed sales** (OBSERVED FACT): weekly sales = 0.20 normalized units, 2024-06-05..2024-06-11\n- **Eligible forecast** (DERIVED MEASURE): forecast lag1 = 2.52 normalized units, 2024-06-05..2024-06-11\n- **Forecast deviation** (DERIVED MEASURE): forecast pct error = -92%, 2024-06-05..2024-06-11\n- **Versus the 4-week baseline** (DERIVED MEASURE): sales ratio to baseline = 0.08x, 2024-06-05..2024-06-11\n- **Availability change** (DERIVED MEASURE): oos share change = +28 pts, 2024-05-08..2024-06-11\n- **Peer stores** (DERIVED MEASURE): peer median ratio = 0.11x, 2024-06-05..2024-06-11 [peers:city_3]\n- **Promotion depth change** (DERIVED MEASURE): discount depth change = -8 pts, 2024-05-08..2024-06-11\n\n**Possible explanations** (none is an established cause)\n- PLAUSIBLE EXPLANATION: availability deterioration: oos share change = +28 pts, 2024-05-08..2024-06-11; oos share = 50%, 2024-06-05..2024-06-11\n- OBSERVED PATTERN: widespread movement: peer share same direction = 100%, 2024-06-05..2024-06-11 [peers:city_3]; peer count = 66, 2024-06-05..2024-06-11 [peers:city_3]\n- OBSERVED PATTERN: persistent forecast bias: forecast bias 4wk = +1124%, 2024-05-15..2024-06-11\n- OBSERVED PATTERN: conflicting evidence: oos share change = +28 pts, 2024-05-08..2024-06-11; discount depth change = -8 pts, 2024-05-08..2024-06-11; peer share same direction = 100%, 2024-06-05..2024-06-11 [peers:city_3]\n\n**Evidence against**\n- none found by the checks that ran\n\n**What we do not know**\n- On-hand inventory and replenishment records\n- Supplier or delivery status\n- Demand that was not met during stockouts\n- Competitor activity\n- Selling prices (not in FreshRetailNet)\n- More than 90 days of history to judge seasonality\n\n**Alternatives for next week (SIMULATED DECISION, no outcome information)**\n- not available\n\n**Rationale (verified free text):** Findings considered: availability deterioration, widespread movement, persistent forecast bias, conflicting evidence. The evidence points in different directions; more information is needed before acting.\n\nRegional group FRN-G-C3-P860-W09-down: 67 member cases (ids in the JSON card).",
+    "replay": {
+     "available": true,
+     "label": "OBSERVED OUTCOME (week w+1) / SIMULATED DECISION",
+     "outcome_week": 10,
+     "observed_sales": 2.0,
+     "outcome_oos_share": 0.5714285714285714,
+     "censored": true,
+     "forecasts": {
+      "A_retain": 0.42500000000000004,
+      "B_previous_version": 2.525,
+      "C_last_week": 0.2
+     },
+     "abs_errors": {
+      "A_retain": 1.575,
+      "B_previous_version": 0.5249999999999999,
+      "C_last_week": 1.8
+     },
+     "fva_vs_retain": {
+      "B_previous_version": 1.05,
+      "C_last_week": -0.2250000000000001
+     },
+     "bias": {
+      "A_retain": -1.575,
+      "B_previous_version": 0.5249999999999999,
+      "C_last_week": -1.8
+     },
+     "adopted_alternative": "A_retain",
+     "intervention_regret": 0.0
+    }
+   },
+   "B": {
+    "verification": "accepted",
+    "failures": {},
+    "recommended_action": "retain_pending_evidence",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "possible_temporary_fluctuation",
+      "plausible_explanation"
+     ],
+     [
+      "availability_deterioration",
+      "unconfirmed_hypothesis"
+     ],
+     [
+      "forecast_revision_already_responding",
+      "plausible_explanation"
+     ],
+     [
+      "widespread_movement",
+      "plausible_explanation"
+     ],
+     [
+      "persistent_forecast_bias",
+      "plausible_explanation"
+     ]
+    ],
+    "citations_checked": 12,
+    "reexecuted_calls": 5,
+    "card_markdown": "### INV-B-FRN-S771-P860-W09\n> Independent real retail investigation benchmark. Sales quantities are normalized. Financial values and actual lost demand are unavailable.\n\n**product_860 at store_771**, week 2024-06-05..2024-06-11 (investigated 2024-06-11). Exception codes: E1, E4, E5, E6, E8, E11. Priority 4.65 (normalized volume exposure x (1 + 0.25 x persistence weeks); FRN ranking only).\n\n**Recommended next step:** Retain the current forecast pending further evidence. Owner: Demand planning. Approval required: no. Review: Next weekly review. Would change if: The next week deviates again in the same direction, or availability or promotion evidence changes.\n**Status:** deterministic (arm B, deterministic, no AI).\n\n**Facts and measures**\n- **Observed sales** (OBSERVED FACT): weekly sales = 0.20 normalized units, 2024-06-05..2024-06-11\n- **Eligible forecast** (DERIVED MEASURE): forecast lag1 = 2.52 normalized units, 2024-06-05..2024-06-11\n- **Forecast deviation** (DERIVED MEASURE): forecast pct error = -92%, 2024-06-05..2024-06-11\n- **Versus the 4-week baseline** (DERIVED MEASURE): sales ratio to baseline = 0.08x, 2024-06-05..2024-06-11\n- **Availability change** (DERIVED MEASURE): oos share change = +28 pts, 2024-05-08..2024-06-11\n- **Peer stores** (DERIVED MEASURE): peer median ratio = 0.11x, 2024-06-05..2024-06-11 [peers:city_3]\n- **Promotion depth change** (DERIVED MEASURE): discount depth change = -8 pts, 2024-05-08..2024-06-11\n\n**Possible explanations** (none is an established cause)\n- PLAUSIBLE EXPLANATION: possible temporary fluctuation: forecast pct error = -92%, 2024-06-05..2024-06-11; noise band abs pct error = +162%, 2024-05-01..2024-06-04\n- UNCONFIRMED HYPOTHESIS: availability deterioration: oos share change = +28 pts, 2024-05-08..2024-06-11; oos share = 50%, 2024-06-05..2024-06-11; material stockout days = 4, 2024-06-05..2024-06-11\n- PLAUSIBLE EXPLANATION: forecast revision already responding: forecast revision pct = -83%, 2024-06-12..2024-06-18; forecast pct error = -92%, 2024-06-05..2024-06-11\n- PLAUSIBLE EXPLANATION: widespread movement: peer share same direction = 100%, 2024-06-05..2024-06-11 [peers:city_3]; peer median ratio = 0.11x, 2024-06-05..2024-06-11 [peers:city_3]; peer count = 66, 2024-06-05..2024-06-11 [peers:city_3]\n- PLAUSIBLE EXPLANATION: persistent forecast bias: forecast bias 4wk = +1124%, 2024-05-15..2024-06-11\n\n**Evidence against**\n- against availability deterioration: first decline week = 6, 2024-05-15..2024-06-11; first availability drop week = 7, 2024-05-15..2024-06-11; peer median ratio = 0.11x, 2024-06-05..2024-06-11 [peers:city_3]\n- against the action: first decline week = 6, 2024-05-15..2024-06-11; first availability drop week = 7, 2024-05-15..2024-06-11; peer median ratio = 0.11x, 2024-06-05..2024-06-11 [peers:city_3]\n\n**What we do not know**\n- On-hand inventory and replenishment records\n- Supplier or delivery status\n- Demand that was not met during stockouts\n- Competitor activity\n- Selling prices (not in FreshRetailNet)\n- More than 90 days of history to judge seasonality\n\n**Alternatives for next week (SIMULATED DECISION, no outcome information)**\n- scenario forecast = 0.42 normalized units, 2024-06-12..2024-06-18 (A retain latest forecast; SIMULATED DECISION, no outcome information)\n- scenario forecast = 2.52 normalized units, 2024-06-12..2024-06-18 (B previous version, same target; SIMULATED DECISION, no outcome information)\n- scenario forecast = 0.20 normalized units, 2024-06-12..2024-06-18 (C last-week baseline; SIMULATED DECISION, no outcome information)\n\n**Rationale (verified free text):** Findings considered: possible temporary fluctuation, availability deterioration, forecast revision already responding, widespread movement, persistent forecast bias. The movement does not yet justify a change; keep the current forecast and look again next week.\n\nRegional group FRN-G-C3-P860-W09-down: 67 member cases (ids in the JSON card).",
+    "replay": {
+     "available": true,
+     "label": "OBSERVED OUTCOME (week w+1) / SIMULATED DECISION",
+     "outcome_week": 10,
+     "observed_sales": 2.0,
+     "outcome_oos_share": 0.5714285714285714,
+     "censored": true,
+     "forecasts": {
+      "A_retain": 0.42500000000000004,
+      "B_previous_version": 2.525,
+      "C_last_week": 0.2
+     },
+     "abs_errors": {
+      "A_retain": 1.575,
+      "B_previous_version": 0.5249999999999999,
+      "C_last_week": 1.8
+     },
+     "fva_vs_retain": {
+      "B_previous_version": 1.05,
+      "C_last_week": -0.2250000000000001
+     },
+     "bias": {
+      "A_retain": -1.575,
+      "B_previous_version": 0.5249999999999999,
+      "C_last_week": -1.8
+     },
+     "adopted_alternative": "A_retain",
+     "intervention_regret": 0.0
+    }
+   }
+  },
+  "answer_evidence": [
+   "ev_90383cf1ad9933 [DERIVED_MEASURE] sales ratio to baseline = 0.08x, 2024-06-05..2024-06-11",
+   "ev_1a48dffd5aee2f [DERIVED_MEASURE] oos share change = +28 pts, 2024-05-08..2024-06-11",
+   "ev_5676567f832c6e [DERIVED_MEASURE] peer median ratio = 0.11x, 2024-06-05..2024-06-11 [peers:city_3]",
+   "ev_01c7d3d556149b [DERIVED_MEASURE] discount depth change = -8 pts, 2024-05-08..2024-06-11",
+   "ev_51ae3b4f570d69 [DERIVED_MEASURE] activity share change = -21 pts, 2024-05-08..2024-06-11",
+   "ev_f4357613cdf04c [OBSERVED_FACT] holiday days = 3, 2024-06-05..2024-06-11"
+  ]
+ },
+ {
+  "case_id": "FRN-S406-P677-W05",
+  "dataset": "FRN",
+  "question": "The decline is localized: does the exception threshold hide evidence that matters?",
+  "arms": {
+   "A": {
+    "verification": "accepted",
+    "failures": {},
+    "recommended_action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "localized_movement",
+      "observed_pattern"
+     ]
+    ],
+    "citations_checked": 2,
+    "reexecuted_calls": 1,
+    "card_markdown": "### INV-A-FRN-S406-P677-W05\n> Independent real retail investigation benchmark. Sales quantities are normalized. Financial values and actual lost demand are unavailable.\n\n**product_677 at store_406**, week 2024-05-08..2024-05-14 (investigated 2024-05-14). Exception codes: E1, E7. Priority 1.68 (normalized volume exposure x (1 + 0.25 x persistence weeks); FRN ranking only).\n\n**Recommended next step:** Request a local store investigation. Owner: Store operations. Approval required: no. Review: Within 2 business days. Would change if: Comparable stores show the same movement.\n**Status:** deterministic (arm A, deterministic, no AI).\n\n**Facts and measures**\n- **Observed sales** (OBSERVED FACT): weekly sales = 2.22 normalized units, 2024-05-08..2024-05-14\n- **Eligible forecast** (DERIVED MEASURE): forecast lag1 = 3.34 normalized units, 2024-05-08..2024-05-14\n- **Forecast deviation** (DERIVED MEASURE): forecast pct error = -34%, 2024-05-08..2024-05-14\n- **Versus the 4-week baseline** (DERIVED MEASURE): sales ratio to baseline = 0.66x, 2024-05-08..2024-05-14\n- **Availability change** (DERIVED MEASURE): oos share change = +14 pts, 2024-04-10..2024-05-14\n- **Peer stores** (DERIVED MEASURE): peer median ratio = 0.90x, 2024-05-08..2024-05-14 [peers:city_0]\n- **Promotion depth change** (DERIVED MEASURE): discount depth change = +0 pts, 2024-04-10..2024-05-14\n\n**Possible explanations** (none is an established cause)\n- OBSERVED PATTERN: localized movement: peer median ratio = 0.90x, 2024-05-08..2024-05-14 [peers:city_0]; peer count = 30, 2024-05-08..2024-05-14 [peers:city_0]\n\n**Evidence against**\n- none found by the checks that ran\n\n**What we do not know**\n- Store events, closures or local disruptions\n- Product quality issues or listing changes\n- Selling prices (not in FreshRetailNet)\n- More than 90 days of history to judge seasonality\n\n**Alternatives for next week (SIMULATED DECISION, no outcome information)**\n- not available\n\n**Rationale (verified free text):** Findings considered: localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "replay": {
+     "available": true,
+     "label": "OBSERVED OUTCOME (week w+1) / SIMULATED DECISION",
+     "outcome_week": 6,
+     "observed_sales": 1.55,
+     "outcome_oos_share": 0.13392857142857142,
+     "censored": false,
+     "forecasts": {
+      "A_retain": 2.82,
+      "B_previous_version": 3.34,
+      "C_last_week": 2.22
+     },
+     "abs_errors": {
+      "A_retain": 1.2699999999999998,
+      "B_previous_version": 1.7899999999999998,
+      "C_last_week": 0.6700000000000002
+     },
+     "fva_vs_retain": {
+      "B_previous_version": -0.52,
+      "C_last_week": 0.5999999999999996
+     },
+     "bias": {
+      "A_retain": 1.2699999999999998,
+      "B_previous_version": 1.7899999999999998,
+      "C_last_week": 0.6700000000000002
+     },
+     "adopted_alternative": "A_retain",
+     "intervention_regret": 0.0
+    }
+   },
+   "B": {
+    "verification": "accepted",
+    "failures": {},
+    "recommended_action": "request_local_store_investigation",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "unconfirmed_hypothesis"
+     ],
+     [
+      "localized_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "citations_checked": 4,
+    "reexecuted_calls": 2,
+    "card_markdown": "### INV-B-FRN-S406-P677-W05\n> Independent real retail investigation benchmark. Sales quantities are normalized. Financial values and actual lost demand are unavailable.\n\n**product_677 at store_406**, week 2024-05-08..2024-05-14 (investigated 2024-05-14). Exception codes: E1, E7. Priority 1.68 (normalized volume exposure x (1 + 0.25 x persistence weeks); FRN ranking only).\n\n**Recommended next step:** Request a local store investigation. Owner: Store operations. Approval required: no. Review: Within 2 business days. Would change if: Comparable stores show the same movement.\n**Status:** deterministic (arm B, deterministic, no AI).\n\n**Facts and measures**\n- **Observed sales** (OBSERVED FACT): weekly sales = 2.22 normalized units, 2024-05-08..2024-05-14\n- **Eligible forecast** (DERIVED MEASURE): forecast lag1 = 3.34 normalized units, 2024-05-08..2024-05-14\n- **Forecast deviation** (DERIVED MEASURE): forecast pct error = -34%, 2024-05-08..2024-05-14\n- **Versus the 4-week baseline** (DERIVED MEASURE): sales ratio to baseline = 0.66x, 2024-05-08..2024-05-14\n- **Availability change** (DERIVED MEASURE): oos share change = +14 pts, 2024-04-10..2024-05-14\n- **Peer stores** (DERIVED MEASURE): peer median ratio = 0.90x, 2024-05-08..2024-05-14 [peers:city_0]\n- **Promotion depth change** (DERIVED MEASURE): discount depth change = +0 pts, 2024-04-10..2024-05-14\n\n**Possible explanations** (none is an established cause)\n- UNCONFIRMED HYPOTHESIS: availability deterioration: oos share change = +14 pts, 2024-04-10..2024-05-14; oos share = 23%, 2024-05-08..2024-05-14\n- PLAUSIBLE EXPLANATION: localized movement: peer median ratio = 0.90x, 2024-05-08..2024-05-14 [peers:city_0]; peer count = 30, 2024-05-08..2024-05-14 [peers:city_0]\n\n**Evidence against**\n- none found by the checks that ran\n\n**What we do not know**\n- On-hand inventory and replenishment records\n- Supplier or delivery status\n- Demand that was not met during stockouts\n- Store events, closures or local disruptions\n- Product quality issues or listing changes\n- Selling prices (not in FreshRetailNet)\n\n**Alternatives for next week (SIMULATED DECISION, no outcome information)**\n- scenario forecast = 2.82 normalized units, 2024-05-15..2024-05-21 (A retain latest forecast; SIMULATED DECISION, no outcome information)\n- scenario forecast = 3.34 normalized units, 2024-05-15..2024-05-21 (B previous version, same target; SIMULATED DECISION, no outcome information)\n- scenario forecast = 2.22 normalized units, 2024-05-15..2024-05-21 (C last-week baseline; SIMULATED DECISION, no outcome information)\n\n**Rationale (verified free text):** Findings considered: availability deterioration, localized movement. Comparable stores did not move the same way; the store should check local conditions.",
+    "replay": {
+     "available": true,
+     "label": "OBSERVED OUTCOME (week w+1) / SIMULATED DECISION",
+     "outcome_week": 6,
+     "observed_sales": 1.55,
+     "outcome_oos_share": 0.13392857142857142,
+     "censored": false,
+     "forecasts": {
+      "A_retain": 2.82,
+      "B_previous_version": 3.34,
+      "C_last_week": 2.22
+     },
+     "abs_errors": {
+      "A_retain": 1.2699999999999998,
+      "B_previous_version": 1.7899999999999998,
+      "C_last_week": 0.6700000000000002
+     },
+     "fva_vs_retain": {
+      "B_previous_version": -0.52,
+      "C_last_week": 0.5999999999999996
+     },
+     "bias": {
+      "A_retain": 1.2699999999999998,
+      "B_previous_version": 1.7899999999999998,
+      "C_last_week": 0.6700000000000002
+     },
+     "adopted_alternative": "A_retain",
+     "intervention_regret": 0.0
+    }
+   }
+  },
+  "answer_evidence": [
+   "ev_9c9bd5f261638c [DERIVED_MEASURE] sales ratio to baseline = 0.66x, 2024-05-08..2024-05-14",
+   "ev_7e5c790aec5921 [DERIVED_MEASURE] forecast pct error = -45%, 2024-05-01..2024-05-07",
+   "ev_ffa1be0e552ce4 [DERIVED_MEASURE] forecast pct error = -34%, 2024-05-08..2024-05-14",
+   "ev_aedeab5f0e0793 [DERIVED_MEASURE] noise band abs pct error: not available (only 1 prior errors (needs 4))",
+   "ev_2d9c6e541926cc [DERIVED_MEASURE] oos share change = +14 pts, 2024-04-10..2024-05-14",
+   "ev_eb7bb939b6fb1b [DERIVED_MEASURE] peer median ratio = 0.90x, 2024-05-08..2024-05-14 [peers:city_0]",
+   "ev_eb484c535aea19 [DERIVED_MEASURE] peer share same direction = 17%, 2024-05-08..2024-05-14 [peers:city_0]"
+  ]
+ },
+ {
+  "case_id": "FRN-S140-P345-W09",
+  "dataset": "FRN",
+  "question": "Is the movement associated with a promotion change (association only, not cause)?",
+  "arms": {
+   "A": {
+    "verification": "accepted",
+    "failures": {},
+    "recommended_action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "promotion_associated_movement",
+      "observed_pattern"
+     ]
+    ],
+    "citations_checked": 2,
+    "reexecuted_calls": 1,
+    "card_markdown": "### INV-A-FRN-S140-P345-W09\n> Independent real retail investigation benchmark. Sales quantities are normalized. Financial values and actual lost demand are unavailable.\n\n**product_345 at store_140**, week 2024-06-05..2024-06-11 (investigated 2024-06-11). Exception codes: E1, E3, E9. Priority 3.00 (normalized volume exposure x (1 + 0.25 x persistence weeks); FRN ranking only).\n\n**Recommended next step:** Review promotional assumptions. Owner: Commercial / promotions. Approval required: no. Review: Next demand review. Would change if: Promotion fields are found to be wrong, or the movement persists without a promotion change.\n**Status:** deterministic (arm A, deterministic, no AI).\n\n**Facts and measures**\n- **Observed sales** (OBSERVED FACT): weekly sales = 3.30 normalized units, 2024-06-05..2024-06-11\n- **Eligible forecast** (DERIVED MEASURE): forecast lag1 = 5.30 normalized units, 2024-06-05..2024-06-11\n- **Forecast deviation** (DERIVED MEASURE): forecast pct error = -38%, 2024-06-05..2024-06-11\n- **Versus the 4-week baseline** (DERIVED MEASURE): sales ratio to baseline = 0.62x, 2024-06-05..2024-06-11\n- **Availability change** (DERIVED MEASURE): oos share change = +14 pts, 2024-05-08..2024-06-11\n- **Peer stores** (DERIVED MEASURE): peer median ratio = 0.78x, 2024-06-05..2024-06-11 [peers:city_0]\n- **Promotion depth change** (DERIVED MEASURE): discount depth change = -11 pts, 2024-05-08..2024-06-11\n\n**Possible explanations** (none is an established cause)\n- OBSERVED PATTERN: promotion associated movement: discount depth change = -11 pts, 2024-05-08..2024-06-11; activity share change = -79 pts, 2024-05-08..2024-06-11\n\n**Evidence against**\n- none found by the checks that ran\n\n**What we do not know**\n- Promotion mechanics and future promotion plans\n- Selling prices (not in FreshRetailNet)\n- More than 90 days of history to judge seasonality\n\n**Alternatives for next week (SIMULATED DECISION, no outcome information)**\n- not available\n\n**Rationale (verified free text):** Findings considered: promotion associated movement. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "replay": {
+     "available": true,
+     "label": "OBSERVED OUTCOME (week w+1) / SIMULATED DECISION",
+     "outcome_week": 10,
+     "observed_sales": 5.2,
+     "outcome_oos_share": 0.36607142857142855,
+     "censored": true,
+     "forecasts": {
+      "A_retain": 4.825,
+      "B_previous_version": 5.3,
+      "C_last_week": 3.3
+     },
+     "abs_errors": {
+      "A_retain": 0.375,
+      "B_previous_version": 0.09999999999999964,
+      "C_last_week": 1.9000000000000004
+     },
+     "fva_vs_retain": {
+      "B_previous_version": 0.27500000000000036,
+      "C_last_week": -1.5250000000000004
+     },
+     "bias": {
+      "A_retain": -0.375,
+      "B_previous_version": 0.09999999999999964,
+      "C_last_week": -1.9000000000000004
+     },
+     "adopted_alternative": "A_retain",
+     "intervention_regret": 0.0
+    }
+   },
+   "B": {
+    "verification": "accepted",
+    "failures": {},
+    "recommended_action": "review_promotional_assumptions",
+    "evidence_sufficient": true,
+    "findings": [
+     [
+      "availability_deterioration",
+      "unconfirmed_hypothesis"
+     ],
+     [
+      "possible_sales_censoring",
+      "plausible_explanation"
+     ],
+     [
+      "promotion_associated_movement",
+      "plausible_explanation"
+     ]
+    ],
+    "citations_checked": 6,
+    "reexecuted_calls": 2,
+    "card_markdown": "### INV-B-FRN-S140-P345-W09\n> Independent real retail investigation benchmark. Sales quantities are normalized. Financial values and actual lost demand are unavailable.\n\n**product_345 at store_140**, week 2024-06-05..2024-06-11 (investigated 2024-06-11). Exception codes: E1, E3, E9. Priority 3.00 (normalized volume exposure x (1 + 0.25 x persistence weeks); FRN ranking only).\n\n**Recommended next step:** Review promotional assumptions. Owner: Commercial / promotions. Approval required: no. Review: Next demand review. Would change if: Promotion fields are found to be wrong, or the movement persists without a promotion change.\n**Status:** deterministic (arm B, deterministic, no AI).\n\n**Facts and measures**\n- **Observed sales** (OBSERVED FACT): weekly sales = 3.30 normalized units, 2024-06-05..2024-06-11\n- **Eligible forecast** (DERIVED MEASURE): forecast lag1 = 5.30 normalized units, 2024-06-05..2024-06-11\n- **Forecast deviation** (DERIVED MEASURE): forecast pct error = -38%, 2024-06-05..2024-06-11\n- **Versus the 4-week baseline** (DERIVED MEASURE): sales ratio to baseline = 0.62x, 2024-06-05..2024-06-11\n- **Availability change** (DERIVED MEASURE): oos share change = +14 pts, 2024-05-08..2024-06-11\n- **Peer stores** (DERIVED MEASURE): peer median ratio = 0.78x, 2024-06-05..2024-06-11 [peers:city_0]\n- **Promotion depth change** (DERIVED MEASURE): discount depth change = -11 pts, 2024-05-08..2024-06-11\n\n**Possible explanations** (none is an established cause)\n- UNCONFIRMED HYPOTHESIS: availability deterioration: oos share change = +14 pts, 2024-05-08..2024-06-11; oos share = 36%, 2024-06-05..2024-06-11\n- PLAUSIBLE EXPLANATION: possible sales censoring: sellout shape days = 5, 2024-06-05..2024-06-11; late stockout days = 3, 2024-06-05..2024-06-11\n- PLAUSIBLE EXPLANATION: promotion associated movement: discount depth change = -11 pts, 2024-05-08..2024-06-11; activity share change = -79 pts, 2024-05-08..2024-06-11\n\n**Evidence against**\n- none found by the checks that ran\n\n**What we do not know**\n- On-hand inventory and replenishment records\n- Supplier or delivery status\n- Demand that was not met during stockouts\n- Promotion mechanics and future promotion plans\n- Selling prices (not in FreshRetailNet)\n- More than 90 days of history to judge seasonality\n\n**Alternatives for next week (SIMULATED DECISION, no outcome information)**\n- scenario forecast = 4.83 normalized units, 2024-06-12..2024-06-18 (A retain latest forecast; SIMULATED DECISION, no outcome information)\n- scenario forecast = 5.30 normalized units, 2024-06-12..2024-06-18 (B previous version, same target; SIMULATED DECISION, no outcome information)\n- scenario forecast = 3.30 normalized units, 2024-06-12..2024-06-18 (C last-week baseline; SIMULATED DECISION, no outcome information)\n\n**Rationale (verified free text):** Findings considered: availability deterioration, possible sales censoring, promotion associated movement. Recorded promotion activity changed in the same period; promotion assumptions should be checked.",
+    "replay": {
+     "available": true,
+     "label": "OBSERVED OUTCOME (week w+1) / SIMULATED DECISION",
+     "outcome_week": 10,
+     "observed_sales": 5.2,
+     "outcome_oos_share": 0.36607142857142855,
+     "censored": true,
+     "forecasts": {
+      "A_retain": 4.825,
+      "B_previous_version": 5.3,
+      "C_last_week": 3.3
+     },
+     "abs_errors": {
+      "A_retain": 0.375,
+      "B_previous_version": 0.09999999999999964,
+      "C_last_week": 1.9000000000000004
+     },
+     "fva_vs_retain": {
+      "B_previous_version": 0.27500000000000036,
+      "C_last_week": -1.5250000000000004
+     },
+     "bias": {
+      "A_retain": -0.375,
+      "B_previous_version": 0.09999999999999964,
+      "C_last_week": -1.9000000000000004
+     },
+     "adopted_alternative": "A_retain",
+     "intervention_regret": 0.0
+    }
+   }
+  },
+  "answer_evidence": [
+   "ev_1ff12383e85c90 [DERIVED_MEASURE] sales ratio to baseline = 0.62x, 2024-06-05..2024-06-11",
+   "ev_4808371e0c2bc7 [DERIVED_MEASURE] discount depth change = -11 pts, 2024-05-08..2024-06-11",
+   "ev_0cea2275d1f383 [DERIVED_MEASURE] activity share change = -79 pts, 2024-05-08..2024-06-11",
+   "ev_e9e6c353786fd5 [OBSERVED_FACT] anomalous discount days = 0, 2024-06-05..2024-06-11"
+  ]
+ }
+]

@@ -1,0 +1,114 @@
+{
+  "experiment_id": "fix2-pilot1",
+  "label": "MEASURED technical pilot on development cases (not an evaluation result)",
+  "criteria": {
+    "attempts": 10,
+    "valid_submissions": 7,
+    "accepted_or_repaired": {
+      "C": 2,
+      "D": 4
+    },
+    "accepted_only": {
+      "C": 2,
+      "D": 4
+    },
+    "checks": {
+      "valid_submissions_ge_9_of_10": false,
+      "accepted_ge_4_of_5_arm_C": false,
+      "accepted_ge_4_of_5_arm_D": true,
+      "no_accepted_wrong_product_or_period": true,
+      "no_unsupported_accepted_numerical_claims": true
+    },
+    "passes_without_budget_or_isolation_violation": false,
+    "passes_with_accepted_only": false
+  },
+  "technical": {
+    "C": {
+      "attempts": 5,
+      "valid_raw_submissions": 2,
+      "accepted": 2,
+      "repaired": 0,
+      "rejected": 0,
+      "no_valid_submission": 3,
+      "fallback_to_B": 3,
+      "acceptance_share_of_attempts": 0.4,
+      "status": {
+        "truncated": 3,
+        "submitted": 2
+      },
+      "token_limit_failures": 3,
+      "schema_failure_runs": 0,
+      "character_limit_failure_runs": 0,
+      "schema_error_kinds": {},
+      "verification_failure_kinds": {},
+      "unsupported_claims_in_accepted": 0,
+      "free_text_repairs_causal_or_digits": 0,
+      "rationale_chars": {
+        "n": 2,
+        "median": 283.0,
+        "max": 324,
+        "over_500": 0
+      },
+      "tool_calls_mean": 0.4,
+      "latency_s": {
+        "median": 17.381038665771484,
+        "p95": 19.677464532852174
+      },
+      "input_tokens_mean": 14727.8,
+      "output_tokens_mean": 4072.6,
+      "cost_usd": {
+        "mean": 0.003243023,
+        "total": 0.016215115
+      },
+      "rounds_observed": 5,
+      "rounds_with_thinking_blocks": 5,
+      "rounds_with_text_blocks": 0,
+      "truncated_rounds_block_types": {
+        "thinking+tool_use": 3
+      }
+    },
+    "D": {
+      "attempts": 5,
+      "valid_raw_submissions": 5,
+      "accepted": 4,
+      "repaired": 0,
+      "rejected": 1,
+      "no_valid_submission": 0,
+      "fallback_to_B": 1,
+      "acceptance_share_of_attempts": 0.8,
+      "status": {
+        "submitted": 5
+      },
+      "token_limit_failures": 0,
+      "schema_failure_runs": 0,
+      "character_limit_failure_runs": 0,
+      "schema_error_kinds": {},
+      "verification_failure_kinds": {
+        "abstention_inconsistent": 1
+      },
+      "unsupported_claims_in_accepted": 0,
+      "free_text_repairs_causal_or_digits": 0,
+      "rationale_chars": {
+        "n": 5,
+        "median": 320.0,
+        "max": 378,
+        "over_500": 0
+      },
+      "tool_calls_mean": 9.8,
+      "latency_s": {
+        "median": 21.06290078163147,
+        "p95": 22.317120790481567
+      },
+      "input_tokens_mean": 59973.6,
+      "output_tokens_mean": 4335.4,
+      "cost_usd": {
+        "mean": 0.005847611000000001,
+        "total": 0.029238055000000002
+      },
+      "rounds_observed": 22,
+      "rounds_with_thinking_blocks": 20,
+      "rounds_with_text_blocks": 1,
+      "truncated_rounds_block_types": {}
+    }
+  }
+}

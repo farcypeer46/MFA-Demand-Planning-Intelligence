@@ -1,0 +1,330 @@
+{
+  "label": "MEASURED (live arms; SIMULATED DECISION / OBSERVED OUTCOME). Human-assessed metrics: PENDING HUMAN REVIEW",
+  "n_cases": 60,
+  "arms": {
+    "C": {
+      "n": 60,
+      "routed_to_D": null,
+      "funnel": {
+        "raw_outputs": 60,
+        "status": {
+          "submitted": 60
+        },
+        "verification": {
+          "accepted": 58,
+          "rejected": 1,
+          "repaired": 1
+        },
+        "failure_kinds": {
+          "metric_incompatible_with_finding": 1,
+          "causal_assertion_in_free_text": 1
+        },
+        "fallback_to_B": 1,
+        "accepted_share_of_submitted": 0.9833333333333333,
+        "ai_success_share_of_attempted": 0.9833333333333333,
+        "rejected_share_of_attempted": 0.016666666666666666,
+        "repaired_share_of_attempted": 0.016666666666666666,
+        "fallback_share_of_attempted": 0.016666666666666666,
+        "identity_failures_caught": 0,
+        "fabricated_ids_caught": 0,
+        "value_mismatches_caught": 0,
+        "accepted_outputs_with_identity_or_value_failures": 0,
+        "accepted_share_of_raw_outputs": 0.9833333333333333,
+        "technical_fix_condition_met": false,
+        "wrong_claims_surviving_verification": "PENDING HUMAN REVIEW"
+      },
+      "cost_usd": {
+        "total": 0.14929540000000002,
+        "mean_per_case": 0.002488256666666667,
+        "p95_per_case": 0.00284893,
+        "max_per_case": 0.00293654
+      },
+      "latency_s": {
+        "mean": 12.973867424329121,
+        "median": 12.624214053153992,
+        "p95": 16.182180070877074,
+        "max": 18.257200241088867
+      },
+      "tokens": {
+        "input_total": 727690,
+        "output_total": 181932,
+        "input_mean": 12128.166666666666,
+        "output_mean": 3032.2
+      },
+      "tool_calls_per_investigation": {
+        "mean": 1.0,
+        "median": 1.0,
+        "max": 1
+      },
+      "raw_ai_only": {
+        "n": 59,
+        "note": "AI outputs that passed verification; arm B fallbacks are not credited to the AI",
+        "action_mix": {
+          "request_local_store_investigation": 6,
+          "investigate_availability": 13,
+          "review_upward_adjustment": 10,
+          "request_additional_information": 8,
+          "review_downward_adjustment": 5,
+          "monitor_next_period": 16,
+          "review_regional_demand_assumptions": 1
+        },
+        "adjustment_review_share": 0.2542372881355932,
+        "escalation_share": 0.0,
+        "abstain_or_monitor_share": 0.4067796610169492,
+        "mean_intervention_regret_uncensored": -0.0748076923076923
+      },
+      "model_switched_cases": 0,
+      "served_models": {
+        "claude-haiku-5-5": 60
+      },
+      "required_evidence_retrieval": "n/a (fixed package)",
+      "counter_evidence_identification_vs_B_checks": 1.0,
+      "counter_evidence_identification_raw_ai": 1.0,
+      "decision_metrics_scope": "counter_evidence_identification_vs_B_checks, action_mix, shares and regret below are AFTER FALLBACK (arm B fallback cards included); raw AI performance is in raw_ai_only",
+      "action_mix": {
+        "request_local_store_investigation": 6,
+        "investigate_availability": 13,
+        "review_upward_adjustment": 10,
+        "request_additional_information": 8,
+        "review_downward_adjustment": 5,
+        "monitor_next_period": 16,
+        "retain_pending_evidence": 1,
+        "review_regional_demand_assumptions": 1
+      },
+      "adjustment_review_share": 0.25,
+      "escalation_share": 0.0,
+      "abstain_or_monitor_share": 0.4166666666666667,
+      "mean_intervention_regret_uncensored": -0.07293750000000002,
+      "paired_regret_minus_B": {
+        "n": 40,
+        "mean": -0.07293750000000002,
+        "ci95": [
+          -0.4076656249999999,
+          0.2626687499999998
+        ]
+      },
+      "automated_acceptance_checks": {
+        "mean_cost_le_cap": true,
+        "p95_latency_le_cap": true,
+        "human_assessed_parts": "PENDING HUMAN REVIEW"
+      }
+    },
+    "D": {
+      "n": 60,
+      "routed_to_D": null,
+      "funnel": {
+        "raw_outputs": 60,
+        "status": {
+          "submitted": 60
+        },
+        "verification": {
+          "accepted": 46,
+          "rejected": 14
+        },
+        "failure_kinds": {
+          "metric_incompatible_with_finding": 12,
+          "fabricated_evidence_id": 2,
+          "abstention_inconsistent": 1
+        },
+        "fallback_to_B": 14,
+        "accepted_share_of_submitted": 0.7666666666666667,
+        "ai_success_share_of_attempted": 0.7666666666666667,
+        "rejected_share_of_attempted": 0.23333333333333334,
+        "repaired_share_of_attempted": 0.0,
+        "fallback_share_of_attempted": 0.23333333333333334,
+        "identity_failures_caught": 0,
+        "fabricated_ids_caught": 2,
+        "value_mismatches_caught": 0,
+        "accepted_outputs_with_identity_or_value_failures": 0,
+        "accepted_share_of_raw_outputs": 0.7666666666666667,
+        "technical_fix_condition_met": true,
+        "wrong_claims_surviving_verification": "PENDING HUMAN REVIEW"
+      },
+      "cost_usd": {
+        "total": 0.26215416999999996,
+        "mean_per_case": 0.004369236166666667,
+        "p95_per_case": 0.005223645,
+        "max_per_case": 0.00565355
+      },
+      "latency_s": {
+        "mean": 14.555861826737722,
+        "median": 14.797125577926636,
+        "p95": 17.685150957107542,
+        "max": 18.37529492378235
+      },
+      "tokens": {
+        "input_total": 2744115,
+        "output_total": 194273,
+        "input_mean": 45735.25,
+        "output_mean": 3237.883333333333
+      },
+      "tool_calls_per_investigation": {
+        "mean": 9.416666666666666,
+        "median": 9.5,
+        "max": 11
+      },
+      "raw_ai_only": {
+        "n": 46,
+        "note": "AI outputs that passed verification; arm B fallbacks are not credited to the AI",
+        "action_mix": {
+          "monitor_next_period": 20,
+          "investigate_availability": 11,
+          "review_promotional_assumptions": 3,
+          "review_upward_adjustment": 7,
+          "request_additional_information": 3,
+          "review_downward_adjustment": 2
+        },
+        "adjustment_review_share": 0.1956521739130435,
+        "escalation_share": 0.0,
+        "abstain_or_monitor_share": 0.5,
+        "mean_intervention_regret_uncensored": -0.09844827586206893
+      },
+      "model_switched_cases": 0,
+      "served_models": {
+        "claude-haiku-5-5": 247
+      },
+      "required_evidence_retrieval": 1.0,
+      "counter_evidence_identification_vs_B_checks": 1.0,
+      "counter_evidence_identification_raw_ai": 1.0,
+      "decision_metrics_scope": "counter_evidence_identification_vs_B_checks, action_mix, shares and regret below are AFTER FALLBACK (arm B fallback cards included); raw AI performance is in raw_ai_only",
+      "action_mix": {
+        "monitor_next_period": 24,
+        "review_regional_demand_assumptions": 2,
+        "investigate_availability": 13,
+        "review_promotional_assumptions": 5,
+        "request_additional_information": 4,
+        "review_upward_adjustment": 7,
+        "request_local_store_investigation": 2,
+        "retain_pending_evidence": 1,
+        "review_downward_adjustment": 2
+      },
+      "adjustment_review_share": 0.15,
+      "escalation_share": 0.0,
+      "abstain_or_monitor_share": 0.48333333333333334,
+      "mean_intervention_regret_uncensored": -0.07137499999999998,
+      "paired_regret_minus_B": {
+        "n": 40,
+        "mean": -0.07137499999999998,
+        "ci95": [
+          -0.23551875000000003,
+          0.06250000000000001
+        ]
+      },
+      "automated_acceptance_checks": {
+        "mean_cost_le_cap": true,
+        "p95_latency_le_cap": true,
+        "human_assessed_parts": "PENDING HUMAN REVIEW"
+      }
+    },
+    "R": {
+      "n": 60,
+      "routed_to_D": 52,
+      "funnel": {
+        "raw_outputs": 52,
+        "status": {
+          "submitted": 52
+        },
+        "verification": {
+          "accepted": 41,
+          "rejected": 11
+        },
+        "failure_kinds": {
+          "metric_incompatible_with_finding": 11,
+          "fabricated_evidence_id": 1
+        },
+        "fallback_to_B": 11,
+        "accepted_share_of_submitted": 0.7884615384615384,
+        "ai_success_share_of_attempted": 0.7884615384615384,
+        "rejected_share_of_attempted": 0.21153846153846154,
+        "repaired_share_of_attempted": 0.0,
+        "fallback_share_of_attempted": 0.21153846153846154,
+        "identity_failures_caught": 0,
+        "fabricated_ids_caught": 1,
+        "value_mismatches_caught": 0,
+        "accepted_outputs_with_identity_or_value_failures": 0,
+        "accepted_share_of_raw_outputs": 0.7884615384615384,
+        "technical_fix_condition_met": true,
+        "wrong_claims_surviving_verification": "PENDING HUMAN REVIEW"
+      },
+      "cost_usd": {
+        "total": 0.22681734000000003,
+        "mean_per_case": 0.0037802890000000005,
+        "p95_per_case": 0.005223645,
+        "max_per_case": 0.00565355
+      },
+      "latency_s": {
+        "mean": 12.643343472480774,
+        "median": 14.321655988693237,
+        "p95": 17.685150957107542,
+        "max": 18.37529492378235
+      },
+      "tokens": {
+        "input_total": 2372963,
+        "output_total": 168599,
+        "input_mean": 45633.903846153844,
+        "output_mean": 3242.2884615384614
+      },
+      "tool_calls_per_investigation": {
+        "mean": 9.384615384615385,
+        "median": 9.0,
+        "max": 11
+      },
+      "raw_ai_only": {
+        "n": 41,
+        "note": "AI outputs that passed verification; arm B fallbacks are not credited to the AI",
+        "action_mix": {
+          "monitor_next_period": 17,
+          "investigate_availability": 10,
+          "review_promotional_assumptions": 2,
+          "review_upward_adjustment": 7,
+          "request_additional_information": 3,
+          "review_downward_adjustment": 2
+        },
+        "adjustment_review_share": 0.21951219512195122,
+        "escalation_share": 0.0,
+        "abstain_or_monitor_share": 0.4878048780487805,
+        "mean_intervention_regret_uncensored": -0.11419999999999997
+      },
+      "model_switched_cases": 0,
+      "served_models": {
+        "claude-haiku-5-5": 214
+      },
+      "required_evidence_retrieval": 1.0,
+      "counter_evidence_identification_vs_B_checks": 1.0,
+      "counter_evidence_identification_raw_ai": 1.0,
+      "decision_metrics_scope": "counter_evidence_identification_vs_B_checks, action_mix, shares and regret below are AFTER FALLBACK (arm B fallback cards included); raw AI performance is in raw_ai_only",
+      "action_mix": {
+        "monitor_next_period": 21,
+        "review_regional_demand_assumptions": 2,
+        "investigate_availability": 14,
+        "review_promotional_assumptions": 6,
+        "request_additional_information": 4,
+        "review_upward_adjustment": 7,
+        "request_local_store_investigation": 3,
+        "retain_pending_evidence": 1,
+        "review_downward_adjustment": 2
+      },
+      "adjustment_review_share": 0.15,
+      "escalation_share": 0.0,
+      "abstain_or_monitor_share": 0.43333333333333335,
+      "mean_intervention_regret_uncensored": -0.07137499999999998,
+      "paired_regret_minus_B": {
+        "n": 40,
+        "mean": -0.07137499999999998,
+        "ci95": [
+          -0.23551875000000003,
+          0.06250000000000001
+        ]
+      },
+      "automated_acceptance_checks": {
+        "mean_cost_le_cap": true,
+        "p95_latency_le_cap": true,
+        "human_assessed_parts": "PENDING HUMAN REVIEW"
+      }
+    }
+  },
+  "agreement_C_D_action": {
+    "share": 0.55,
+    "note": "agreement is not accuracy"
+  }
+}

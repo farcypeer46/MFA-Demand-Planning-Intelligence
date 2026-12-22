@@ -1,0 +1,13 @@
+step,from,to,fva_wape_pts
+statistical champion vs seasonal naive,snaive,champion,18.22353248969639
+"+ retailer promo calendar (structured feed, no AI)",champion,champion_calendar,-0.00027260996067202115
+"+ account-team emails read by the AI, reconciled with the calendar",champion_calendar,champion_signal,-0.0006638780112006026
++ signals (all verified promo sources),champion,champion_signal,-0.0009364879718726238
+"+ signals, ML-learned uplift (rejected, A25; for comparison)",champion,champion_signal_ml,-0.024812914952498932
+champion_signal vs naive,naive,champion_signal,5.59246595004711
+champion_signal vs snaive,snaive,champion_signal,18.22259600172452
+champion_signal vs ma8,ma8,champion_signal,2.436358387140025
+champion_signal vs ets,ets,champion_signal,1.5243209926355528
+champion_signal vs croston,croston,champion_signal,1.8767061709877353
+champion_signal vs tsb,tsb,champion_signal,2.345219712254898
+champion_signal vs planner_proxy,planner_proxy,champion_signal,18.493060318512732

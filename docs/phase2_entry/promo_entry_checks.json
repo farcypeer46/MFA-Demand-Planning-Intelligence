@@ -1,0 +1,480 @@
+{
+  "view_settings": {
+    "as_of_week_idx": 264,
+    "synthetic_advance_info": false
+  },
+  "reconciliation": {
+    "as_of_week_idx": 264,
+    "total_records": 2205,
+    "categories": {
+      "A_known_from_after_as_of": 67,
+      "B_known_but_source_outcome_after_as_of": 91,
+      "C_visible": 2047
+    },
+    "categories_sum_equals_total": true,
+    "by_category_and_source": {
+      "A_known_from_after_as_of": {
+        "email:cycle": 43,
+        "reconcile:cycle": 9,
+        "retailer_feed": 15
+      },
+      "B_known_but_source_outcome_after_as_of": {
+        "email:cycle": 12,
+        "email:dev": 13,
+        "reconcile:cycle": 1,
+        "reconcile:dev": 4,
+        "retailer_feed": 61
+      },
+      "C_visible": {
+        "email:dev": 155,
+        "reconcile:dev": 13,
+        "retailer_feed": 1879
+      }
+    },
+    "A_detail": {
+      "also_source_outcome_after_as_of": 67,
+      "known_from_idx_range": [
+        265,
+        269
+      ],
+      "by_action": {
+        "new": 47,
+        "cancel": 15,
+        "revise": 5
+      }
+    },
+    "v_promo_rows_in_db": 2047,
+    "C_visible_equals_v_promo": true
+  },
+  "behaviour": {
+    "record_id_unique": true,
+    "known_from_date_present": 2205,
+    "known_from_date_week_equals_known_from_idx": 2205,
+    "known_from_date_week_mismatch": 0,
+    "source_outcome_equals_end_plus_return_weeks": 2205,
+    "dev_cutoff_ok_consistent": 2205,
+    "end_before_start": 0,
+    "known_after_start_of_promo": 0,
+    "known_after_start_by_source": {},
+    "revision_rank_matches_revision_order": true,
+    "groups_with_more_than_one_record": 107,
+    "cancels": 45,
+    "cancels_with_an_earlier_or_same_key_record": 45,
+    "revise_or_cancel_known_before_original_new": 0,
+    "revise_or_cancel_without_any_new_for_key": 0
+  },
+  "dev_backtest_input": {
+    "records_after_dev_cutoff_filter": 2047,
+    "records_removed_by_dev_cutoff": 158,
+    "build_known_equals_independent_brute_force": true,
+    "promo_cells_known": 3106
+  },
+  "per_origin_availability": {
+    "origins": 48,
+    "dev_origins": 32,
+    "dev_records_used_total": 1163,
+    "dev_records_with_source_outcome_after_origin": 1163,
+    "dev_share_after_origin": 1.0,
+    "dev_origins_with_any_after_origin": 30,
+    "per_origin": [
+      {
+        "origin_pos": 215,
+        "window": "warmup",
+        "records_used_in_horizon": 60,
+        "source_outcome_after_origin": 60,
+        "calendar_used": 54,
+        "email_used": 6
+      },
+      {
+        "origin_pos": 216,
+        "window": "warmup",
+        "records_used_in_horizon": 56,
+        "source_outcome_after_origin": 56,
+        "calendar_used": 49,
+        "email_used": 7
+      },
+      {
+        "origin_pos": 217,
+        "window": "warmup",
+        "records_used_in_horizon": 53,
+        "source_outcome_after_origin": 53,
+        "calendar_used": 41,
+        "email_used": 12
+      },
+      {
+        "origin_pos": 218,
+        "window": "warmup",
+        "records_used_in_horizon": 51,
+        "source_outcome_after_origin": 51,
+        "calendar_used": 39,
+        "email_used": 12
+      },
+      {
+        "origin_pos": 219,
+        "window": "warmup",
+        "records_used_in_horizon": 47,
+        "source_outcome_after_origin": 47,
+        "calendar_used": 37,
+        "email_used": 10
+      },
+      {
+        "origin_pos": 220,
+        "window": "warmup",
+        "records_used_in_horizon": 47,
+        "source_outcome_after_origin": 47,
+        "calendar_used": 39,
+        "email_used": 8
+      },
+      {
+        "origin_pos": 221,
+        "window": "warmup",
+        "records_used_in_horizon": 44,
+        "source_outcome_after_origin": 44,
+        "calendar_used": 36,
+        "email_used": 8
+      },
+      {
+        "origin_pos": 222,
+        "window": "warmup",
+        "records_used_in_horizon": 43,
+        "source_outcome_after_origin": 43,
+        "calendar_used": 36,
+        "email_used": 7
+      },
+      {
+        "origin_pos": 223,
+        "window": "warmup",
+        "records_used_in_horizon": 45,
+        "source_outcome_after_origin": 45,
+        "calendar_used": 36,
+        "email_used": 9
+      },
+      {
+        "origin_pos": 224,
+        "window": "warmup",
+        "records_used_in_horizon": 43,
+        "source_outcome_after_origin": 43,
+        "calendar_used": 34,
+        "email_used": 9
+      },
+      {
+        "origin_pos": 225,
+        "window": "warmup",
+        "records_used_in_horizon": 43,
+        "source_outcome_after_origin": 43,
+        "calendar_used": 33,
+        "email_used": 10
+      },
+      {
+        "origin_pos": 226,
+        "window": "warmup",
+        "records_used_in_horizon": 40,
+        "source_outcome_after_origin": 40,
+        "calendar_used": 34,
+        "email_used": 6
+      },
+      {
+        "origin_pos": 227,
+        "window": "warmup",
+        "records_used_in_horizon": 41,
+        "source_outcome_after_origin": 41,
+        "calendar_used": 35,
+        "email_used": 6
+      },
+      {
+        "origin_pos": 228,
+        "window": "warmup",
+        "records_used_in_horizon": 40,
+        "source_outcome_after_origin": 40,
+        "calendar_used": 33,
+        "email_used": 7
+      },
+      {
+        "origin_pos": 229,
+        "window": "warmup",
+        "records_used_in_horizon": 37,
+        "source_outcome_after_origin": 37,
+        "calendar_used": 31,
+        "email_used": 6
+      },
+      {
+        "origin_pos": 230,
+        "window": "warmup",
+        "records_used_in_horizon": 47,
+        "source_outcome_after_origin": 47,
+        "calendar_used": 39,
+        "email_used": 8
+      },
+      {
+        "origin_pos": 231,
+        "window": "dev",
+        "records_used_in_horizon": 48,
+        "source_outcome_after_origin": 48,
+        "calendar_used": 37,
+        "email_used": 11
+      },
+      {
+        "origin_pos": 232,
+        "window": "dev",
+        "records_used_in_horizon": 54,
+        "source_outcome_after_origin": 54,
+        "calendar_used": 42,
+        "email_used": 12
+      },
+      {
+        "origin_pos": 233,
+        "window": "dev",
+        "records_used_in_horizon": 53,
+        "source_outcome_after_origin": 53,
+        "calendar_used": 39,
+        "email_used": 14
+      },
+      {
+        "origin_pos": 234,
+        "window": "dev",
+        "records_used_in_horizon": 58,
+        "source_outcome_after_origin": 58,
+        "calendar_used": 41,
+        "email_used": 17
+      },
+      {
+        "origin_pos": 235,
+        "window": "dev",
+        "records_used_in_horizon": 55,
+        "source_outcome_after_origin": 55,
+        "calendar_used": 42,
+        "email_used": 13
+      },
+      {
+        "origin_pos": 236,
+        "window": "dev",
+        "records_used_in_horizon": 55,
+        "source_outcome_after_origin": 55,
+        "calendar_used": 48,
+        "email_used": 7
+      },
+      {
+        "origin_pos": 237,
+        "window": "dev",
+        "records_used_in_horizon": 54,
+        "source_outcome_after_origin": 54,
+        "calendar_used": 46,
+        "email_used": 8
+      },
+      {
+        "origin_pos": 238,
+        "window": "dev",
+        "records_used_in_horizon": 47,
+        "source_outcome_after_origin": 47,
+        "calendar_used": 38,
+        "email_used": 9
+      },
+      {
+        "origin_pos": 239,
+        "window": "dev",
+        "records_used_in_horizon": 45,
+        "source_outcome_after_origin": 45,
+        "calendar_used": 37,
+        "email_used": 8
+      },
+      {
+        "origin_pos": 240,
+        "window": "dev",
+        "records_used_in_horizon": 42,
+        "source_outcome_after_origin": 42,
+        "calendar_used": 34,
+        "email_used": 8
+      },
+      {
+        "origin_pos": 241,
+        "window": "dev",
+        "records_used_in_horizon": 42,
+        "source_outcome_after_origin": 42,
+        "calendar_used": 39,
+        "email_used": 3
+      },
+      {
+        "origin_pos": 242,
+        "window": "dev",
+        "records_used_in_horizon": 34,
+        "source_outcome_after_origin": 34,
+        "calendar_used": 28,
+        "email_used": 6
+      },
+      {
+        "origin_pos": 243,
+        "window": "dev",
+        "records_used_in_horizon": 39,
+        "source_outcome_after_origin": 39,
+        "calendar_used": 34,
+        "email_used": 5
+      },
+      {
+        "origin_pos": 244,
+        "window": "dev",
+        "records_used_in_horizon": 34,
+        "source_outcome_after_origin": 34,
+        "calendar_used": 27,
+        "email_used": 7
+      },
+      {
+        "origin_pos": 245,
+        "window": "dev",
+        "records_used_in_horizon": 37,
+        "source_outcome_after_origin": 37,
+        "calendar_used": 31,
+        "email_used": 6
+      },
+      {
+        "origin_pos": 246,
+        "window": "dev",
+        "records_used_in_horizon": 42,
+        "source_outcome_after_origin": 42,
+        "calendar_used": 34,
+        "email_used": 8
+      },
+      {
+        "origin_pos": 247,
+        "window": "dev",
+        "records_used_in_horizon": 41,
+        "source_outcome_after_origin": 41,
+        "calendar_used": 35,
+        "email_used": 6
+      },
+      {
+        "origin_pos": 248,
+        "window": "dev",
+        "records_used_in_horizon": 41,
+        "source_outcome_after_origin": 41,
+        "calendar_used": 34,
+        "email_used": 7
+      },
+      {
+        "origin_pos": 249,
+        "window": "dev",
+        "records_used_in_horizon": 43,
+        "source_outcome_after_origin": 43,
+        "calendar_used": 32,
+        "email_used": 11
+      },
+      {
+        "origin_pos": 250,
+        "window": "dev",
+        "records_used_in_horizon": 43,
+        "source_outcome_after_origin": 43,
+        "calendar_used": 32,
+        "email_used": 11
+      },
+      {
+        "origin_pos": 251,
+        "window": "dev",
+        "records_used_in_horizon": 38,
+        "source_outcome_after_origin": 38,
+        "calendar_used": 33,
+        "email_used": 5
+      },
+      {
+        "origin_pos": 252,
+        "window": "dev",
+        "records_used_in_horizon": 42,
+        "source_outcome_after_origin": 42,
+        "calendar_used": 37,
+        "email_used": 5
+      },
+      {
+        "origin_pos": 253,
+        "window": "dev",
+        "records_used_in_horizon": 35,
+        "source_outcome_after_origin": 35,
+        "calendar_used": 27,
+        "email_used": 8
+      },
+      {
+        "origin_pos": 254,
+        "window": "dev",
+        "records_used_in_horizon": 35,
+        "source_outcome_after_origin": 35,
+        "calendar_used": 22,
+        "email_used": 13
+      },
+      {
+        "origin_pos": 255,
+        "window": "dev",
+        "records_used_in_horizon": 30,
+        "source_outcome_after_origin": 30,
+        "calendar_used": 19,
+        "email_used": 11
+      },
+      {
+        "origin_pos": 256,
+        "window": "dev",
+        "records_used_in_horizon": 26,
+        "source_outcome_after_origin": 26,
+        "calendar_used": 16,
+        "email_used": 10
+      },
+      {
+        "origin_pos": 257,
+        "window": "dev",
+        "records_used_in_horizon": 21,
+        "source_outcome_after_origin": 21,
+        "calendar_used": 13,
+        "email_used": 8
+      },
+      {
+        "origin_pos": 258,
+        "window": "dev",
+        "records_used_in_horizon": 12,
+        "source_outcome_after_origin": 12,
+        "calendar_used": 6,
+        "email_used": 6
+      },
+      {
+        "origin_pos": 259,
+        "window": "dev",
+        "records_used_in_horizon": 12,
+        "source_outcome_after_origin": 12,
+        "calendar_used": 3,
+        "email_used": 9
+      },
+      {
+        "origin_pos": 260,
+        "window": "dev",
+        "records_used_in_horizon": 5,
+        "source_outcome_after_origin": 5,
+        "calendar_used": 1,
+        "email_used": 4
+      },
+      {
+        "origin_pos": 261,
+        "window": "dev",
+        "records_used_in_horizon": 0,
+        "source_outcome_after_origin": 0,
+        "calendar_used": 0,
+        "email_used": 0
+      },
+      {
+        "origin_pos": 262,
+        "window": "dev",
+        "records_used_in_horizon": 0,
+        "source_outcome_after_origin": 0,
+        "calendar_used": 0,
+        "email_used": 0
+      }
+    ]
+  },
+  "consumers_of_signal_records": [
+    "planner_proxy baseline (k_promo: flat promo uplift in known promo weeks)",
+    "lgbm_signal (known promo flag and price ratio as features)",
+    "champion_signal / champion_signal_ml / champion_calendar (signal lift variants)"
+  ],
+  "not_consumers": [
+    "naive",
+    "snaive",
+    "ma8",
+    "ets",
+    "croston",
+    "tsb",
+    "lgbm (statistical_known only)"
+  ]
+}

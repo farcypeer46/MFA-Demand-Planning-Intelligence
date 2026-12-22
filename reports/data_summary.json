@@ -1,0 +1,50 @@
+{
+  "run_id": "data-20261221T031221210849Z-3f892c",
+  "series": 4836,
+  "weeks": 277,
+  "hygiene_issues": {
+    "price_outlier": 79
+  },
+  "availability_runs": 160064,
+  "detector_method": "poisson",
+  "suspected_stockout_store_days_latest": 1505232.0,
+  "extended_zero_store_days_latest": 3553506.0,
+  "imputed_units_latest": 871580.1643766102,
+  "imputed_units_share_latest": 0.04156625382320044,
+  "price_episodes_by_status": {
+    "confirmed_temporary": 3009,
+    "markdown_proxy": 1961,
+    "ongoing": 51
+  },
+  "closures": {
+    "historical_runs_with_closed_day": 5338,
+    "historical_units_imputed_on_closed_days": 3636.993917373715,
+    "historical_units_imputed_across_runs_with_closed_day": 50767.37143939679,
+    "historical_runs_with_unknown_day": 106,
+    "historical_units_imputed_on_unknown_days": 63.678571428571445,
+    "historical_units_imputed_across_runs_with_unknown_day": 827.8928571428569,
+    "historical_runs_with_closed_or_unknown_day": 5444,
+    "historical_units_imputed_on_closed_or_unknown_days": 3700.672488802288,
+    "historical_units_imputed_across_runs_with_closed_or_unknown_day": 51595.26429653967,
+    "closed_or_unknown_store_days": 83824.0,
+    "observed_units_on_closed_or_unknown_days": 39.0,
+    "historical_runs": 112023.0,
+    "historical_imputed_units": 1121661.1494838144
+  },
+  "reconciliation_ok": true,
+  "reconciliation_totals": {
+    "items": 1612,
+    "item_stores": 16120,
+    "series_item_state": 4836,
+    "weeks": 277,
+    "item_state_week_rows": 1339572,
+    "units_complete_weeks": 20968456.0,
+    "units_all_days": 21004746.0,
+    "units_excluded_partial_weeks": 36290.0,
+    "partial_weeks": 1,
+    "partial_week_days": 2,
+    "revenue_usd": 80284292.98,
+    "units_without_price": 0.0
+  },
+  "stale_outputs_marked": 0
+}

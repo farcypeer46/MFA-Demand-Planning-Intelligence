@@ -1,0 +1,32 @@
+[
+ {
+  "class": "C1 stockout-associated decline",
+  "store_id": 781,
+  "product_id": 151,
+  "week": 5
+ },
+ {
+  "class": "C2 persistent decline, healthy availability",
+  "store_id": 704,
+  "product_id": 23,
+  "week": 7
+ },
+ {
+  "class": "C3 localized decline vs peer stores",
+  "store_id": 406,
+  "product_id": 677,
+  "week": 5
+ },
+ {
+  "class": "C5 promotion ended, sales fell",
+  "store_id": 140,
+  "product_id": 345,
+  "week": 9
+ },
+ {
+  "class": "C7 conflicting evidence (ambiguous)",
+  "store_id": 771,
+  "product_id": 860,
+  "week": 9
+ }
+]

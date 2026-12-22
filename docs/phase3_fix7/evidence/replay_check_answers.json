@@ -1,0 +1,2107 @@
+[
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S101-P70-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "revision_period_ambiguous: no week named, and 'The latest forecast already steps up.' vs exception week revision -0.95",
+   "wrong_period_citation: possible_temporary_fluctuation: ev_fce0234e2fab9f (weekly_sales, ends 2024-05-07)"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S101-P70-W08",
+  "arm": "D",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S108-P315-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "wrong_period_citation: possible_temporary_fluctuation: ev_2cc96df9f3a97d (weekly_sales, ends 2024-05-07)"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S108-P315-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S124-P115-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S124-P115-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S132-P489-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S132-P489-W07",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S135-P136-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S135-P136-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S144-P250-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "revision_period_ambiguous: no week named, and 'the latest forecast is already revised slightly upward.' vs exception week revision -0.31"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S144-P250-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S145-P556-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "fluctuation_with_persistent_bias: a temporary fluctuation is not a persistent miss",
+   "wrong_period_citation: persistent_forecast_bias: ev_d8966eae6609c2 (forecast_revision_pct, ends 2024-06-11)",
+   "wrong_period_citation: possible_temporary_fluctuation: ev_e0e3dbbbda8a01 (weekly_sales, ends 2024-05-14)",
+   "wrong_period_citation: possible_temporary_fluctuation: ev_e93c13dae7d3bd (activity_share, ends 2024-05-14)"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S145-P556-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S166-P166-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S166-P166-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S171-P666-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "repaired",
+  "verifier_2_3": "repaired",
+  "verifier_2_4": "repaired",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S171-P666-W07",
+  "arm": "D",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S172-P41-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S172-P41-W07",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S181-P99-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "wrong_period_citation: promotion_associated_movement: ev_ad4b2b2e5e385a (discount_depth_mean, ends 2024-04-23)"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S181-P99-W07",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S22-P541-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S22-P541-W07",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S263-P201-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S263-P201-W07",
+  "arm": "D",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S305-P797-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [
+   "revision_direction_contradiction: 'the forecast already moved toward the latest level.' but the next week revision is away_from_sales"
+  ],
+  "new_failures": [
+   "revision_period_ambiguous: no week named, and 'the forecast already moved toward the latest level.' but the next week revision is away_from_sales",
+   "wrong_period_citation: possible_sales_censoring: ev_e54976df1c32a3 (oos_share, ends 2024-04-09)",
+   "wrong_period_citation: possible_temporary_fluctuation: ev_d3f752dce0bd34 (weekly_sales, ends 2024-05-07)",
+   "wrong_period_citation: possible_temporary_fluctuation: ev_eb70d58eb41400 (weekly_sales, ends 2024-04-30)"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S305-P797-W07",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S330-P580-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "wrong_period_citation: possible_temporary_fluctuation: ev_8644b87f284b07 (weekly_sales, ends 2024-05-07)"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S330-P580-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "wrong_period_citation: possible_temporary_fluctuation: ev_ba21db8a2ae021 (weekly_sales, ends 2024-05-28)"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S333-P835-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "revision_period_ambiguous: no week named, and 'The latest forecast already moved slightly upward' vs exception week revision -0.07"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S333-P835-W07",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "revision_direction_contradiction: 'the forecast was not revised.' vs exception week revision -0.07"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S336-P118-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "wrong_period_citation: persistent_forecast_bias: ev_9722b302b0b9a5 (forecast_error, ends 2024-05-07)"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S336-P118-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S340-P631-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "revision_period_ambiguous: no week named, and 'the latest forecast already moved up.' vs exception week revision -0.04",
+   "wrong_period_citation: possible_temporary_fluctuation: ev_9143d2724bea25 (weekly_sales, ends 2024-05-21)"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S340-P631-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "wrong_period_citation: possible_temporary_fluctuation: ev_bf79afd8e132f5 (weekly_sales, ends 2024-05-28)"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S344-P694-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "revision_period_ambiguous: no week named, and 'the latest forecast already moved down slightly.' vs exception week revision +0.85",
+   "wrong_period_citation: availability_deterioration: ev_4f86a793d92a7d (oos_share, ends 2024-04-16)",
+   "wrong_period_citation: possible_temporary_fluctuation: ev_8a51fd41b65a3c (weekly_sales, ends 2024-05-28)"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S344-P694-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "wrong_period_citation: possible_temporary_fluctuation: ev_8a51fd41b65a3c (weekly_sales, ends 2024-05-28)"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S364-P200-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "revision_period_ambiguous: no week named, and 'The latest forecast was trimmed only slightly' vs exception week revision +0.28"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S364-P200-W08",
+  "arm": "D",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S365-P122-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S365-P122-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S367-P300-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "revision_period_ambiguous: no week named, and 'the latest forecast has only trimmed slightly.' vs exception week revision +0.60"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S367-P300-W07",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S391-P132-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "revision_period_ambiguous: no week named, and 'The latest forecast already moved upward' vs exception week revision -0.17",
+   "wrong_period_citation: possible_temporary_fluctuation: ev_b774264f07b88a (weekly_sales, ends 2024-05-28)"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S391-P132-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S42-P309-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "revision_period_ambiguous: no week named, and 'The latest forecast already moved down' vs exception week revision +0.23"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S42-P309-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S431-P17-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "revision_period_ambiguous: no week named, and 'The latest forecast already moved down partly' vs exception week revision +0.05"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S431-P17-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S432-P119-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S432-P119-W07",
+  "arm": "D",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S436-P127-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "wrong_period_citation: persistent_forecast_bias: ev_ed7bb6eddfc046 (forecast_error, ends 2024-05-07)"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S436-P127-W08",
+  "arm": "D",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "fluctuation_with_persistent_bias: a temporary fluctuation is not a persistent miss"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S475-P11-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S475-P11-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S490-P510-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S490-P510-W07",
+  "arm": "D",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S50-P802-W08",
+  "arm": "C",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "revision_period_ambiguous: no week named, and 'the latest forecast already moved down.' vs exception week revision +0.07"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S50-P802-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S501-P768-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "revision_period_ambiguous: no week named, and 'the latest forecast already steps down.' vs exception week revision +0.28",
+   "wrong_period_citation: possible_temporary_fluctuation: ev_2964671659b521 (weekly_sales, ends 2024-05-14)",
+   "wrong_period_citation: possible_temporary_fluctuation: ev_2c7df069295fd0 (weekly_sales, ends 2024-05-21)",
+   "wrong_period_citation: possible_temporary_fluctuation: ev_7a3b027528b5e4 (weekly_sales, ends 2024-04-23)"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S501-P768-W07",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S505-P768-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S505-P768-W07",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S508-P473-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S508-P473-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S515-P343-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "revision_period_ambiguous: no week named, and 'The current forecast already rose toward recent sales.' vs exception week revision -1.68"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S515-P343-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S53-P467-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S53-P467-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S538-P190-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "revision_period_ambiguous: no week named, and 'The latest forecast already moved down modestly' vs exception week revision +0.38"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S538-P190-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "wrong_period_citation: possible_temporary_fluctuation: ev_e97e4ac8df47b0 (weekly_sales, ends 2024-05-28)"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S544-P670-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S544-P670-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S55-P379-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "wrong_period_citation: persistent_forecast_bias: ev_cef4d10e9f112d (forecast_pct_error, ends 2024-05-07)"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S55-P379-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "wrong_period_citation: persistent_forecast_bias: ev_6caa4a23d97d53 (weekly_sales, ends 2024-04-16)"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S551-P21-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S551-P21-W07",
+  "arm": "D",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S554-P129-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S554-P129-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S556-P6-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S556-P6-W07",
+  "arm": "D",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S609-P600-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "wrong_period_citation: availability_deterioration: ev_4d2d80f32e3eef (oos_share, ends 2024-04-23)",
+   "wrong_period_citation: persistent_forecast_bias: ev_31f5deb2fda601 (forecast_error, ends 2024-05-07)"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S609-P600-W08",
+  "arm": "D",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S62-P635-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "wrong_period_citation: localized_movement: ev_2567c5a94f330d (weekly_sales, ends 2024-05-28)",
+   "wrong_period_citation: localized_movement: ev_e7969e2816cf11 (weekly_sales, ends 2024-05-21)"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S62-P635-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S624-P244-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S624-P244-W08",
+  "arm": "D",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "wrong_period_citation: availability_deterioration: ev_1ff1585484d093 (oos_share, ends 2024-04-16)",
+   "wrong_period_citation: localized_movement: ev_1e3bcdbedd2802 (weekly_sales, ends 2024-05-28)"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S632-P468-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S632-P468-W07",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S647-P118-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S647-P118-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "wrong_period_citation: promotion_associated_movement: ev_b2cc88507907d2 (activity_share, ends 2024-04-16)"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S672-P129-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S672-P129-W07",
+  "arm": "D",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S68-P76-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S68-P76-W07",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "fluctuation_with_persistent_bias: a temporary fluctuation is not a persistent miss"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S681-P796-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S681-P796-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S722-P858-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "revision_period_ambiguous: no week named, and 'The latest forecast already steps down' vs exception week revision +0.05"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S722-P858-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "fluctuation_with_persistent_bias: a temporary fluctuation is not a persistent miss"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S729-P188-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S729-P188-W07",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S743-P386-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_inconsistent: investigate_availability; competing explanations: availability_deterioration, localized_movement"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S743-P386-W08",
+  "arm": "D",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_inconsistent: investigate_availability; competing explanations: availability_deterioration, localized_movement"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S753-P92-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_inconsistent: investigate_availability; competing explanations: availability_deterioration, localized_movement",
+   "wrong_period_citation: persistent_forecast_bias: ev_eacf7370921805 (forecast_revision_pct, ends 2024-06-04)"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S753-P92-W07",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_inconsistent: investigate_availability; competing explanations: availability_deterioration, localized_movement"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S760-P731-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S760-P731-W07",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S763-P398-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S763-P398-W07",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S812-P740-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S812-P740-W07",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S825-P531-W07",
+  "arm": "C",
+  "recorded": "repaired",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S825-P531-W07",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S9-P525-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S9-P525-W08",
+  "arm": "D",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S90-P845-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "revision_period_ambiguous: no week named, and 'The forecast was only partly revised up.' vs exception week revision +0.00"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S90-P845-W07",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S96-P200-W08",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_inconsistent: investigate_availability; competing explanations: availability_deterioration, promotion_associated_movement"
+  ]
+ },
+ {
+  "experiment": "fix1",
+  "case_id": "FRN-S96-P200-W08",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_inconsistent: investigate_availability; competing explanations: availability_deterioration, promotion_associated_movement"
+  ]
+ },
+ {
+  "experiment": "fix1-pilot1",
+  "case_id": "FRN-S140-P345-W09",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1-pilot1",
+  "case_id": "FRN-S140-P345-W09",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1-pilot1",
+  "case_id": "FRN-S406-P677-W05",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1-pilot1",
+  "case_id": "FRN-S406-P677-W05",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1-pilot1",
+  "case_id": "FRN-S704-P23-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1-pilot1",
+  "case_id": "FRN-S704-P23-W07",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1-pilot1",
+  "case_id": "FRN-S771-P860-W09",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1-pilot1",
+  "case_id": "FRN-S771-P860-W09",
+  "arm": "D",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1-pilot1",
+  "case_id": "FRN-S781-P151-W05",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix1-pilot1",
+  "case_id": "FRN-S781-P151-W05",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix2-pilot1",
+  "case_id": "FRN-S140-P345-W09",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_without_actionable_information: no missing information named"
+  ]
+ },
+ {
+  "experiment": "fix2-pilot1",
+  "case_id": "FRN-S140-P345-W09",
+  "arm": "D",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix2-pilot1",
+  "case_id": "FRN-S406-P677-W05",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix2-pilot1",
+  "case_id": "FRN-S704-P23-W07",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix2-pilot1",
+  "case_id": "FRN-S771-P860-W09",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_without_actionable_information: no missing information named"
+  ]
+ },
+ {
+  "experiment": "fix2-pilot1",
+  "case_id": "FRN-S771-P860-W09",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix2-pilot1",
+  "case_id": "FRN-S781-P151-W05",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix3-pilot1",
+  "case_id": "FRN-S140-P345-W09",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix3-pilot1",
+  "case_id": "FRN-S140-P345-W09",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix3-pilot1",
+  "case_id": "FRN-S406-P677-W05",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix3-pilot1",
+  "case_id": "FRN-S406-P677-W05",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_without_actionable_information: no missing information named"
+  ]
+ },
+ {
+  "experiment": "fix3-pilot1",
+  "case_id": "FRN-S704-P23-W07",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix3-pilot1",
+  "case_id": "FRN-S704-P23-W07",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix3-pilot1",
+  "case_id": "FRN-S771-P860-W09",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix3-pilot1",
+  "case_id": "FRN-S771-P860-W09",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix3-pilot1",
+  "case_id": "FRN-S781-P151-W05",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix3-pilot1",
+  "case_id": "FRN-S781-P151-W05",
+  "arm": "D",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix4-pilot1",
+  "case_id": "FRN-S225-P4-W06",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix4-pilot1",
+  "case_id": "FRN-S225-P4-W06",
+  "arm": "D",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix4-pilot1",
+  "case_id": "FRN-S236-P422-W06",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_without_actionable_information: no missing information named"
+  ]
+ },
+ {
+  "experiment": "fix4-pilot1",
+  "case_id": "FRN-S236-P422-W06",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix4-pilot1",
+  "case_id": "FRN-S671-P834-W05",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_inconsistent: investigate_availability; competing explanations: availability_deterioration, localized_movement"
+  ]
+ },
+ {
+  "experiment": "fix4-pilot1",
+  "case_id": "FRN-S671-P834-W05",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_inconsistent: investigate_availability; competing explanations: availability_deterioration, localized_movement"
+  ]
+ },
+ {
+  "experiment": "fix4-pilot1",
+  "case_id": "FRN-S738-P112-W06",
+  "arm": "C",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix4-pilot1",
+  "case_id": "FRN-S738-P112-W06",
+  "arm": "D",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix4-pilot1",
+  "case_id": "FRN-S786-P541-W05",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_without_actionable_information: no missing information named"
+  ]
+ },
+ {
+  "experiment": "fix4-pilot1",
+  "case_id": "FRN-S786-P541-W05",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix4-pilot2",
+  "case_id": "FRN-S409-P789-W05",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_without_actionable_information: no missing information named"
+  ]
+ },
+ {
+  "experiment": "fix4-pilot2",
+  "case_id": "FRN-S409-P789-W05",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_without_actionable_information: no missing information named"
+  ]
+ },
+ {
+  "experiment": "fix4-pilot2",
+  "case_id": "FRN-S428-P441-W06",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_without_actionable_information: no missing information named"
+  ]
+ },
+ {
+  "experiment": "fix4-pilot2",
+  "case_id": "FRN-S428-P441-W06",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_without_actionable_information: no missing information named"
+  ]
+ },
+ {
+  "experiment": "fix4-pilot2",
+  "case_id": "FRN-S667-P441-W06",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "accepted",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix4-pilot2",
+  "case_id": "FRN-S667-P441-W06",
+  "arm": "D",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix4-pilot2",
+  "case_id": "FRN-S787-P310-W04",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_without_actionable_information: no missing information named"
+  ]
+ },
+ {
+  "experiment": "fix4-pilot2",
+  "case_id": "FRN-S787-P310-W04",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_without_actionable_information: no missing information named"
+  ]
+ },
+ {
+  "experiment": "fix4-pilot2",
+  "case_id": "FRN-S87-P704-W06",
+  "arm": "C",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [
+   "revision_direction_contradiction: 'the next-week forecast already moved down toward them.' vs exception week revision +0.20"
+  ],
+  "new_failures": [
+   "abstention_without_actionable_information: no missing information named"
+  ]
+ },
+ {
+  "experiment": "fix4-pilot2",
+  "case_id": "FRN-S87-P704-W06",
+  "arm": "D",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix6-pilot",
+  "case_id": "FRN-S550-P291-W06",
+  "arm": "C",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_without_actionable_information: no missing information named"
+  ]
+ },
+ {
+  "experiment": "fix6-pilot",
+  "case_id": "FRN-S550-P291-W06",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_without_actionable_information: no missing information named"
+  ]
+ },
+ {
+  "experiment": "fix6-pilot",
+  "case_id": "FRN-S557-P374-W06",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_without_actionable_information: no missing information named"
+  ]
+ },
+ {
+  "experiment": "fix6-pilot",
+  "case_id": "FRN-S557-P374-W06",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "wrong_period_citation: possible_temporary_fluctuation: ev_e33fa405284023 (weekly_sales, ends 2024-05-14)"
+  ]
+ },
+ {
+  "experiment": "fix6-pilot",
+  "case_id": "FRN-S709-P456-W04",
+  "arm": "C",
+  "recorded": "rejected",
+  "verifier_2_2": "rejected",
+  "verifier_2_3": "rejected",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [
+   "unsupported_factual_statement: 'The next-week forecast moved slightly toward sales': no exception week revision in evidence"
+  ],
+  "new_failures": []
+ },
+ {
+  "experiment": "fix6-pilot",
+  "case_id": "FRN-S709-P456-W04",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_without_actionable_information: no missing information named"
+  ]
+ },
+ {
+  "experiment": "fix6-pilot",
+  "case_id": "FRN-S733-P559-W06",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_without_actionable_information: no missing information named",
+   "wrong_period_citation: localized_movement: ev_965dfa53bd7fea (weekly_sales, ends 2024-04-16)"
+  ]
+ },
+ {
+  "experiment": "fix6-pilot",
+  "case_id": "FRN-S733-P559-W06",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_without_actionable_information: no missing information named"
+  ]
+ },
+ {
+  "experiment": "fix6-pilot",
+  "case_id": "FRN-S890-P18-W05",
+  "arm": "C",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_without_actionable_information: no missing information named"
+  ]
+ },
+ {
+  "experiment": "fix6-pilot",
+  "case_id": "FRN-S890-P18-W05",
+  "arm": "D",
+  "recorded": "accepted",
+  "verifier_2_2": "accepted",
+  "verifier_2_3": "accepted",
+  "verifier_2_4": "rejected",
+  "no_longer_failing": [],
+  "new_failures": [
+   "abstention_without_actionable_information: no missing information named",
+   "wrong_period_citation: localized_movement: ev_ed7bfd7960d8db (forecast_pct_error, ends 2024-05-07)"
+  ]
+ }
+]

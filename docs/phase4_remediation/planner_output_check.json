@@ -1,0 +1,70 @@
+{
+ "label": "MEASURED on the current development cycles",
+ "A": {
+  "run_id": "cycle-20261222T015322934306Z-c3bbb5",
+  "flagged_checked": 3819,
+  "contradictions": {},
+  "surfaced": 50,
+  "one_way_miss_in_surfaced": 49,
+  "investigations": 32,
+  "investigations_with_stated_conflict": 0,
+  "investigations_shown_as_conclusion": 0,
+  "automatic_changes": {
+   "count": 0,
+   "within_percent_and_dollar_limit": 0,
+   "above_percent_limit_but_under_dollar_floor": 0,
+   "largest_percent": null,
+   "largest_usd": null,
+   "total_usd": 0.0
+  },
+  "routes": [],
+  "suspected_data_errors": {
+   "all": 51,
+   "not_listed": 51
+  }
+ },
+ "B": {
+  "run_id": "cycle-trackB-SYNTHETIC-20261222T015248945509Z-faa0d7",
+  "flagged_checked": 3878,
+  "contradictions": {},
+  "surfaced": 50,
+  "one_way_miss_in_surfaced": 34,
+  "investigations": 0,
+  "investigations_with_stated_conflict": 0,
+  "investigations_shown_as_conclusion": 0,
+  "automatic_changes": {
+   "count": 16,
+   "within_percent_and_dollar_limit": 0,
+   "above_percent_limit_but_under_dollar_floor": 16,
+   "largest_percent": 0.1515,
+   "largest_usd": 15.56,
+   "total_usd": 90.45
+  },
+  "routes": [
+   {
+    "route": "auto_draft",
+    "n": 16,
+    "usd": 90.45
+   },
+   {
+    "route": "held",
+    "n": 13,
+    "usd": 135.46
+   },
+   {
+    "route": "manager",
+    "n": 10,
+    "usd": 402.03
+   },
+   {
+    "route": "planner",
+    "n": 17,
+    "usd": 536.73
+   }
+  ]
+ },
+ "wording": {
+  "texts_checked": 451884,
+  "claims_without_denial": []
+ }
+}

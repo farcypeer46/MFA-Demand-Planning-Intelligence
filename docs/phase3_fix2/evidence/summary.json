@@ -1,0 +1,152 @@
+{
+ "label": "MEASURED offline. Section 3 is a DIAGNOSTIC on recorded answers, not a new AI evaluation.",
+ "versions": {
+  "arms": {
+   "fix1": {
+    "A": "1.0",
+    "B": "1.1"
+   },
+   "fix2": {
+    "A": "1.1",
+    "B": "1.2"
+   }
+  },
+  "verifier": {
+   "fix1": "1.0",
+   "fix2": "2.0"
+  }
+ },
+ "historical_replay": {
+  "recorded_ai_outputs": 130,
+  "same_state_and_evidence": 130,
+  "same_card_text": 130,
+  "deterministic_results_same": "120 of 120"
+ },
+ "deterministic_frn": {
+  "cases": 60,
+  "A": {
+   "states_fix2": {
+    "accepted": 60
+   },
+   "actions_fix1": {
+    "request_additional_information": 3,
+    "monitor_next_period": 17,
+    "investigate_availability": 10,
+    "review_regional_demand_assumptions": 3,
+    "request_local_store_investigation": 10,
+    "review_promotional_assumptions": 6,
+    "review_upward_adjustment": 5,
+    "review_downward_adjustment": 6
+   },
+   "actions_fix2": {
+    "request_additional_information": 3,
+    "monitor_next_period": 17,
+    "investigate_availability": 10,
+    "review_regional_demand_assumptions": 3,
+    "request_local_store_investigation": 10,
+    "review_promotional_assumptions": 6,
+    "review_upward_adjustment": 5,
+    "review_downward_adjustment": 6
+   },
+   "action_changed": 0,
+   "findings_changed": 5
+  },
+  "B": {
+   "states_fix2": {
+    "accepted": 60
+   },
+   "actions_fix1": {
+    "escalate_to_planning_manager": 1,
+    "review_regional_demand_assumptions": 4,
+    "request_additional_information": 4,
+    "monitor_next_period": 8,
+    "investigate_availability": 12,
+    "retain_pending_evidence": 18,
+    "request_local_store_investigation": 8,
+    "review_promotional_assumptions": 5
+   },
+   "actions_fix2": {
+    "escalate_to_planning_manager": 1,
+    "review_regional_demand_assumptions": 4,
+    "request_additional_information": 4,
+    "monitor_next_period": 8,
+    "investigate_availability": 12,
+    "retain_pending_evidence": 18,
+    "request_local_store_investigation": 8,
+    "review_promotional_assumptions": 5
+   },
+   "action_changed": 0,
+   "findings_changed": 12
+  },
+  "alternatives_A_B_C_visible": 60
+ },
+ "recorded_ai_diagnostic": {
+  "registered_outputs": 120,
+  "transitions": {
+   "C": {
+    "accepted -> accepted": 20,
+    "accepted -> rejected": 37,
+    "rejected -> rejected": 1,
+    "repaired -> rejected": 1,
+    "accepted -> repaired": 1
+   },
+   "D": {
+    "accepted -> accepted": 8,
+    "rejected -> rejected": 14,
+    "accepted -> rejected": 38
+   }
+  },
+  "previously_accepted_or_repaired": 105,
+  "newly_rejected": 76,
+  "newly_accepted": 0,
+  "failure_kinds_in_previously_accepted": {
+   "peer_evidence_contradiction": 45,
+   "availability_direction_contradiction": 32,
+   "within_week_timing_unsupported": 9,
+   "revision_target_mismatch": 6,
+   "revision_direction_contradiction": 6,
+   "unsupported_conclusion_in_free_text": 5,
+   "zero_claim_contradicted": 2,
+   "omitted_counter_evidence": 2,
+   "causal_assertion_in_free_text": 1
+  }
+ },
+ "m5": {
+  "detected_cases": 55897,
+  "sample": "first by priority",
+  "cases": 200,
+  "A": {
+   "states_fix2": {
+    "accepted": 200
+   },
+   "actions_fix1": {
+    "monitor_next_period": 118,
+    "investigate_availability": 38,
+    "review_upward_adjustment": 38,
+    "review_downward_adjustment": 6
+   },
+   "actions_fix2": {
+    "monitor_next_period": 118,
+    "investigate_availability": 38,
+    "review_upward_adjustment": 38,
+    "review_downward_adjustment": 6
+   },
+   "action_changed": 0,
+   "findings_changed": 0
+  },
+  "B": {
+   "states_fix2": {
+    "accepted": 200
+   },
+   "actions_fix1": {
+    "monitor_next_period": 200
+   },
+   "actions_fix2": {
+    "monitor_next_period": 200
+   },
+   "action_changed": 0,
+   "findings_changed": 16
+  },
+  "alternatives_A_B_C_visible": 200
+ }
+}

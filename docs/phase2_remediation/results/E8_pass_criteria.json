@@ -1,0 +1,30 @@
+{
+  "champion_wape": 0.2835933786932392,
+  "snaive_wape": 0.47458226970596346,
+  "planner_proxy_i0_wape": 0.47729794479624416,
+  "criterion_1_beats_snaive": true,
+  "criterion_2_beats_planner_proxy_i0": true,
+  "blocks_won_vs_snaive": 4,
+  "blocks": 4,
+  "criterion_3_majority_of_blocks": true,
+  "block_wape_champion": {
+    "231": 0.27583154726823944,
+    "239": 0.28949495736396025,
+    "247": 0.2906093044618375,
+    "255": 0.27546265926815466
+  },
+  "block_wape_snaive": {
+    "231": 0.4766931476045378,
+    "239": 0.47908281171788425,
+    "247": 0.48348318129243717,
+    "255": 0.44779880385921705
+  },
+  "coverage_champion_interval": 0.7972295892637514,
+  "coverage_target": 0.8,
+  "coverage_tolerance": 0.05,
+  "criterion_4_coverage_reported_in_band": true,
+  "bias_champion": -0.0006554080152189913,
+  "criterion_5_abs_bias_reported_within_target": true,
+  "PASS_registered_criteria_1_to_3": true,
+  "note": "criteria 4 and 5 are reported targets, not pass conditions (v1 and v2.3 section 13, preserved)"
+}

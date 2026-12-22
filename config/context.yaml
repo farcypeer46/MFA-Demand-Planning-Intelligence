@@ -1,0 +1,64 @@
+# Company context. Everything company-specific lives here; core code is company-agnostic.
+# Values below are a neutral configuration for the M5 (Walmart POS) demo. ASSUMPTION values are listed in docs/MFA_Solution_Handbook.md § Assumptions register.
+company_label: "Demo CPG supplier (M5 data)"
+terminology:
+  product: item
+  customer: customer region
+  location: state
+  time_bucket: Walmart week
+hierarchy:
+  product: [cat_id, dept_id, item_id]
+  customer: [state_id]
+categories_in_scope: [HOBBIES, HOUSEHOLD]
+retailers: ["Retailer account team"]   # neutral sender used in SYNTHETIC emails
+promo_sources:   # How retailers share promotions (ADR-010). Structured feeds load through this adapter config with no AI;
+                 # the Signal Agent (Claude) reads only unstructured account-team messages. New retailer = new feed block.
+  feeds:
+    - name: retailer_promo_calendar
+      retailer: "Retailer (M5 demo data)"
+      kind: "Supplier-portal promo calendar: agreed temporary price reductions (SYNTHETIC layout, REAL M5 price cuts)"
+      enabled: true
+      path: data/signals/feeds/retailer_promo_calendar.csv
+      crosswalk: data/signals/feeds/item_crosswalk.csv
+      columns: {feed_row_id: promo_id, retailer_item: retailer_item_nbr, region: region, start_date: start_date,
+                end_date: end_date, promo_price: promo_retail, regular_price: base_retail, promo_type: event_type,
+                status: status, published_date: published_date}
+      cancelled_values: [CANCELLED]
+    - name: marketplace_deal_feed       # example of a second retailer layout; no data in the demo, so it is disabled
+      retailer: "Online marketplace (example layout)"
+      kind: "Vendor-portal approved deals export"
+      enabled: false
+      path: data/signals/feeds/marketplace_deals.csv
+      crosswalk: data/signals/feeds/marketplace_crosswalk.csv
+      columns: {feed_row_id: deal_id, retailer_item: asin, region: ship_region, start_date: deal_start,
+                end_date: deal_end, promo_price: deal_price, regular_price: list_price, promo_type: deal_type,
+                status: approval_status, published_date: approved_on}
+      cancelled_values: [REJECTED, CANCELLED]
+calendar:
+  week_key: wm_yr_wk
+  week_start: Saturday
+  fiscal_quarter_weeks: 13
+planning:
+  horizon_weeks: 8
+  frozen_horizon_weeks: 2
+  report_lags: [1, 2, 4]
+finance:
+  assumed_gross_margin_pct: 0.35      # ASSUMPTION: unit cost = price x (1 - margin)
+  annual_carrying_rate: 0.25          # ASSUMPTION
+inventory:                            # all outputs SIMULATED
+  lead_time_weeks: 2                  # ASSUMPTION: supplier -> retailer DC
+  review_period_weeks: 1              # ASSUMPTION: weekly replenishment review
+  service_levels: [0.90, 0.95, 0.98]
+  sigma_window_weeks: 26
+  excess_cover_weeks: 8
+  warmup_weeks: 4
+  sigma_min_errors: 4                 # fewer matured lag-L errors: origin-safe fallback sqrt(mean POS of history_weeks)
+  history_weeks: 13                   # A40: opening on-hand = (L + R) x mean POS of the 13 weeks before the start
+  opening_cover_multiplier: 1.0       # sensitivity: 0.5 and 1.5
+  min_weeks_since_launch: 8           # cohort: launched >= 8 weeks before the simulation start
+  nominal_grid: [0.50, 0.60, 0.70, 0.75, 0.80, 0.85, 0.88, 0.90, 0.92, 0.94, 0.95, 0.96, 0.97, 0.98, 0.985, 0.99, 0.995, 0.998, 0.999]
+  fill_targets: [0.92, 0.95, 0.98]    # matched achieved fill rate (eval plan v2 section 7, v2.4 14.13)
+  match_tolerance_pp: 0.5             # direct run must land within +/- 0.5 pp of the target
+  sensitivity_lead_times: [1, 4]
+  sensitivity_warmup_weeks: [8]
+  sensitivity_opening_multipliers: [0.5, 1.5]

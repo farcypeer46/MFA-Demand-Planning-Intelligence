@@ -1,0 +1,7 @@
+# Runtime dependencies for the MFA UI (installed into ui/.venv only; independent of the root project).
+streamlit==1.69.0
+altair==6.4.0
+pandas==3.1.2
+# Planning Copilot (ui/copilot; live AI off by default, MFA_COPILOT_LIVE=1 enables it)
+anthropic==2.23.0
+pydantic==2.14.4

@@ -1,0 +1,46 @@
+{
+  "dataset": "SYNTHETIC",
+  "evaluation_class": "SYNTHETIC-SANDBOX",
+  "model": "champion",
+  "wape_pct": 29.781,
+  "bias_pct": -6.141,
+  "coverage_pct": 78.7742,
+  "series_count": 90,
+  "forecast_horizon_weeks": 8,
+  "eligible_exceptions": 69,
+  "surfaced_exceptions": 50,
+  "pending_decisions": 0,
+  "published_status": "DRAFT: not published",
+  "warnings": [
+    "Performance is a development backtest on weeks used to build the method; no unseen-week result exists.",
+    "Dollar values are a retail sell-out value proxy, not losses, revenue or savings.",
+    "Approver names are self-declared and not authenticated."
+  ],
+  "forecast_origin_week": "2014-03-29",
+  "exposure_weeks": 4,
+  "publication_summary": {
+    "eligible_exceptions": 69,
+    "selected_exceptions": 50,
+    "reviewed_no_change": 0,
+    "adjustment_proposed": 0,
+    "not_reviewed": 50,
+    "information_requested": 0,
+    "escalated": 0,
+    "pending_planner_approvals": 0,
+    "pending_manager_approvals": 0,
+    "rejected_adjustments": 0,
+    "accepted_manual_adjustments": 0,
+    "accepted_system_proposals": 0,
+    "automatic_adjustments": 0,
+    "consensus_revision": 1
+  },
+  "open_work": [
+    "50 of 50 exceptions not reviewed"
+  ],
+  "rule_limitations": [
+    "Season pace alert: not evaluated this cycle: 2 week(s) of the season are known, 4 are needed.",
+    "Widespread movement: needs 5 regions moving together; this data has 3."
+  ],
+  "no_proposal_reason": "No change was proposed by the system: in Track A only a suspected data error on the review list produces a number, and none of the 50 listed exceptions has that cause. Planners can enter their own changes.",
+  "suspected_data_errors_not_listed": 0
+}

@@ -1,0 +1,738 @@
+{
+ "label": "MEASURED offline. Re-checks of recorded answers are diagnostics, not new AI evaluations.",
+ "replayed": 177,
+ "verifiers": {
+  "fix1-pilot1": {
+   "recorded": {
+    "accepted": 9,
+    "rejected": 1
+   },
+   "verifier_2_2": {
+    "rejected": 8,
+    "accepted": 2
+   },
+   "verifier_2_3": {
+    "rejected": 8,
+    "accepted": 2
+   },
+   "verifier_2_4": {
+    "rejected": 8,
+    "accepted": 2
+   }
+  },
+  "fix1": {
+   "recorded": {
+    "accepted": 104,
+    "rejected": 15,
+    "repaired": 1
+   },
+   "verifier_2_2": {
+    "rejected": 95,
+    "accepted": 24,
+    "repaired": 1
+   },
+   "verifier_2_3": {
+    "rejected": 95,
+    "accepted": 24,
+    "repaired": 1
+   },
+   "verifier_2_4": {
+    "rejected": 103,
+    "accepted": 16,
+    "repaired": 1
+   }
+  },
+  "fix2-pilot1": {
+   "recorded": {
+    "accepted": 6,
+    "rejected": 1
+   },
+   "verifier_2_2": {
+    "accepted": 5,
+    "rejected": 2
+   },
+   "verifier_2_3": {
+    "accepted": 5,
+    "rejected": 2
+   },
+   "verifier_2_4": {
+    "rejected": 4,
+    "accepted": 3
+   }
+  },
+  "fix3-pilot1": {
+   "recorded": {
+    "accepted": 9,
+    "rejected": 1
+   },
+   "verifier_2_2": {
+    "accepted": 8,
+    "rejected": 2
+   },
+   "verifier_2_3": {
+    "accepted": 8,
+    "rejected": 2
+   },
+   "verifier_2_4": {
+    "accepted": 7,
+    "rejected": 3
+   }
+  },
+  "fix4-pilot1": {
+   "recorded": {
+    "accepted": 7,
+    "rejected": 3
+   },
+   "verifier_2_2": {
+    "accepted": 7,
+    "rejected": 3
+   },
+   "verifier_2_3": {
+    "accepted": 8,
+    "rejected": 2
+   },
+   "verifier_2_4": {
+    "accepted": 4,
+    "rejected": 6
+   }
+  },
+  "fix4-pilot2": {
+   "recorded": {
+    "accepted": 7,
+    "rejected": 3
+   },
+   "verifier_2_2": {
+    "accepted": 7,
+    "rejected": 3
+   },
+   "verifier_2_3": {
+    "accepted": 7,
+    "rejected": 3
+   },
+   "verifier_2_4": {
+    "rejected": 9,
+    "accepted": 1
+   }
+  },
+  "fix6-pilot": {
+   "recorded": {
+    "rejected": 2,
+    "accepted": 8
+   },
+   "verifier_2_2": {
+    "rejected": 2,
+    "accepted": 8
+   },
+   "verifier_2_3": {
+    "rejected": 2,
+    "accepted": 8
+   },
+   "verifier_2_4": {
+    "rejected": 10
+   }
+  }
+ },
+ "by_arm": {
+  "fix1-pilot1": {
+   "C": {
+    "recorded": {
+     "accepted": 5
+    },
+    "verifier_2_2": {
+     "rejected": 3,
+     "accepted": 2
+    },
+    "verifier_2_4": {
+     "rejected": 3,
+     "accepted": 2
+    }
+   },
+   "D": {
+    "recorded": {
+     "accepted": 4,
+     "rejected": 1
+    },
+    "verifier_2_2": {
+     "rejected": 5
+    },
+    "verifier_2_4": {
+     "rejected": 5
+    }
+   }
+  },
+  "fix1": {
+   "C": {
+    "recorded": {
+     "accepted": 58,
+     "rejected": 1,
+     "repaired": 1
+    },
+    "verifier_2_2": {
+     "rejected": 40,
+     "accepted": 19,
+     "repaired": 1
+    },
+    "verifier_2_4": {
+     "rejected": 48,
+     "accepted": 11,
+     "repaired": 1
+    }
+   },
+   "D": {
+    "recorded": {
+     "rejected": 14,
+     "accepted": 46
+    },
+    "verifier_2_2": {
+     "rejected": 55,
+     "accepted": 5
+    },
+    "verifier_2_4": {
+     "rejected": 55,
+     "accepted": 5
+    }
+   }
+  },
+  "fix2-pilot1": {
+   "C": {
+    "recorded": {
+     "accepted": 2
+    },
+    "verifier_2_2": {
+     "accepted": 2
+    },
+    "verifier_2_4": {
+     "rejected": 2
+    }
+   },
+   "D": {
+    "recorded": {
+     "rejected": 1,
+     "accepted": 4
+    },
+    "verifier_2_2": {
+     "rejected": 2,
+     "accepted": 3
+    },
+    "verifier_2_4": {
+     "rejected": 2,
+     "accepted": 3
+    }
+   }
+  },
+  "fix3-pilot1": {
+   "C": {
+    "recorded": {
+     "accepted": 5
+    },
+    "verifier_2_2": {
+     "accepted": 5
+    },
+    "verifier_2_4": {
+     "accepted": 5
+    }
+   },
+   "D": {
+    "recorded": {
+     "accepted": 4,
+     "rejected": 1
+    },
+    "verifier_2_2": {
+     "accepted": 3,
+     "rejected": 2
+    },
+    "verifier_2_4": {
+     "accepted": 2,
+     "rejected": 3
+    }
+   }
+  },
+  "fix4-pilot1": {
+   "C": {
+    "recorded": {
+     "accepted": 4,
+     "rejected": 1
+    },
+    "verifier_2_2": {
+     "accepted": 4,
+     "rejected": 1
+    },
+    "verifier_2_4": {
+     "accepted": 1,
+     "rejected": 4
+    }
+   },
+   "D": {
+    "recorded": {
+     "rejected": 2,
+     "accepted": 3
+    },
+    "verifier_2_2": {
+     "rejected": 2,
+     "accepted": 3
+    },
+    "verifier_2_4": {
+     "accepted": 3,
+     "rejected": 2
+    }
+   }
+  },
+  "fix4-pilot2": {
+   "C": {
+    "recorded": {
+     "accepted": 4,
+     "rejected": 1
+    },
+    "verifier_2_2": {
+     "accepted": 4,
+     "rejected": 1
+    },
+    "verifier_2_4": {
+     "rejected": 4,
+     "accepted": 1
+    }
+   },
+   "D": {
+    "recorded": {
+     "accepted": 3,
+     "rejected": 2
+    },
+    "verifier_2_2": {
+     "accepted": 3,
+     "rejected": 2
+    },
+    "verifier_2_4": {
+     "rejected": 5
+    }
+   }
+  },
+  "fix6-pilot": {
+   "C": {
+    "recorded": {
+     "rejected": 2,
+     "accepted": 3
+    },
+    "verifier_2_2": {
+     "rejected": 2,
+     "accepted": 3
+    },
+    "verifier_2_4": {
+     "rejected": 5
+    }
+   },
+   "D": {
+    "recorded": {
+     "accepted": 5
+    },
+    "verifier_2_2": {
+     "accepted": 5
+    },
+    "verifier_2_4": {
+     "rejected": 5
+    }
+   }
+  }
+ },
+ "accepted_by_2_3_but_rejected_by_2_4": [
+  {
+   "experiment": "fix1",
+   "case_id": "FRN-S108-P315-W08",
+   "arm": "C",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "wrong_period_citation: possible_temporary_fluctuation: ev_2cc96df9f3a97d (weekly_sales, ends 2024-05-07)"
+   ]
+  },
+  {
+   "experiment": "fix1",
+   "case_id": "FRN-S333-P835-W07",
+   "arm": "C",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "revision_period_ambiguous: no week named, and 'The latest forecast already moved slightly upward' vs exception week revision -0.07"
+   ]
+  },
+  {
+   "experiment": "fix1",
+   "case_id": "FRN-S336-P118-W08",
+   "arm": "C",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "wrong_period_citation: persistent_forecast_bias: ev_9722b302b0b9a5 (forecast_error, ends 2024-05-07)"
+   ]
+  },
+  {
+   "experiment": "fix1",
+   "case_id": "FRN-S501-P768-W07",
+   "arm": "C",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "revision_period_ambiguous: no week named, and 'the latest forecast already steps down.' vs exception week revision +0.28",
+    "wrong_period_citation: possible_temporary_fluctuation: ev_2964671659b521 (weekly_sales, ends 2024-05-14)",
+    "wrong_period_citation: possible_temporary_fluctuation: ev_2c7df069295fd0 (weekly_sales, ends 2024-05-21)",
+    "wrong_period_citation: possible_temporary_fluctuation: ev_7a3b027528b5e4 (weekly_sales, ends 2024-04-23)"
+   ]
+  },
+  {
+   "experiment": "fix1",
+   "case_id": "FRN-S515-P343-W08",
+   "arm": "C",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "revision_period_ambiguous: no week named, and 'The current forecast already rose toward recent sales.' vs exception week revision -1.68"
+   ]
+  },
+  {
+   "experiment": "fix1",
+   "case_id": "FRN-S55-P379-W08",
+   "arm": "C",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "wrong_period_citation: persistent_forecast_bias: ev_cef4d10e9f112d (forecast_pct_error, ends 2024-05-07)"
+   ]
+  },
+  {
+   "experiment": "fix1",
+   "case_id": "FRN-S743-P386-W08",
+   "arm": "C",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "abstention_inconsistent: investigate_availability; competing explanations: availability_deterioration, localized_movement"
+   ]
+  },
+  {
+   "experiment": "fix1",
+   "case_id": "FRN-S753-P92-W07",
+   "arm": "C",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "abstention_inconsistent: investigate_availability; competing explanations: availability_deterioration, localized_movement",
+    "wrong_period_citation: persistent_forecast_bias: ev_eacf7370921805 (forecast_revision_pct, ends 2024-06-04)"
+   ]
+  },
+  {
+   "experiment": "fix2-pilot1",
+   "case_id": "FRN-S140-P345-W09",
+   "arm": "C",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "abstention_without_actionable_information: no missing information named"
+   ]
+  },
+  {
+   "experiment": "fix2-pilot1",
+   "case_id": "FRN-S771-P860-W09",
+   "arm": "C",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "abstention_without_actionable_information: no missing information named"
+   ]
+  },
+  {
+   "experiment": "fix3-pilot1",
+   "case_id": "FRN-S406-P677-W05",
+   "arm": "D",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "abstention_without_actionable_information: no missing information named"
+   ]
+  },
+  {
+   "experiment": "fix4-pilot1",
+   "case_id": "FRN-S236-P422-W06",
+   "arm": "C",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "abstention_without_actionable_information: no missing information named"
+   ]
+  },
+  {
+   "experiment": "fix4-pilot1",
+   "case_id": "FRN-S671-P834-W05",
+   "arm": "C",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "abstention_inconsistent: investigate_availability; competing explanations: availability_deterioration, localized_movement"
+   ]
+  },
+  {
+   "experiment": "fix4-pilot1",
+   "case_id": "FRN-S671-P834-W05",
+   "arm": "D",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "abstention_inconsistent: investigate_availability; competing explanations: availability_deterioration, localized_movement"
+   ]
+  },
+  {
+   "experiment": "fix4-pilot1",
+   "case_id": "FRN-S786-P541-W05",
+   "arm": "C",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "abstention_without_actionable_information: no missing information named"
+   ]
+  },
+  {
+   "experiment": "fix4-pilot2",
+   "case_id": "FRN-S409-P789-W05",
+   "arm": "C",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "abstention_without_actionable_information: no missing information named"
+   ]
+  },
+  {
+   "experiment": "fix4-pilot2",
+   "case_id": "FRN-S409-P789-W05",
+   "arm": "D",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "abstention_without_actionable_information: no missing information named"
+   ]
+  },
+  {
+   "experiment": "fix4-pilot2",
+   "case_id": "FRN-S428-P441-W06",
+   "arm": "C",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "abstention_without_actionable_information: no missing information named"
+   ]
+  },
+  {
+   "experiment": "fix4-pilot2",
+   "case_id": "FRN-S428-P441-W06",
+   "arm": "D",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "abstention_without_actionable_information: no missing information named"
+   ]
+  },
+  {
+   "experiment": "fix4-pilot2",
+   "case_id": "FRN-S787-P310-W04",
+   "arm": "C",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "abstention_without_actionable_information: no missing information named"
+   ]
+  },
+  {
+   "experiment": "fix4-pilot2",
+   "case_id": "FRN-S787-P310-W04",
+   "arm": "D",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "abstention_without_actionable_information: no missing information named"
+   ]
+  },
+  {
+   "experiment": "fix6-pilot",
+   "case_id": "FRN-S550-P291-W06",
+   "arm": "D",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "abstention_without_actionable_information: no missing information named"
+   ]
+  },
+  {
+   "experiment": "fix6-pilot",
+   "case_id": "FRN-S557-P374-W06",
+   "arm": "C",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "abstention_without_actionable_information: no missing information named"
+   ]
+  },
+  {
+   "experiment": "fix6-pilot",
+   "case_id": "FRN-S557-P374-W06",
+   "arm": "D",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "wrong_period_citation: possible_temporary_fluctuation: ev_e33fa405284023 (weekly_sales, ends 2024-05-14)"
+   ]
+  },
+  {
+   "experiment": "fix6-pilot",
+   "case_id": "FRN-S709-P456-W04",
+   "arm": "D",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "abstention_without_actionable_information: no missing information named"
+   ]
+  },
+  {
+   "experiment": "fix6-pilot",
+   "case_id": "FRN-S733-P559-W06",
+   "arm": "C",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "abstention_without_actionable_information: no missing information named",
+    "wrong_period_citation: localized_movement: ev_965dfa53bd7fea (weekly_sales, ends 2024-04-16)"
+   ]
+  },
+  {
+   "experiment": "fix6-pilot",
+   "case_id": "FRN-S733-P559-W06",
+   "arm": "D",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "abstention_without_actionable_information: no missing information named"
+   ]
+  },
+  {
+   "experiment": "fix6-pilot",
+   "case_id": "FRN-S890-P18-W05",
+   "arm": "C",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "abstention_without_actionable_information: no missing information named"
+   ]
+  },
+  {
+   "experiment": "fix6-pilot",
+   "case_id": "FRN-S890-P18-W05",
+   "arm": "D",
+   "recorded": "accepted",
+   "verifier_2_2": "accepted",
+   "verifier_2_3": "accepted",
+   "verifier_2_4": "rejected",
+   "no_longer_failing": [],
+   "new_failures": [
+    "abstention_without_actionable_information: no missing information named",
+    "wrong_period_citation: localized_movement: ev_ed7bfd7960d8db (forecast_pct_error, ends 2024-05-07)"
+   ]
+  }
+ ],
+ "rejected_by_2_3_but_not_by_2_4": [],
+ "frn_deterministic": {
+  "outputs": 120,
+  "identical_to_fix5": 77,
+  "states_2_4": {
+   "accepted": 120
+  },
+  "not_accepted": []
+ },
+ "m5_deterministic": {
+  "outputs": 200,
+  "identical_to_fix5": 1,
+  "states_2_4": {
+   "accepted": 200
+  },
+  "not_accepted": []
+ }
+}

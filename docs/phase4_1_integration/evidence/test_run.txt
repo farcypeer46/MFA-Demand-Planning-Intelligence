@@ -1,0 +1,25 @@
+Integration 4.1 regression run, 2026-12-21, candidate branch integration-4.1 at 8257ffa (clean tree)
+Interpreter: Python 3.11.15 (the project's pinned environment, unchanged; no dependency installed).
+Environment: ANTHROPIC_API_KEY and MFA_ROOT unset; no .env in the worktree; live calls not authorized in config/investigation.yaml.
+pytest-xdist is not installed, so every test ran serially.
+
+pytest --cov=mfa --cov-report=          930 passed, 0 failed, 0 skipped, 0 errors, 65 warnings (875 s)
+  by folder: unit 288, investigation 339, planning 227, governance_controls 67, integration 9
+  planning: business scenarios 67, import scenarios 49, governance and recovery 48, business-rule matrix 21,
+            outputs (export, workbook, Power BI) 19, investigation integration 13, release evidence 10
+coverage report --fail-under=75          91% overall: pass
+coverage report --fail-under=90 (governance_controls, metrics.py)   96%: pass
+eval regression (pytest -k regress)      1 passed
+ruff check mfa tests                     pass
+ruff format --check mfa tests            pass after 8257ffa (failed before it on the scenario 43 guard line added in 484b774)
+mypy mfa (strict)                        pass, 136 source files
+mfa audit-verify                         historical v1 chain intact (before the candidate cycles)
+mfa audit-verify (after the cycles)      historical v1, planning track A and planning track B chains intact
+mfa check-state (after the cycles)       Track A plan DRAFT; Track B SCENARIO (never publishable); audit chains intact, nothing to repair
+
+Data-absent run (FreshRetailNet benchmark moved out of the worktree for the run, then restored, hashes verified):
+tests/planning/test_business_scenarios.py, tests/planning/test_investigation_integration.py, tests/investigation:
+  413 passed, 6 skipped, 0 failed. Every skip names the missing benchmark; scenarios 28 and 43 report "BLOCKED".
+
+Side effects in the worktree: two ignored budget-control files (reports/.mfa_llm_budget.lock, empty;
+reports/MFA_LLM_Budget_Reservations.json, "{}") and .hypothesis/. The cost ledger is unchanged.

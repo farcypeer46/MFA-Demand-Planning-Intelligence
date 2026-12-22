@@ -1,0 +1,91 @@
+{
+  "label": "Phase 3 technical fix 2, pilot 1 (development diagnostics)",
+  "experiment_id": "fix2-pilot1",
+  "started_utc": "2026-12-22T01:08:00.742998+00:00",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "prompt_versions": {
+    "D": "v3",
+    "C": "v3"
+  },
+  "prompt_file_sha256": {
+    "D": "fb68af5fae7f3d5ac813f72c591fc359da17ad317c9c0231cf475b26713d0de9",
+    "C": "aa9881083155ecd0d517e774c17af2452087841b8cdbf093ddfb816c8a3b40d6"
+  },
+  "agent_bounds": {
+    "model_primary": "claude-sonnet-5-5",
+    "model_fallback": "claude-haiku-5-5",
+    "effort": "medium",
+    "prompt_version": "v3",
+    "fixed_context_prompt_version": "v3",
+    "max_tool_calls": 12,
+    "max_rounds": 8,
+    "max_output_tokens": 4096,
+    "max_input_tokens": 80000,
+    "per_case_cost_cap_usd": 0.1,
+    "timeout_s": 120.0,
+    "max_consecutive_errors": 3,
+    "adoption_cost_usd": 0.05,
+    "adoption_p95_latency_s": 30.0,
+    "rationale_guidance": "Plain words, no digits, no causal claims. Aim for 250-350 characters; hard maximum 500."
+  },
+  "manifest_sha256": "f2b7319f095d9858d5a63a7802e5c275d0a114d158df74e8083dd33d52a83a76",
+  "ledger_total_before_usd": 8.300335000000015,
+  "authorized_increment_usd": 4.0,
+  "ceiling_usd": 12.300335,
+  "authorization_ceiling_usd": 12.300335,
+  "global_limit_usd": 17.0,
+  "git_state_at_start": {
+    "revision": "dad8852be5737d4a25332da4741c0c8e9ab4ac6f",
+    "dirty": true,
+    "dirty_paths": [
+      "config/investigation.yaml"
+    ],
+    "available": true
+  },
+  "sessions": [
+    {
+      "started_utc": "2026-12-22T01:08:02.776792+00:00",
+      "limit": 0,
+      "git_state": {
+        "revision": "dad8852be5737d4a25332da4741c0c8e9ab4ac6f",
+        "dirty": true,
+        "dirty_paths": [
+          "config/investigation.yaml"
+        ],
+        "available": true
+      }
+    },
+    {
+      "started_utc": "2026-12-22T01:09:38.819162+00:00",
+      "limit": 0,
+      "git_state": {
+        "revision": "76861636d681591fe828723032739925bf79cc76",
+        "dirty": true,
+        "dirty_paths": [
+          "config/investigation.yaml"
+        ],
+        "available": true
+      },
+      "ended_utc": "2026-12-22T01:12:28.961099+00:00",
+      "state": "complete",
+      "pairs_recorded_total": 10,
+      "ledger_total_after_usd": 8.345788000000013,
+      "possibly_billed_without_usage_report_usd": 0.0
+    }
+  ],
+  "cases": [
+    "FRN-S781-P151-W05",
+    "FRN-S704-P23-W07",
+    "FRN-S771-P860-W09",
+    "FRN-S406-P677-W05",
+    "FRN-S140-P345-W09"
+  ],
+  "description": "development diagnostics only; previously inspected cases",
+  "reveal_outcomes": false,
+  "model_check": {
+    "id": "claude-haiku-5-5",
+    "checked_utc": "2026-12-22T01:08:02.592111+00:00"
+  },
+  "experiment_spend_usd": 0.04545299999999841
+}

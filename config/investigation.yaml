@@ -1,0 +1,261 @@
+# Demand Planning Investigation (ADR-028..035; eval plan v2.5 section 15). Registered 2026-12-21 before any measurement.
+# Every threshold below is an analyst choice for an exploratory benchmark, not an industry standard.
+
+# Rules, verifier and evidence layout in force. fix7 = current (ADR-045, docs/phase3_fix7). fix1 to fix6 = replay only.
+ruleset: fix7
+
+notice_frn: >-
+  Independent real retail investigation benchmark. Sales quantities are normalized.
+  Financial values and actual lost demand are unavailable.
+notice_m5_availability: "Availability for M5 is ESTIMATED from zero-sales runs (ADR-016); it is not recorded inventory."
+
+frn:
+  dataset_id: FreshRetailNet-50K
+  hf_repo: Dingdong-Inc/FreshRetailNet-50K
+  revision: c374e85975c82816c495acfa904cc55ab14a47d3
+  version: "1.0 (2025-05-08)"
+  license: CC BY 4.0
+  citation: "Wang et al. 2025, FreshRetailNet-50K, arXiv:2505.16319"
+  train_file: data/raw/freshretailnet50k/train.parquet
+  train_sha256: 6706832db892bbae4969c19d87e07975d2543d2ba7d7d4756360654785de5a3d
+  database: data/processed/frn_benchmark.duckdb
+  expected_rows: 4500000
+  expected_series: 50000
+  days_per_series: 90
+  first_week_day_index: 6        # day index 6 (2024-04-03, a Wednesday) starts week 0
+  n_weeks: 12
+  trading_hour_start: 6          # 06:00 inclusive
+  trading_hour_end: 22           # 22:00 exclusive (16 trading hours); matches stock_hour6_22_cnt
+  material_stockout_hours: 8     # >= half of trading hours out of stock
+  late_stockout_hour: 12         # first out-of-stock hour >= 12:00 counts as a late (sell-out-like) stockout
+
+m5:
+  database: data/processed/m5_investigation_dev.duckdb
+  source_dev_database: data/processed/mfa_dev.duckdb
+  phase2_run_glob: runs/phase2-dev-*/phase2_dev_result.pkl
+  forecast_model: champion
+  max_week_idx: 264              # ADR-020 development cutoff; frozen weeks 265-277 never read
+  peer_min_regions: 2            # fix3 M5 peer amendment: both other states; limited evidence only (FRN keeps peer_min)
+
+exceptions:
+  baseline_weeks: 4
+  min_forecast_volume: 2.0       # normalized units per week (FRN); units per week (M5)
+  decline_ratio: 0.70
+  increase_ratio: 1.30
+  deviation_min: 0.30
+  deviation_quantile: 0.90
+  min_prior_errors: 4
+  bias_weeks: 4
+  bias_threshold: 0.20
+  availability_delta: 0.15
+  repeat_min_days: 8
+  repeat_growth: 2.0
+  repeat_peer_share: 0.25
+  repeat_peer_multiple: 2.0
+  repeat_max_flag_share: 0.20    # registered failure condition (non-discriminating if exceeded)
+  peer_min: 3
+  widespread_min_stores: 5
+  widespread_share: 0.50
+  move_threshold: 0.30
+  localized_peer_band: 0.10
+  promo_depth_delta: 0.10
+  promo_activity_delta: 0.50
+  emerging_threshold: 0.20
+  emerging_max_oos: 0.10
+  store_min_series: 20
+  store_share: 0.50
+  persistence_threshold: 0.20
+  persistence_max_weeks: 4
+  persistence_weight: 0.25
+  exception_weeks: [4, 11]
+  noise_band_quantile: 0.90
+  revision_response_share: 0.50  # the latest forecast moved >= 50% of the observed deviation toward it
+  availability_sensitivity_share: 0.50  # a change of half the availability threshold is a hypothesis at most (fix2)
+  recurrence_min_weeks: 2        # material stockouts in >= 2 weeks of the window count as recurring (fix2)
+  revision_unchanged_abs: 0.005  # forecasts closer than the displayed precision count as unchanged (fix2)
+
+sampling:
+  seed: 20261222
+  debug_weeks: [4, 6]
+  evaluation_weeks: [7, 8]
+  reserved_weeks: [9, 10]
+  per_stratum_human: 3
+  live_ai_total: 60
+  development_series:            # the five feasibility examples: development and demonstration only
+    - [781, 151]
+    - [704, 23]
+    - [406, 677]
+    - [140, 345]
+    - [771, 860]
+
+tools:
+  max_weeks_back: 8
+  max_records_per_tool: 60
+
+agent:
+  model_primary: claude-sonnet-5-5
+  model_fallback: claude-haiku-5-5
+  effort: medium
+  prompt_version: v1
+  fixed_context_prompt_version: v1
+  max_tool_calls: 12
+  max_rounds: 8
+  max_output_tokens: 2000
+  max_input_tokens: 80000
+  per_case_cost_cap_usd: 0.10
+  timeout_s: 120
+  max_consecutive_errors: 3
+  adoption_cost_usd: 0.05
+  adoption_p95_latency_s: 30
+  live_calls_authorized: false   # flipped only after the owner confirms key rotation and approves the budget
+
+budget:
+  hard_stop_usd: 18.0
+  emergency_margin_usd: 1.0
+  reservations_file: reports/MFA_LLM_Budget_Reservations.json
+  lock_file: reports/.mfa_llm_budget.lock
+  chars_per_token_conservative: 3.0
+  chars_per_token_expected: 4.0
+  retry_factor: 1.25
+
+# Registered technical corrections (eval plan v2.5.2, ADR-036; reviewer decision 2026-12-21). The `agent` block
+# above is the original registered configuration and stays unchanged; an experiment overrides only the closed list in
+# mfa/investigation/settings.py (ALLOWED_OVERRIDES). Model, decision catalogue, verification and all other bounds
+# (12 tool calls, 8 rounds, 80,000 input tokens, $0.10 per case, 120 s, 3 errors) are unchanged.
+# authorization_ceiling_usd = ledger before the original run ($7.450791) + the $4.00 authorization of 2026-12-21.
+experiments:
+  fix1-pilot1:
+    label: "technical fix 1, pilot 1 (development diagnostics)"
+    registered: "2026-12-21"
+    output_dir: docs/phase3_remediation/fix1/pilot1
+    ruleset: fix1
+    purpose: pilot
+    authorization_ceiling_usd: 11.450791
+    cases: [FRN-S781-P151-W05, FRN-S704-P23-W07, FRN-S771-P860-W09, FRN-S406-P677-W05, FRN-S140-P345-W09]
+    agent_overrides: &fix1
+      max_output_tokens: 4096   # per request; the final request cannot be identified before it is made
+      prompt_version: v2
+      fixed_context_prompt_version: v2
+      effort: medium            # unchanged
+      rationale_guidance: "Plain words, no digits, no causal claims. Aim for 250-350 characters; hard maximum 500."
+  fix1:
+    label: "technical fix 1, registered re-evaluation (previously attempted cases)"
+    registered: "2026-12-21"
+    output_dir: docs/phase3_remediation/fix1/registered
+    ruleset: fix1
+    purpose: registered
+    authorization_ceiling_usd: 11.450791
+    requires_pilot: fix1-pilot1
+    agent_overrides: *fix1
+  # fix2 (docs/phase3_fix2): ceiling = ledger before the pilot ($8.300335) + the $4.00 the reviewer authorized on
+  # 2026-12-21 for the pilot, the registered run and all retries together (docs/phase3_fix2/MFA_Phase3_Fix2_Live_Authorization.md).
+  fix2-pilot1:
+    label: "technical fix 2, pilot 1 (development diagnostics)"
+    registered: "2026-12-21"
+    output_dir: docs/phase3_fix2/live/pilot1
+    ruleset: fix2
+    purpose: pilot
+    authorization_ceiling_usd: 12.300335
+    cases: [FRN-S781-P151-W05, FRN-S704-P23-W07, FRN-S771-P860-W09, FRN-S406-P677-W05, FRN-S140-P345-W09]
+    agent_overrides: &fix2
+      max_output_tokens: 4096
+      prompt_version: v3
+      fixed_context_prompt_version: v3
+      effort: medium
+      rationale_guidance: "Plain words, no digits, no causal claims. Aim for 250-350 characters; hard maximum 500."
+  fix2:
+    label: "technical fix 2, registered re-evaluation (previously attempted cases)"
+    registered: "2026-12-21"
+    output_dir: docs/phase3_fix2/live/registered
+    ruleset: fix2
+    purpose: registered
+    authorization_ceiling_usd: 12.300335
+    requires_pilot: fix2-pilot1
+    agent_overrides: *fix2
+  # fix3 (docs/phase3_fix3): no new money. The ceiling is the same absolute ledger total the reviewer authorized for fix2.
+  # Only the output limit and the prompt (v4 = v3 + the stockout-duration rule) change.
+  fix3-pilot1:
+    label: "technical fix 3, pilot 1 (development diagnostics)"
+    registered: "2026-12-21"
+    output_dir: docs/phase3_fix3/live/pilot1
+    ruleset: fix3
+    purpose: pilot
+    authorization_ceiling_usd: 12.300335
+    cases: [FRN-S781-P151-W05, FRN-S704-P23-W07, FRN-S771-P860-W09, FRN-S406-P677-W05, FRN-S140-P345-W09]
+    agent_overrides: &fix3
+      max_output_tokens: 8192
+      prompt_version: v4
+      fixed_context_prompt_version: v4
+      effort: medium
+      rationale_guidance: "Plain words, no digits, no causal claims. Aim for 250-350 characters; hard maximum 500."
+  fix3:
+    label: "technical fix 3, registered re-evaluation (previously attempted cases)"
+    registered: "2026-12-21"
+    output_dir: docs/phase3_fix3/live/registered
+    ruleset: fix3
+    purpose: registered
+    authorization_ceiling_usd: 12.300335
+    requires_pilot: fix3-pilot1
+    agent_overrides: *fix3
+  # fix4 (docs/phase3_fix4): controlled recovery. Same money, model, effort and output limit; prompt v5, verifier 2.2 and a
+  # tighter cost cap per case. Fresh development cases from docs/phase3_fix4/development_cases.json.
+  fix4-pilot1:
+    label: "recovery, pilot 1 (fresh development cases)"
+    registered: "2026-12-21"
+    output_dir: docs/phase3_fix4/live/pilot1
+    ruleset: fix4
+    purpose: pilot
+    authorization_ceiling_usd: 12.300335
+    cases: [FRN-S671-P834-W05, FRN-S236-P422-W06, FRN-S225-P4-W06, FRN-S786-P541-W05, FRN-S738-P112-W06]
+    agent_overrides: &fix4
+      max_output_tokens: 8192
+      prompt_version: v5
+      fixed_context_prompt_version: v5
+      effort: medium
+      per_case_cost_cap_usd: 0.025
+      rationale_guidance: "Plain words, no digits, no causal claims. Aim for 250-350 characters; hard maximum 500."
+  fix4:
+    label: "recovery, registered re-evaluation (previously attempted cases)"
+    registered: "2026-12-21"
+    output_dir: docs/phase3_fix4/live/registered
+    ruleset: fix4
+    purpose: registered
+    authorization_ceiling_usd: 12.300335
+    requires_pilot: fix4-pilot1
+    agent_overrides: *fix4
+  # fix5 (docs/phase3_fix5): second and last recovery pilot. Prompt v6 and verifier 2.3; everything else as fix4.
+  fix4-pilot2:
+    label: "recovery, pilot 2 (fresh development cases, fix5 rules)"
+    registered: "2026-12-21"
+    output_dir: docs/phase3_fix5/live/pilot2
+    ruleset: fix5
+    purpose: pilot
+    authorization_ceiling_usd: 12.300335
+    cases: [FRN-S667-P441-W06, FRN-S87-P704-W06, FRN-S787-P310-W04, FRN-S409-P789-W05, FRN-S428-P441-W06]
+    agent_overrides: &fix5
+      <<: *fix4
+      prompt_version: v6
+      fixed_context_prompt_version: v6
+  fix5:
+    label: "recovery, registered re-evaluation (previously attempted cases)"
+    registered: "2026-12-21"
+    output_dir: docs/phase3_fix5/live/registered
+    ruleset: fix5
+    purpose: registered
+    authorization_ceiling_usd: 12.300335
+    requires_pilot: fix4-pilot2
+    agent_overrides: *fix5
+  # fix6 (docs/phase3_fix6): final pilot. Prompt v7 and verifier 2.4; everything else as fix5.
+  # Ceiling = ledger $8.501650 + $0.25 for the pilot + $0.01 for the schema preflight.
+  fix6-pilot:
+    label: "final pilot (fresh development cases, fix6 rules)"
+    registered: "2026-12-21"
+    output_dir: docs/phase3_fix6/live/pilot
+    ruleset: fix6
+    purpose: pilot
+    authorization_ceiling_usd: 8.76165
+    cases: [FRN-S550-P291-W06, FRN-S557-P374-W06, FRN-S709-P456-W04, FRN-S890-P18-W05, FRN-S733-P559-W06]
+    agent_overrides:
+      <<: *fix5
+      prompt_version: v7
+      fixed_context_prompt_version: v7

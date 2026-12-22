@@ -1,0 +1,38 @@
+# Policy-as-code (ADR-003). Placeholder thresholds, tuned in pilot. All changes are logged in the audit chain.
+policy_version: "v3-2026-12-21"      # ADR-037; recorded on every proposal, decision and publication
+agents_enabled: true
+tiers:
+  tier0_max_pct: 0.05
+  tier0_max_usd: 500
+  # Materiality floor (ADR-003 amendment, 2026-12-20): a change under this many dollars auto-applies even above
+  # tier0_max_pct. It never overrides the Tier 2 rules (> tier1_max_pct, frozen horizon, conflicting signals, > SKUs)
+  # and counts toward the cycle cap.
+  tier0_materiality_floor_usd: 25
+  tier1_max_pct: 0.25
+  tier1_max_usd: 5000
+  tier2_max_skus: 20
+  frozen_horizon_weeks: 2
+  # Frozen-window materiality (ADR-003 amendment 2, 2026-12-20): a change inside the frozen horizon worth under this many
+  # dollars, with no other Tier 2 reason, is held: logged, not applied, not sent to the manager. Frozen weeks still never
+  # change automatically.
+  frozen_hold_below_usd: 25
+  # Ordinary-conflict escalation floor (ADR-037, reviewer decision 2026-12-21; same $25 materiality assumption). A calendar
+  # vs email conflict worth less than this goes to the planner (Tier 1), never auto-applies, and escalates anyway when a
+  # high-risk rule (frozen horizon, > 25%, > $5,000, > 20 items) also applies.
+  conflict_escalate_above_usd: 25
+cycle_auto_apply_cap_usd: 10000
+sql:
+  max_rows: 1000
+  timeout_s: 5
+  allowed_views: [v_sales_weekly, v_forecast, v_promo, v_prices, v_exceptions, v_events]
+citation:
+  float_tolerance: 0.005
+schema_retries: 1
+approvals:                            # ADR-037: what a human decision must carry
+  reason_required_for: [Reject, Edit]
+  reason_codes: [agree, promo_info, customer_info, supply_constraint, data_issue, disagree_other]
+  justification_min_chars: 10         # exceptional approvals (Tier 2, or an edit outside the P10-P90 range)
+  planner_role: Demand planner
+  manager_role: Planning manager
+  max_new_adjustments: 25             # blank rows offered on the New Adjustments sheet
+  generic_names: [planner, manager, demand planner, planning manager, admin, user, test, unknown, none, n/a, na, me]

@@ -1,0 +1,31 @@
+{
+ "label": "Eval regression baseline (CLAUDE.md section 13, P3-16). DEVELOPMENT inbox only (SYNTHETIC-TEMPLATE emails), recorded extractions re-verified offline with the Phase 3 verification fixes (P3-01..P3-05, P3-19). Not comparable to the historical v1 report numbers, which used the earlier verifier.",
+ "created": "2026-12-21",
+ "source": "mfa.model_validation.eval_signal.offline_dev_metrics",
+ "systems": {
+  "agent_claude-haiku-5-5": {
+   "record_f1": 0.9274447949526813,
+   "verified_record_f1": 0.9013157894736843,
+   "hallucination_rate_raw": 0.09314359637774904,
+   "hallucination_rate_verified": 0.07464788732394366
+  },
+  "agent_claude-opus-5-5": {
+   "record_f1": 0.9526813880126183,
+   "verified_record_f1": 0.9120521172638437,
+   "hallucination_rate_raw": 0.06985769728331177,
+   "hallucination_rate_verified": 0.07458563535911603
+  },
+  "agent_claude-sonnet-5-5": {
+   "record_f1": 0.9400630914826499,
+   "verified_record_f1": 0.9049180327868852,
+   "hallucination_rate_raw": 0.08181818181818182,
+   "hallucination_rate_verified": 0.07475317348377997
+  },
+  "regex": {
+   "record_f1": 0.6813880126182965,
+   "verified_record_f1": 0.7306273062730627,
+   "hallucination_rate_raw": 0.24599708879184862,
+   "hallucination_rate_verified": 0.11882998171846434
+  }
+ }
+}

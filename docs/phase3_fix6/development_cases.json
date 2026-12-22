@@ -1,0 +1,30 @@
+{
+ "seed": 20261224,
+ "weeks": [
+  4,
+  6
+ ],
+ "pool": 40185,
+ "fix6-pilot": [
+  {
+   "stratum": "conflicting",
+   "case_id": "FRN-S550-P291-W06"
+  },
+  {
+   "stratum": "localized",
+   "case_id": "FRN-S557-P374-W06"
+  },
+  {
+   "stratum": "promotion",
+   "case_id": "FRN-S709-P456-W04"
+  },
+  {
+   "stratum": "repeated_availability",
+   "case_id": "FRN-S890-P18-W05"
+  },
+  {
+   "stratum": "persistent_or_emerging",
+   "case_id": "FRN-S733-P559-W06"
+  }
+ ]
+}

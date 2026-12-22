@@ -1,0 +1,35 @@
+--- a/ui/adapters/card_parser.py
++++ b/ui/adapters/card_parser.py
+@@ -31,14 +31,18 @@
+ _FACT_NA = re.compile(r"^- \*\*(?P<label>.+?)\*\*: not available$")
+ _EXPL = re.compile(r"^- (?P<cls>OBSERVED PATTERN|PLAUSIBLE EXPLANATION|UNCONFIRMED HYPOTHESIS): (?P<finding>[^:]+): (?P<items>.*)$")
+ _AGAINST = re.compile(r"^- against (?P<finding>[^:]+): (?P<items>.*)$")
+-_ITEM_NA = re.compile(r"^(?P<metric>[a-z0-9 ]+?): not available(?: \((?P<note>.*)\))?$")
++# a metric name may be followed by a short definition in parentheses (cards from ruleset fix2 on)
++_ITEM_NA = re.compile(r"^(?P<metric>[a-z0-9 ]+?)(?: \([^)]*\))?: not available(?: \((?P<note>.*)\))?$")
+ _ITEM = re.compile(
+-    r"^(?P<metric>[a-z0-9 ]+?) = (?P<val>.+?)(?: for target (?P<target>\d{4}-\d{2}-\d{2}(?:\.\.\d{4}-\d{2}-\d{2})?))?, "
++    r"^(?P<metric>[a-z0-9 ]+?)(?: \([^)]*\))? = (?P<val>.+?)(?: for target (?P<target>\d{4}-\d{2}-\d{2}(?:\.\.\d{4}-\d{2}-\d{2})?))?, "
+     r"(?P<period>\d{4}-\d{2}-\d{2}(?:\.\.\d{4}-\d{2}-\d{2})?)(?: \[(?P<loc>[^\]]+)\])?(?: \((?P<note>.+)\))?$"
+ )
+ _VALUE = re.compile(r"^(?P<num>[+-]?[\d,]*\.?\d+)(?P<suffix>x|%| pts)?(?: (?P<unit>.+))?$")
+ _GROUP = re.compile(r"^Regional group (?P<gid>\S+): (?P<n>\d+) member cases")
+ 
++# computed status followed by its evidence: "<status>: item; item" (ruleset fix2 on)
++_STATUS_FACT = re.compile(r"^(?P<status>[^=]+?): (?P<items>[a-z0-9 ]+(?: \([^)]*\))? = .+)$")
++
+ SECTION_FACTS = "**Facts and measures**"
+ SECTION_EXPL = "**Possible explanations**"
+ SECTION_AGAINST = "**Evidence against**"
+@@ -210,6 +214,11 @@
+             fm = _FACT.match(line)
+             if fm:
+                 cls = fm.group("cls").strip()
++                sf = _STATUS_FACT.match(fm.group("text"))
++                if sf:
++                    card.facts.append(Fact(fm.group("label"), cls, EvidenceItem(text=sf.group("status"), statement_class=cls)))
++                    card.facts += [Fact(fm.group("label"), cls, parse_item(x, cls)) for x in split_items(sf.group("items"))]
++                    continue
+                 card.facts.append(Fact(fm.group("label"), cls, parse_item(fm.group("text"), cls)))
+                 continue
+             fna = _FACT_NA.match(line)

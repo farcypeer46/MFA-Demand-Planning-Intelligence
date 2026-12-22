@@ -1,0 +1,48 @@
+{
+  "agent": {
+    "system": "agent_claude-haiku-5-5",
+    "emails": 120,
+    "expected_records": 159,
+    "record_precision": 0.9245283018867925,
+    "record_recall": 0.930379746835443,
+    "record_f1": 0.9274447949526813,
+    "verified_record_precision": 0.9797297297297297,
+    "verified_record_recall": 0.9119496855345912,
+    "verified_record_f1": 0.9446254071661238,
+    "hallucination_rate_raw": 0.09314359637774904,
+    "hallucination_rate_verified": 0.04647887323943662,
+    "correct_null_rate": 0.9473684210526315,
+    "schema_valid_rate": 1.0,
+    "relevance_accuracy": 1.0,
+    "field_accuracy": {
+      "action": 0.9308176100628931,
+      "discount_pct": 0.9071428571428571,
+      "end_date": 0.8238993710691824,
+      "start_date": 0.9308176100628931,
+      "states": 0.9245283018867925
+    }
+  },
+  "regex": {
+    "system": "regex",
+    "emails": 120,
+    "expected_records": 159,
+    "record_precision": 0.6792452830188679,
+    "record_recall": 0.6835443037974683,
+    "record_f1": 0.6813880126182965,
+    "verified_record_precision": 0.8898305084745762,
+    "verified_record_recall": 0.660377358490566,
+    "verified_record_f1": 0.7581227436823105,
+    "hallucination_rate_raw": 0.24599708879184862,
+    "hallucination_rate_verified": 0.11265164644714037,
+    "correct_null_rate": 1.0,
+    "schema_valid_rate": 1.0,
+    "relevance_accuracy": 0.975,
+    "field_accuracy": {
+      "action": 0.6792452830188679,
+      "discount_pct": 0.6814814814814815,
+      "end_date": 0.8536585365853658,
+      "start_date": 0.8780487804878049,
+      "states": 0.6862745098039216
+    }
+  }
+}
