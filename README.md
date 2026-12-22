@@ -20,8 +20,7 @@ in a read-only Streamlit workspace with an offline-first Planning Copilot.
 ![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![LightGBM](https://img.shields.io/badge/Forecasting-LightGBM%20%2B%20statsforecast-2E7D32)
 ![DuckDB](https://img.shields.io/badge/Data-DuckDB-FFF000?logo=duckdb&logoColor=black)
-![Streamlit]([https://img.shields.io/badge/UI-Streamlit-FF4B4B?logo=streamlit&logoColor=white](https://mfa-demand-planning-intelligence-eppxrrn7ygys67pvm4gqza.streamlit.app/))
-
+[![Streamlit](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://mfa-demand-planning-intelligence-eppxrrn7ygys67pvm4gqza.streamlit.app/)
 ![MFA workspace walkthrough: SYNTHETIC planning data, recorded benchmark investigations, Copilot offline](docs/assets/demo.gif)
 
 ---
